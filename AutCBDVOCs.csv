@@ -1,0 +1,1522 @@
+variety,block,treatment,plant stage,sample,compound,peak area,solvent_added_ul,standard_amount_ug,std_peak_area,total _emmited_ug,ug_emmited_per_hour
+cbd,1c,aphidfree,vegetative,AutV1, Pinene<alpha->,11020708,0,1,52301305,0.210715736,0.052678934
+cbd,1c,aphidfree,vegetative,AutV1,Pinene<beta->,16921741,0,1,52301305,0.32354338,0.080885845
+cbd,1c,aphidfree,vegetative,AutV1,beta-Myrcene,367313463,0,1,52301305,7.023026729,1.755756682
+cbd,1c,aphidfree,vegetative,AutV1,Limonene,114952051,0,1,52301305,2.197881124,0.549470281
+cbd,1c,aphidfree,vegetative,AutV1,Ocimene<(E)-beta->,184241656,0,1,52301305,3.522697111,0.880674278
+cbd,1c,aphidfree,vegetative,AutV1,Naphtalenone-acetyl,10962299,0,1,52301305,0.209598957,0.052399739
+cbd,1c,aphidfree,vegetative,AutV1,"Cyclopentanone, 2-cyclopentylidene",7689353,0,1,52301305,0.147020289,0.036755072
+cbd,1c,aphidfree,vegetative,AutV1,Caryophyllene,53593833,0,1,52301305,1.024713112,0.256178278
+cbd,1c,aphidfree,vegetative,AutV1,Bergamotene <-alpha->,8235174,0,1,52301305,0.157456377,0.039364094
+cbd,1c,aphidfree,vegetative,AutV1, Farnesene<(E)-beta->,10093941,0,1,52301305,0.192995968,0.048248992
+cbd,1c,aphidfree,vegetative,AutV1,Humulene<alpha->,13971546,0,1,52301305,0.267135705,0.066783926
+cbd,1c,aphidfree,vegetative,AutV1,"(E,E)- alpha-farnesene-",16688353,0,1,52301305,0.319081006,0.079770251
+cbd,1c,aphidfree,vegetative,AutV1,Caryophyllene oxide,4846659,0,1,52301305,0.092668032,0.023167008
+cbd,1c,aphidfree,vegetative,AutV2, Pinene<alpha->,17596981,200,3,39166798,1.347849344,0.336962336
+cbd,1c,aphidfree,vegetative,AutV2,Pinene<beta->,34254992,200,3,39166798,2.623777823,0.655944456
+cbd,1c,aphidfree,vegetative,AutV2,beta-Myrcene,353098957,200,3,39166798,27.04578687,6.761446717
+cbd,1c,aphidfree,vegetative,AutV2,Limonene,187149368,200,3,39166798,14.33479714,3.583699285
+cbd,1c,aphidfree,vegetative,AutV2,Ocimene<(E)-beta->,955985,200,3,39166798,0.073224137,0.018306034
+cbd,1c,aphidfree,vegetative,AutV2,Naphtalenone-acetyl,2141720,200,3,39166798,0.164046088,0.041011522
+cbd,1c,aphidfree,vegetative,AutV2,"Cyclopentanone, 2-cyclopentylidene",1545990,200,3,39166798,0.118415858,0.029603965
+cbd,1c,aphidfree,vegetative,AutV2,Caryophyllene,95671088,200,3,39166798,7.327973658,1.831993414
+cbd,1c,aphidfree,vegetative,AutV2,Bergamotene <-alpha->,15178726,200,3,39166798,1.162621923,0.290655481
+cbd,1c,aphidfree,vegetative,AutV2, Farnesene<(E)-beta->,5301895,200,3,39166798,0.406101234,0.101525309
+cbd,1c,aphidfree,vegetative,AutV2,Humulene<alpha->,25689498,200,3,39166798,1.967699632,0.491924908
+cbd,1c,aphidfree,vegetative,AutV2,"(E,E)- alpha-farnesene-",13002058,200,3,39166798,0.995898975,0.248974744
+cbd,1c,aphidfree,vegetative,AutV2,Caryophyllene oxide,3289691,200,3,39166798,0.251975487,0.062993872
+cbd,1c,aphidfree,vegetative,AutV3, Pinene<alpha->,3170377,200,3,42247273,0.225130058,0.056282514
+cbd,1c,aphidfree,vegetative,AutV3,Pinene<beta->,6350417,200,3,42247273,0.450946289,0.112736572
+cbd,1c,aphidfree,vegetative,AutV3,beta-Myrcene,118435585,200,3,42247273,8.410170166,2.102542542
+cbd,1c,aphidfree,vegetative,AutV3,Limonene,49521753,200,3,42247273,3.516564466,0.879141116
+cbd,1c,aphidfree,vegetative,AutV3,Ocimene<(E)-beta->,2468841,200,3,42247273,0.175313635,0.043828409
+cbd,1c,aphidfree,vegetative,AutV3,Naphtalenone-acetyl,2292632,200,3,42247273,0.162800946,0.040700236
+cbd,1c,aphidfree,vegetative,AutV3,"Cyclopentanone, 2-cyclopentylidene",1592493,200,3,42247273,0.113083725,0.028270931
+cbd,1c,aphidfree,vegetative,AutV3,Caryophyllene,47494154,200,3,42247273,3.372583646,0.843145911
+cbd,1c,aphidfree,vegetative,AutV3,Bergamotene <-alpha->,5978964,200,3,42247273,0.424569226,0.106142307
+cbd,1c,aphidfree,vegetative,AutV3, Farnesene<(E)-beta->,11419871,200,3,42247273,0.810930755,0.202732689
+cbd,1c,aphidfree,vegetative,AutV3,Humulene<alpha->,10618946,200,3,42247273,0.75405667,0.188514168
+cbd,1c,aphidfree,vegetative,AutV3,"(E,E)- alpha-farnesene-",993783,200,3,42247273,0.070569028,0.017642257
+cbd,1c,aphidfree,vegetative,AutV3,Caryophyllene oxide,989500,200,3,42247273,0.07026489,0.017566223
+cbd,1c,aphidfree,vegetative,AutV4, Pinene<alpha->,7171980,200,3,34083105,0.631278752,0.157819688
+cbd,1c,aphidfree,vegetative,AutV4,Pinene<beta->,16169398,200,3,34083105,1.42323283,0.355808208
+cbd,1c,aphidfree,vegetative,AutV4,beta-Myrcene,285571098,200,3,34083105,25.13601076,6.28400269
+cbd,1c,aphidfree,vegetative,AutV4,Limonene,119724653,200,3,34083105,10.53818186,2.634545466
+cbd,1c,aphidfree,vegetative,AutV4,Ocimene<(E)-beta->,5344655,200,3,34083105,0.470437333,0.117609333
+cbd,1c,aphidfree,vegetative,AutV4,Naphtalenone-acetyl,2010394,200,3,34083105,0.176955181,0.044238795
+cbd,1c,aphidfree,vegetative,AutV4,"Cyclopentanone, 2-cyclopentylidene",1341119,200,3,34083105,0.118045495,0.029511374
+cbd,1c,aphidfree,vegetative,AutV4,Caryophyllene,157394123,200,3,34083105,13.85385425,3.463463562
+cbd,1c,aphidfree,vegetative,AutV4,Bergamotene <-alpha->,20386908,200,3,34083105,1.794458691,0.448614673
+cbd,1c,aphidfree,vegetative,AutV4, Farnesene<(E)-beta->,11724961,200,3,34083105,1.032032821,0.258008205
+cbd,1c,aphidfree,vegetative,AutV4,Humulene<alpha->,51196848,200,3,34083105,4.506354219,1.126588555
+cbd,1c,aphidfree,vegetative,AutV4,"(E,E)- alpha-farnesene-",19685446,200,3,34083105,1.732715901,0.433178975
+cbd,1c,aphidfree,vegetative,AutV4,Caryophyllene oxide,15174813,200,3,34083105,1.33568931,0.333922327
+cbd,1c,aphidfree,vegetative,AutV5, Pinene<alpha->,15246260,200,3,35556102,1.286383417,0.321595854
+cbd,1c,aphidfree,vegetative,AutV5,Pinene<beta->,35219011,200,3,35556102,2.971558384,0.742889596
+cbd,1c,aphidfree,vegetative,AutV5,beta-Myrcene,443342305,200,3,35556102,37.40643209,9.351608024
+cbd,1c,aphidfree,vegetative,AutV5,Limonene,209937259,200,3,35556102,17.713184,4.428296
+cbd,1c,aphidfree,vegetative,AutV5,Ocimene<(E)-beta->,3553711,200,3,35556102,0.299839757,0.074959939
+cbd,1c,aphidfree,vegetative,AutV5,Naphtalenone-acetyl,3752567,200,3,35556102,0.316617975,0.079154494
+cbd,1c,aphidfree,vegetative,AutV5,"Cyclopentanone, 2-cyclopentylidene",3980192,200,3,35556102,0.335823539,0.083955885
+cbd,1c,aphidfree,vegetative,AutV5,Caryophyllene,126912716,200,3,35556102,10.70809584,2.677023961
+cbd,1c,aphidfree,vegetative,AutV5,Bergamotene <-alpha->,41680610,200,3,35556102,3.516747421,0.879186855
+cbd,1c,aphidfree,vegetative,AutV5, Farnesene<(E)-beta->,48666056,200,3,35556102,4.106135369,1.026533842
+cbd,1c,aphidfree,vegetative,AutV5,Humulene<alpha->,38000084,200,3,35556102,3.206207812,0.801551953
+cbd,1c,aphidfree,vegetative,AutV5,"(E,E)- alpha-farnesene-",15480797,200,3,35556102,1.306172173,0.326543043
+cbd,1c,aphidfree,vegetative,AutV5,Caryophyllene oxide,5795277,200,3,35556102,0.488968982,0.122242246
+cbd,1c,aphidfree,vegetative,AutV6, Pinene<alpha->,5123926,200,3,37974532,0.404791769,0.101197942
+cbd,1c,aphidfree,vegetative,AutV6,Pinene<beta->,10692660,200,3,37974532,0.844723511,0.211180878
+cbd,1c,aphidfree,vegetative,AutV6,beta-Myrcene,163634696,200,3,37974532,12.92719257,3.231798143
+cbd,1c,aphidfree,vegetative,AutV6,Limonene,73024161,200,3,37974532,5.768931741,1.442232935
+cbd,1c,aphidfree,vegetative,AutV6,Ocimene<(E)-beta->,2016843,200,3,37974532,0.159331233,0.039832808
+cbd,1c,aphidfree,vegetative,AutV6,Naphtalenone-acetyl,2959536,200,3,37974532,0.233804277,0.058451069
+cbd,1c,aphidfree,vegetative,AutV6,"Cyclopentanone, 2-cyclopentylidene",1772302,200,3,37974532,0.140012417,0.035003104
+cbd,1c,aphidfree,vegetative,AutV6,Caryophyllene,30592551,200,3,37974532,2.416821174,0.604205293
+cbd,1c,aphidfree,vegetative,AutV6,Bergamotene <-alpha->,8386011,200,3,37974532,0.662497513,0.165624378
+cbd,1c,aphidfree,vegetative,AutV6, Farnesene<(E)-beta->,13629215,200,3,37974532,1.076712282,0.26917807
+cbd,1c,aphidfree,vegetative,AutV6,Humulene<alpha->,8094369,200,3,37974532,0.639457703,0.159864426
+cbd,1c,aphidfree,vegetative,AutV6,"(E,E)- alpha-farnesene-",3817950,200,3,37974532,0.301619254,0.075404813
+cbd,1c,aphidfree,vegetative,AutV6,Caryophyllene oxide,1630699,200,3,37974532,0.128825735,0.032206434
+cbd,1c,aphidfree,vegetative,AutV7, Pinene<alpha->,12943024,200,3,252929927,0.153517112,0.038379278
+cbd,1c,aphidfree,vegetative,AutV7,Pinene<beta->,3459945,200,3,252929927,0.041038382,0.010259596
+cbd,1c,aphidfree,vegetative,AutV7,beta-Myrcene,27693322,200,3,252929927,0.328470288,0.082117572
+cbd,1c,aphidfree,vegetative,AutV7,Limonene,517617933,200,3,252929927,6.139462488,1.534865622
+cbd,1c,aphidfree,vegetative,AutV7,Ocimene<(E)-beta->,170381858,200,3,252929927,2.020897962,0.50522449
+cbd,1c,aphidfree,vegetative,AutV7,Naphtalenone-acetyl,49734772,200,3,252929927,0.589903764,0.147475941
+cbd,1c,aphidfree,vegetative,AutV7,"Cyclopentanone, 2-cyclopentylidene",5843804,200,3,252929927,0.069313316,0.017328329
+cbd,1c,aphidfree,vegetative,AutV7,Caryophyllene,6075911,200,3,252929927,0.072066336,0.018016584
+cbd,1c,aphidfree,vegetative,AutV7,Bergamotene <-alpha->,24589953,200,3,252929927,0.291661251,0.072915313
+cbd,1c,aphidfree,vegetative,AutV7, Farnesene<(E)-beta->,39066389,200,3,252929927,0.463366152,0.115841538
+cbd,1c,aphidfree,vegetative,AutV7,Humulene<alpha->,22045036,200,3,252929927,0.26147601,0.065369002
+cbd,1c,aphidfree,vegetative,AutV7,"(E,E)- alpha-farnesene-",13729306,200,3,252929927,0.162843197,0.040710799
+cbd,1c,aphidfree,vegetative,AutV7,Caryophyllene oxide,7225102,200,3,252929927,0.085696882,0.02142422
+cbd,1c,aphidfree,vegetative,AutV8, Pinene<alpha->,4156753,200,3,40209985,0.310128417,0.077532104
+cbd,1c,aphidfree,vegetative,AutV8,Pinene<beta->,8282310,200,3,40209985,0.617929353,0.154482338
+cbd,1c,aphidfree,vegetative,AutV8,beta-Myrcene,148431954,200,3,40209985,11.07426083,2.768565208
+cbd,1c,aphidfree,vegetative,AutV8,Limonene,68833078,200,3,40209985,5.135521289,1.283880322
+cbd,1c,aphidfree,vegetative,AutV8,Ocimene<(E)-beta->,2965472,200,3,40209985,0.221248926,0.055312232
+cbd,1c,aphidfree,vegetative,AutV8,Naphtalenone-acetyl,2534840,200,3,40209985,0.18912019,0.047280047
+cbd,1c,aphidfree,vegetative,AutV8,"Cyclopentanone, 2-cyclopentylidene",1721044,200,3,40209985,0.128404226,0.032101056
+cbd,1c,aphidfree,vegetative,AutV8,Caryophyllene,34117077,200,3,40209985,2.545418284,0.636354571
+cbd,1c,aphidfree,vegetative,AutV8,Bergamotene <-alpha->,7404209,200,3,40209985,0.5524157,0.138103925
+cbd,1c,aphidfree,vegetative,AutV8, Farnesene<(E)-beta->,18890638,200,3,40209985,1.409399034,0.352349758
+cbd,1c,aphidfree,vegetative,AutV8,Humulene<alpha->,8669909,200,3,40209985,0.646847468,0.161711867
+cbd,1c,aphidfree,vegetative,AutV8,"(E,E)- alpha-farnesene-",3037046,200,3,40209985,0.226588943,0.056647236
+cbd,1c,aphidfree,vegetative,AutV8,Caryophyllene oxide,4248621,200,3,40209985,0.316982536,0.079245634
+cbd,1c,aphidfree,vegetative,AutV9, Pinene<alpha->,3388809,200,3,45270178,0.224572278,0.05614307
+cbd,1c,aphidfree,vegetative,AutV9,Pinene<beta->,6942687,200,3,45270178,0.460083479,0.11502087
+cbd,1c,aphidfree,vegetative,AutV9,beta-Myrcene,133187798,200,3,45270178,8.826194454,2.206548614
+cbd,1c,aphidfree,vegetative,AutV9,Limonene,56479822,200,3,45270178,3.742849564,0.935712391
+cbd,1c,aphidfree,vegetative,AutV9,Ocimene<(E)-beta->,1178254,200,3,45270178,0.078081469,0.019520367
+cbd,1c,aphidfree,vegetative,AutV9,Naphtalenone-acetyl,3163767,200,3,45270178,0.209659017,0.052414754
+cbd,1c,aphidfree,vegetative,AutV9,"Cyclopentanone, 2-cyclopentylidene",2336037,200,3,45270178,0.15480635,0.038701587
+cbd,1c,aphidfree,vegetative,AutV9,Caryophyllene,55022190,200,3,45270178,3.646254053,0.911563513
+cbd,1c,aphidfree,vegetative,AutV9,Bergamotene <-alpha->,8491932,200,3,45270178,0.562750074,0.140687518
+cbd,1c,aphidfree,vegetative,AutV9, Farnesene<(E)-beta->,12232359,200,3,45270178,0.810623652,0.202655913
+cbd,1c,aphidfree,vegetative,AutV9,Humulene<alpha->,14042307,200,3,45270178,0.930566719,0.23264168
+cbd,1c,aphidfree,vegetative,AutV9,"(E,E)- alpha-farnesene-",2330154,200,3,45270178,0.15441649,0.038604123
+cbd,1c,aphidfree,vegetative,AutV9,Caryophyllene oxide,3747316,200,3,45270178,0.248330104,0.062082526
+cbd,1c,aphidfree,vegetative,AutV10, Pinene<alpha->,13438472,200,3,42833375,0.941215022,0.235303756
+cbd,1c,aphidfree,vegetative,AutV10,Pinene<beta->,29599063,200,3,42833375,2.073084108,0.518271027
+cbd,1c,aphidfree,vegetative,AutV10,beta-Myrcene,407780152,200,3,42833375,28.56044979,7.140112447
+cbd,1c,aphidfree,vegetative,AutV10,Limonene,204412771,200,3,42833375,14.31683385,3.579208462
+cbd,1c,aphidfree,vegetative,AutV10,Ocimene<(E)-beta->,2552908,200,3,42833375,0.178802721,0.04470068
+cbd,1c,aphidfree,vegetative,AutV10,Naphtalenone-acetyl,6218844,200,3,42833375,0.435560635,0.108890159
+cbd,1c,aphidfree,vegetative,AutV10,"Cyclopentanone, 2-cyclopentylidene",2629381,200,3,42833375,0.184158801,0.0460397
+cbd,1c,aphidfree,vegetative,AutV10,Caryophyllene,194495128,200,3,42833375,13.62221361,3.405553403
+cbd,1c,aphidfree,vegetative,AutV10,Bergamotene <-alpha->,8861487,200,3,42833375,0.620648291,0.155162073
+cbd,1c,aphidfree,vegetative,AutV10, Farnesene<(E)-beta->,21814518,200,3,42833375,1.527863588,0.381965897
+cbd,1c,aphidfree,vegetative,AutV10,Humulene<alpha->,62871907,200,3,42833375,4.403475584,1.100868896
+cbd,1c,aphidfree,vegetative,AutV10,"(E,E)- alpha-farnesene-",18111882,200,3,42833375,1.268535249,0.317133812
+cbd,1c,aphidfree,vegetative,AutV10,Caryophyllene oxide,6207502,200,3,42833375,0.434766254,0.108691564
+cbd,2c,aphidfree,vegetative,AutV11, Pinene<alpha->,22046628,200,3,35987510,1.837856634,0.459464159
+cbd,2c,aphidfree,vegetative,AutV11,Pinene<beta->,49743875,200,3,35987510,4.146761613,1.036690403
+cbd,2c,aphidfree,vegetative,AutV11,beta-Myrcene,425656299,200,3,35987510,35.48366911,8.870917278
+cbd,2c,aphidfree,vegetative,AutV11,Limonene,295224104,200,3,35987510,24.61054716,6.15263679
+cbd,2c,aphidfree,vegetative,AutV11,Ocimene<(E)-beta->,9615453,200,3,35987510,0.801565849,0.200391462
+cbd,2c,aphidfree,vegetative,AutV11,Naphtalenone-acetyl,3739575,200,3,35987510,0.311739406,0.077934852
+cbd,2c,aphidfree,vegetative,AutV11,"Cyclopentanone, 2-cyclopentylidene",2428624,200,3,35987510,0.202455574,0.050613894
+cbd,2c,aphidfree,vegetative,AutV11,Caryophyllene,282261968,200,3,35987510,23.52999427,5.882498567
+cbd,2c,aphidfree,vegetative,AutV11,Bergamotene <-alpha->,25243279,200,3,35987510,2.104336671,0.526084168
+cbd,2c,aphidfree,vegetative,AutV11, Farnesene<(E)-beta->,34250386,200,3,35987510,2.855189425,0.713797356
+cbd,2c,aphidfree,vegetative,AutV11,Humulene<alpha->,89752274,200,3,35987510,7.481951988,1.870487997
+cbd,2c,aphidfree,vegetative,AutV11,"(E,E)- alpha-farnesene-",53200937,200,3,35987510,4.434950098,1.108737524
+cbd,2c,aphidfree,vegetative,AutV11,Caryophyllene oxide,30625790,200,3,35987510,2.553034928,0.638258732
+cbd,2c,aphidfree,vegetative,AutV12, Pinene<alpha->,11327146,200,3,28227106,1.203858376,0.300964594
+cbd,2c,aphidfree,vegetative,AutV12,Pinene<beta->,28855213,200,3,28227106,3.066755728,0.766688932
+cbd,2c,aphidfree,vegetative,AutV12,beta-Myrcene,406827921,200,3,28227106,43.23800545,10.80950136
+cbd,2c,aphidfree,vegetative,AutV12,Limonene,196617238,200,3,28227106,20.89664148,5.224160369
+cbd,2c,aphidfree,vegetative,AutV12,Ocimene<(E)-beta->,7262880,200,3,28227106,0.771904849,0.192976212
+cbd,2c,aphidfree,vegetative,AutV12,Naphtalenone-acetyl,2151949,200,3,28227106,0.228710906,0.057177727
+cbd,2c,aphidfree,vegetative,AutV12,"Cyclopentanone, 2-cyclopentylidene",2817282,200,3,28227106,0.299423044,0.074855761
+cbd,2c,aphidfree,vegetative,AutV12,Caryophyllene,73327804,200,3,28227106,7.793339211,1.948334803
+cbd,2c,aphidfree,vegetative,AutV12,Bergamotene <-alpha->,36826325,200,3,28227106,3.913932055,0.978483014
+cbd,2c,aphidfree,vegetative,AutV12, Farnesene<(E)-beta->,71683040,200,3,28227106,7.618532343,1.904633086
+cbd,2c,aphidfree,vegetative,AutV12,Humulene<alpha->,19311817,200,3,28227106,2.052475766,0.513118941
+cbd,2c,aphidfree,vegetative,AutV12,"(E,E)- alpha-farnesene-",14077877,200,3,28227106,1.496208325,0.374052081
+cbd,2c,aphidfree,vegetative,AutV12,Caryophyllene oxide,7589690,200,3,28227106,0.806638484,0.201659621
+cbd,2c,aphidfree,vegetative,AutV14, Pinene<alpha->,6840776,200,3,30767699,0.667008865,0.166752216
+cbd,2c,aphidfree,vegetative,AutV14,Pinene<beta->,22145867,200,3,30767699,2.159329529,0.539832382
+cbd,2c,aphidfree,vegetative,AutV14,beta-Myrcene,572613778,200,3,30767699,55.83262284,13.95815571
+cbd,2c,aphidfree,vegetative,AutV14,Limonene,221914020,200,3,30767699,21.63769413,5.409423532
+cbd,2c,aphidfree,vegetative,AutV14,Ocimene<(E)-beta->,7358177,200,3,30767699,0.717457974,0.179364494
+cbd,2c,aphidfree,vegetative,AutV14,Naphtalenone-acetyl,1736913,200,3,30767699,0.169357449,0.042339362
+cbd,2c,aphidfree,vegetative,AutV14,"Cyclopentanone, 2-cyclopentylidene",2390168,200,3,30767699,0.233052982,0.058263245
+cbd,2c,aphidfree,vegetative,AutV14,Caryophyllene,99332670,200,3,30767699,9.685417489,2.421354372
+cbd,2c,aphidfree,vegetative,AutV14,Bergamotene <-alpha->,20638997,200,3,30767699,2.01240239,0.503100597
+cbd,2c,aphidfree,vegetative,AutV14, Farnesene<(E)-beta->,38330488,200,3,30767699,3.737408638,0.934352159
+cbd,2c,aphidfree,vegetative,AutV14,Humulene<alpha->,27721736,200,3,30767699,2.703003822,0.675750956
+cbd,2c,aphidfree,vegetative,AutV14,"(E,E)- alpha-farnesene-",7007575,200,3,30767699,0.683272578,0.170818144
+cbd,2c,aphidfree,vegetative,AutV14,Caryophyllene oxide,9294083,200,3,30767699,0.906218206,0.226554552
+cbd,2c,aphidfree,vegetative,AutV15, Pinene<alpha->,4969767,200,3,32527272,0.458363093,0.114590773
+cbd,2c,aphidfree,vegetative,AutV15,Pinene<beta->,19129452,200,3,32527272,1.764315065,0.441078766
+cbd,2c,aphidfree,vegetative,AutV15,beta-Myrcene,789518188,200,3,32527272,72.81749801,18.2043745
+cbd,2c,aphidfree,vegetative,AutV15,Limonene,212811914,200,3,32527272,19.62770631,4.906926578
+cbd,2c,aphidfree,vegetative,AutV15,Ocimene<(E)-beta->,345138424,200,3,32527272,31.83221981,7.958054952
+cbd,2c,aphidfree,vegetative,AutV15,Naphtalenone-acetyl,2987652,200,3,32527272,0.275552035,0.068888009
+cbd,2c,aphidfree,vegetative,AutV15,"Cyclopentanone, 2-cyclopentylidene",5171143,200,3,32527272,0.476936062,0.119234015
+cbd,2c,aphidfree,vegetative,AutV15,Caryophyllene,188193018,200,3,32527272,17.35709819,4.339274548
+cbd,2c,aphidfree,vegetative,AutV15,Bergamotene <-alpha->,42914161,200,3,32527272,3.957985871,0.989496468
+cbd,2c,aphidfree,vegetative,AutV15, Farnesene<(E)-beta->,73756996,200,3,32527272,6.802629744,1.700657436
+cbd,2c,aphidfree,vegetative,AutV15,Humulene<alpha->,60643687,200,3,32527272,5.593185343,1.398296336
+cbd,2c,aphidfree,vegetative,AutV15,"(E,E)- alpha-farnesene-",47823315,200,3,32527272,4.410758609,1.102689652
+cbd,2c,aphidfree,vegetative,AutV15,Caryophyllene oxide,30752862,200,3,32527272,2.836345636,0.709086409
+cbd,2c,aphidfree,vegetative,AutV16, Pinene<alpha->,8141145,200,3,28386014,0.860403824,0.215100956
+cbd,2c,aphidfree,vegetative,AutV16,Pinene<beta->,28667063,200,3,28386014,3.029702902,0.757425726
+cbd,2c,aphidfree,vegetative,AutV16,beta-Myrcene,702830000,200,3,28386014,74.27918552,18.56979638
+cbd,2c,aphidfree,vegetative,AutV16,Limonene,277040731,200,3,28386014,29.27928497,7.319821242
+cbd,2c,aphidfree,vegetative,AutV16,Ocimene<(E)-beta->,7084088,200,3,28386014,0.748687857,0.187171964
+cbd,2c,aphidfree,vegetative,AutV16,Naphtalenone-acetyl,1545794,200,3,28386014,0.163368552,0.040842138
+cbd,2c,aphidfree,vegetative,AutV16,"Cyclopentanone, 2-cyclopentylidene",980204,200,3,28386014,0.103593692,0.025898423
+cbd,2c,aphidfree,vegetative,AutV16,Caryophyllene,141876008,200,3,28386014,14.99428641,3.748571603
+cbd,2c,aphidfree,vegetative,AutV16,Bergamotene <-alpha->,6914526,200,3,28386014,0.730767553,0.182691888
+cbd,2c,aphidfree,vegetative,AutV16, Farnesene<(E)-beta->,19718726,200,3,28386014,2.083990306,0.520997576
+cbd,2c,aphidfree,vegetative,AutV16,Humulene<alpha->,41458230,200,3,28386014,4.381548251,1.095387063
+cbd,2c,aphidfree,vegetative,AutV16,"(E,E)- alpha-farnesene-",26045149,200,3,28386014,2.752603694,0.688150924
+cbd,2c,aphidfree,vegetative,AutV16,Caryophyllene oxide,19281025,200,3,28386014,2.037731504,0.509432876
+cbd,2c,aphidfree,vegetative,AutV17, Pinene<alpha->,15704583,200,3,29974122,1.571814147,0.392953537
+cbd,2c,aphidfree,vegetative,AutV17,Pinene<beta->,32377690,200,3,29974122,3.240564311,0.810141078
+cbd,2c,aphidfree,vegetative,AutV17,beta-Myrcene,529201293,200,3,29974122,52.96581761,13.2414544
+cbd,2c,aphidfree,vegetative,AutV17,Limonene,253768960,200,3,29974122,25.39880501,6.349701252
+cbd,2c,aphidfree,vegetative,AutV17,Ocimene<(E)-beta->,4005106,200,3,29974122,0.400856379,0.100214095
+cbd,2c,aphidfree,vegetative,AutV17,Naphtalenone-acetyl,1363176,200,3,29974122,0.136435289,0.034108822
+cbd,2c,aphidfree,vegetative,AutV17,"Cyclopentanone, 2-cyclopentylidene",526802,200,3,29974122,0.052725681,0.01318142
+cbd,2c,aphidfree,vegetative,AutV17,Caryophyllene,63591343,200,3,29974122,6.364624425,1.591156106
+cbd,2c,aphidfree,vegetative,AutV17,Bergamotene <-alpha->,10818544,200,3,29974122,1.082788413,0.270697103
+cbd,2c,aphidfree,vegetative,AutV17, Farnesene<(E)-beta->,18725202,200,3,29974122,1.87413683,0.468534208
+cbd,2c,aphidfree,vegetative,AutV17,Humulene<alpha->,14624370,200,3,29974122,1.463699587,0.365924897
+cbd,2c,aphidfree,vegetative,AutV17,"(E,E)- alpha-farnesene-",2149387,200,3,29974122,0.215124266,0.053781067
+cbd,2c,aphidfree,vegetative,AutV17,Caryophyllene oxide,2281469,200,3,29974122,0.228343869,0.057085967
+cbd,2c,aphidfree,vegetative,AutV18, Pinene<alpha->,24009171,200,3,39391437,1.828506866,0.457126716
+cbd,2c,aphidfree,vegetative,AutV18,Pinene<beta->,55034794,200,3,39391437,4.191377481,1.04784437
+cbd,2c,aphidfree,vegetative,AutV18,beta-Myrcene,917902843,200,3,39391437,69.9062725,17.47656812
+cbd,2c,aphidfree,vegetative,AutV18,Limonene,264540524,200,3,39391437,20.14705815,5.036764538
+cbd,2c,aphidfree,vegetative,AutV18,Ocimene<(E)-beta->,343969856,200,3,39391437,26.19629154,6.549072886
+cbd,2c,aphidfree,vegetative,AutV18,Naphtalenone-acetyl,2211327,200,3,39391437,0.168411754,0.042102939
+cbd,2c,aphidfree,vegetative,AutV18,"Cyclopentanone, 2-cyclopentylidene",2711996,200,3,39391437,0.206542046,0.051635512
+cbd,2c,aphidfree,vegetative,AutV18,Caryophyllene,91288913,200,3,39391437,6.952443471,1.738110868
+cbd,2c,aphidfree,vegetative,AutV18,Bergamotene <-alpha->,12028129,200,3,39391437,0.916046475,0.229011619
+cbd,2c,aphidfree,vegetative,AutV18, Farnesene<(E)-beta->,12520901,200,3,39391437,0.953575342,0.238393835
+cbd,2c,aphidfree,vegetative,AutV18,Humulene<alpha->,23715522,200,3,39391437,1.806142944,0.451535736
+cbd,2c,aphidfree,vegetative,AutV18,"(E,E)- alpha-farnesene-",17917701,200,3,39391437,1.364588527,0.341147132
+cbd,2c,aphidfree,vegetative,AutV18,Caryophyllene oxide,16011926,200,3,39391437,1.219447211,0.304861803
+cbd,2c,aphidfree,vegetative,AutV19, Pinene<alpha->,2295258,200,3,34048661,0.202233327,0.050558332
+cbd,2c,aphidfree,vegetative,AutV19,Pinene<beta->,5240420,200,3,34048661,0.46172917,0.115432293
+cbd,2c,aphidfree,vegetative,AutV19,beta-Myrcene,164929600,200,3,34048661,14.53181375,3.632953437
+cbd,2c,aphidfree,vegetative,AutV19,Limonene,47963711,200,3,34048661,4.226043808,1.056510952
+cbd,2c,aphidfree,vegetative,AutV19,Ocimene<(E)-beta->,3042011,200,3,34048661,0.26802913,0.067007283
+cbd,2c,aphidfree,vegetative,AutV19,Naphtalenone-acetyl,2006781,200,3,34048661,0.176815852,0.044203963
+cbd,2c,aphidfree,vegetative,AutV19,"Cyclopentanone, 2-cyclopentylidene",1554196,200,3,34048661,0.136938953,0.034234738
+cbd,2c,aphidfree,vegetative,AutV19,Caryophyllene,21851910,200,3,34048661,1.925354128,0.481338532
+cbd,2c,aphidfree,vegetative,AutV19,Bergamotene <-alpha->,3309790,200,3,34048661,0.291622922,0.07290573
+cbd,2c,aphidfree,vegetative,AutV19, Farnesene<(E)-beta->,5174772,200,3,34048661,0.455944978,0.113986245
+cbd,2c,aphidfree,vegetative,AutV19,Humulene<alpha->,4466120,200,3,34048661,0.393506223,0.098376556
+cbd,2c,aphidfree,vegetative,AutV19,"(E,E)- alpha-farnesene-",2001368,200,3,34048661,0.176338917,0.044084729
+cbd,2c,aphidfree,vegetative,AutV19,Caryophyllene oxide,1758374,200,3,34048661,0.154928912,0.038732228
+cbd,2c,aphidfree,vegetative,AutV20, Pinene<alpha->,16425873,200,3,38114362,1.292888466,0.323222116
+cbd,2c,aphidfree,vegetative,AutV20,Pinene<beta->,34984735,200,3,38114362,2.753665534,0.688416384
+cbd,2c,aphidfree,vegetative,AutV20,beta-Myrcene,524224122,200,3,38114362,41.26193601,10.315484
+cbd,2c,aphidfree,vegetative,AutV20,Limonene,209531461,200,3,38114362,16.49232337,4.123080842
+cbd,2c,aphidfree,vegetative,AutV20,Ocimene<(E)-beta->,2265368,200,3,38114362,0.178308219,0.044577055
+cbd,2c,aphidfree,vegetative,AutV20,Naphtalenone-acetyl,1291572,200,3,38114362,0.101660261,0.025415065
+cbd,2c,aphidfree,vegetative,AutV20,"Cyclopentanone, 2-cyclopentylidene",817091,200,3,38114362,0.064313631,0.016078408
+cbd,2c,aphidfree,vegetative,AutV20,Caryophyllene,115031162,200,3,38114362,9.054158797,2.263539699
+cbd,2c,aphidfree,vegetative,AutV20,Bergamotene <-alpha->,4075680,200,3,38114362,0.320798758,0.08019969
+cbd,2c,aphidfree,vegetative,AutV20, Farnesene<(E)-beta->,9678778,200,3,38114362,0.761821331,0.190455333
+cbd,2c,aphidfree,vegetative,AutV20,Humulene<alpha->,32808133,200,3,38114362,2.582344131,0.645586033
+cbd,2c,aphidfree,vegetative,AutV20,"(E,E)- alpha-farnesene-",16077102,200,3,38114362,1.26543653,0.316359133
+cbd,2c,aphidfree,vegetative,AutV20,Caryophyllene oxide,8709281,200,3,38114362,0.68551175,0.171377938
+cbd,1c,infested,vegetative,AutV21, Pinene<alpha->,13689015,200,3,29298244,1.401689637,0.350422409
+cbd,1c,infested,vegetative,AutV21,Pinene<beta->,35956662,200,3,29298244,3.681790144,0.920447536
+cbd,1c,infested,vegetative,AutV21,beta-Myrcene,665210074,200,3,29298244,68.11432869,17.02858217
+cbd,1c,infested,vegetative,AutV21,Limonene,259822767,200,3,29298244,26.60460815,6.651152037
+cbd,1c,infested,vegetative,AutV21,Ocimene<(E)-beta->,6068045,200,3,29298244,0.621338774,0.155334693
+cbd,1c,infested,vegetative,AutV21,Naphtalenone-acetyl,3685474,200,3,29298244,0.377374903,0.094343726
+cbd,1c,infested,vegetative,AutV21,"Cyclopentanone, 2-cyclopentylidene",2656344,200,3,29298244,0.271996916,0.067999229
+cbd,1c,infested,vegetative,AutV21,Caryophyllene,131092922,200,3,29298244,13.42328796,3.355821991
+cbd,1c,infested,vegetative,AutV21,Bergamotene <-alpha->,26758424,200,3,29298244,2.739934584,0.684983646
+cbd,1c,infested,vegetative,AutV21, Farnesene<(E)-beta->,47862935,200,3,29298244,4.90093553,1.225233883
+cbd,1c,infested,vegetative,AutV21,Humulene<alpha->,36872378,200,3,29298244,3.775555081,0.94388877
+cbd,1c,infested,vegetative,AutV21,"(E,E)- alpha-farnesene-",4100869,200,3,29298244,0.419909364,0.104977341
+cbd,1c,infested,vegetative,AutV21,Caryophyllene oxide,3757272,200,3,29298244,0.384726675,0.096181669
+cbd,1c,infested,vegetative,AutV22, Pinene<alpha->,13231280,200,3,32917000,1.205876599,0.30146915
+cbd,1c,infested,vegetative,AutV22,Pinene<beta->,37705558,200,3,32917000,3.43642112,0.85910528
+cbd,1c,infested,vegetative,AutV22,beta-Myrcene,798117029,200,3,32917000,72.73904326,18.18476082
+cbd,1c,infested,vegetative,AutV22,Limonene,311053991,200,3,32917000,28.34893742,7.087234355
+cbd,1c,infested,vegetative,AutV22,Ocimene<(E)-beta->,6412717,200,3,32917000,0.584444239,0.14611106
+cbd,1c,infested,vegetative,AutV22,Naphtalenone-acetyl,3928953,200,3,32917000,0.358078166,0.089519542
+cbd,1c,infested,vegetative,AutV22,"Cyclopentanone, 2-cyclopentylidene",3811506,200,3,32917000,0.347374244,0.086843561
+cbd,1c,infested,vegetative,AutV22,Caryophyllene,74630550,200,3,32917000,6.801702768,1.700425692
+cbd,1c,infested,vegetative,AutV22,Bergamotene <-alpha->,29482374,200,3,32917000,2.686973965,0.671743491
+cbd,1c,infested,vegetative,AutV22, Farnesene<(E)-beta->,45126640,200,3,32917000,4.112766048,1.028191512
+cbd,1c,infested,vegetative,AutV22,Humulene<alpha->,21856614,200,3,32917000,1.991975028,0.497993757
+cbd,1c,infested,vegetative,AutV22,"(E,E)- alpha-farnesene-",10185402,200,3,32917000,0.928280402,0.232070101
+cbd,1c,infested,vegetative,AutV22,Caryophyllene oxide,1454137,200,3,32917000,0.1325276,0.0331319
+cbd,1c,infested,vegetative,AutV23, Pinene<alpha->,3278211,200,3,31376957,0.313434888,0.078358722
+cbd,1c,infested,vegetative,AutV23,Pinene<beta->,7174655,200,3,31376957,0.685980001,0.171495
+cbd,1c,infested,vegetative,AutV23,beta-Myrcene,116501759,200,3,31376957,11.13891564,2.784728909
+cbd,1c,infested,vegetative,AutV23,Limonene,62638341,200,3,31376957,5.988949884,1.497237471
+cbd,1c,infested,vegetative,AutV23,Ocimene<(E)-beta->,386042,200,3,31376957,0.03691008,0.00922752
+cbd,1c,infested,vegetative,AutV23,Naphtalenone-acetyl,2428885,200,3,31376957,0.232229499,0.058057375
+cbd,1c,infested,vegetative,AutV23,"Cyclopentanone, 2-cyclopentylidene",1946151,200,3,31376957,0.186074545,0.046518636
+cbd,1c,infested,vegetative,AutV23,Caryophyllene,42501338,200,3,31376957,4.06361949,1.015904872
+cbd,1c,infested,vegetative,AutV23,Bergamotene <-alpha->,14288571,200,3,31376957,1.366152651,0.341538163
+cbd,1c,infested,vegetative,AutV23, Farnesene<(E)-beta->,15779986,200,3,31376957,1.508749175,0.377187294
+cbd,1c,infested,vegetative,AutV23,Humulene<alpha->,10945124,200,3,31376957,1.046480447,0.261620112
+cbd,1c,infested,vegetative,AutV23,"(E,E)- alpha-farnesene-",5196723,200,3,31376957,0.496866825,0.124216706
+cbd,1c,infested,vegetative,AutV23,Caryophyllene oxide,3174572,200,3,31376957,0.303525801,0.07588145
+cbd,1c,infested,vegetative,AutV24, Pinene<alpha->,7130239,200,3,41658289,0.51348045,0.128370113
+cbd,1c,infested,vegetative,AutV24,Pinene<beta->,22625500,200,3,41658289,1.629363606,0.407340902
+cbd,1c,infested,vegetative,AutV24,beta-Myrcene,665727367,200,3,41658289,47.94200984,11.98550246
+cbd,1c,infested,vegetative,AutV24,Limonene,206730943,200,3,41658289,14.88762126,3.721905315
+cbd,1c,infested,vegetative,AutV24,Ocimene<(E)-beta->,294039946,200,3,41658289,21.17513367,5.293783417
+cbd,1c,infested,vegetative,AutV24,Naphtalenone-acetyl,5007611,200,3,41658289,0.3606205,0.090155125
+cbd,1c,infested,vegetative,AutV24,"Cyclopentanone, 2-cyclopentylidene",5909079,200,3,41658289,0.425539249,0.106384812
+cbd,1c,infested,vegetative,AutV24,Caryophyllene,213704531,200,3,41658289,15.38982057,3.847455143
+cbd,1c,infested,vegetative,AutV24,Bergamotene <-alpha->,51838130,200,3,41658289,3.733095951,0.933273988
+cbd,1c,infested,vegetative,AutV24, Farnesene<(E)-beta->,63402055,200,3,41658289,4.565865991,1.141466498
+cbd,1c,infested,vegetative,AutV24,Humulene<alpha->,71774358,200,3,41658289,5.168793034,1.292198259
+cbd,1c,infested,vegetative,AutV24,"(E,E)- alpha-farnesene-",46712632,200,3,41658289,3.36398588,0.84099647
+cbd,1c,infested,vegetative,AutV24,Caryophyllene oxide,19590881,200,3,41658289,1.410827099,0.352706775
+cbd,1c,infested,vegetative,AutV25, Pinene<alpha->,5978847,200,3,39032917,0.459523458,0.114880865
+cbd,1c,infested,vegetative,AutV25,Pinene<beta->,11658970,200,3,39032917,0.896087525,0.224021881
+cbd,1c,infested,vegetative,AutV25,beta-Myrcene,203290763,200,3,39032917,15.62456347,3.906140867
+cbd,1c,infested,vegetative,AutV25,Limonene,92641205,200,3,39032917,7.120236876,1.780059219
+cbd,1c,infested,vegetative,AutV25,Ocimene<(E)-beta->,1158147,200,3,39032917,0.089013101,0.022253275
+cbd,1c,infested,vegetative,AutV25,Naphtalenone-acetyl,3785137,200,3,39032917,0.290918842,0.07272971
+cbd,1c,infested,vegetative,AutV25,"Cyclopentanone, 2-cyclopentylidene",3026763,200,3,39032917,0.232631576,0.058157894
+cbd,1c,infested,vegetative,AutV25,Caryophyllene,74724733,200,3,39032917,5.743208969,1.435802242
+cbd,1c,infested,vegetative,AutV25,Bergamotene <-alpha->,17225914,200,3,39032917,1.323952858,0.330988214
+cbd,1c,infested,vegetative,AutV25, Farnesene<(E)-beta->,34676792,200,3,39032917,2.665196045,0.666299011
+cbd,1c,infested,vegetative,AutV25,Humulene<alpha->,20222051,200,3,39032917,1.554230574,0.388557644
+cbd,1c,infested,vegetative,AutV25,"(E,E)- alpha-farnesene-",5450081,200,3,39032917,0.418883452,0.104720863
+cbd,1c,infested,vegetative,AutV25,Caryophyllene oxide,2493326,200,3,39032917,0.191632565,0.047908141
+cbd,1c,infested,vegetative,AutV26, Pinene<alpha->,11986129,200,3,37662125,0.954762563,0.238690641
+cbd,1c,infested,vegetative,AutV26,Pinene<beta->,29822049,200,3,37662125,2.375493868,0.593873467
+cbd,1c,infested,vegetative,AutV26,beta-Myrcene,554679486,200,3,37662125,44.18333958,11.04583489
+cbd,1c,infested,vegetative,AutV26,Limonene,227660756,200,3,37662125,18.13445917,4.533614792
+cbd,1c,infested,vegetative,AutV26,Ocimene<(E)-beta->,6371483,200,3,37662125,0.507524443,0.126881111
+cbd,1c,infested,vegetative,AutV26,Naphtalenone-acetyl,3406932,200,3,37662125,0.271381288,0.067845322
+cbd,1c,infested,vegetative,AutV26,"Cyclopentanone, 2-cyclopentylidene",3091410,200,3,37662125,0.246248187,0.061562047
+cbd,1c,infested,vegetative,AutV26,Caryophyllene,129922134,200,3,37662125,10.34902842,2.587257105
+cbd,1c,infested,vegetative,AutV26,Bergamotene <-alpha->,40197782,200,3,37662125,3.201979336,0.800494834
+cbd,1c,infested,vegetative,AutV26, Farnesene<(E)-beta->,70724373,200,3,37662125,5.633593936,1.408398484
+cbd,1c,infested,vegetative,AutV26,Humulene<alpha->,43180388,200,3,37662125,3.439560673,0.859890168
+cbd,1c,infested,vegetative,AutV26,"(E,E)- alpha-farnesene-",12731259,200,3,37662125,1.014116357,0.253529089
+cbd,1c,infested,vegetative,AutV26,Caryophyllene oxide,5024125,200,3,37662125,0.400199803,0.100049951
+cbd,1c,infested,vegetative,AutV27, Pinene<alpha->,3407715,200,3,33798068,0.302477201,0.0756193
+cbd,1c,infested,vegetative,AutV27,Pinene<beta->,6706775,200,3,33798068,0.595309915,0.148827479
+cbd,1c,infested,vegetative,AutV27,beta-Myrcene,109472681,200,3,33798068,9.717065573,2.429266393
+cbd,1c,infested,vegetative,AutV27,Limonene,65920686,200,3,33798068,5.851282919,1.46282073
+cbd,1c,infested,vegetative,AutV27,Ocimene<(E)-beta->,5612740,200,3,33798068,0.498200666,0.124550167
+cbd,1c,infested,vegetative,AutV27,Naphtalenone-acetyl,4601465,200,3,33798068,0.408437399,0.10210935
+cbd,1c,infested,vegetative,AutV27,"Cyclopentanone, 2-cyclopentylidene",2253626,200,3,33798068,0.20003741,0.050009353
+cbd,1c,infested,vegetative,AutV27,Caryophyllene,61185960,200,3,33798068,5.431016945,1.357754236
+cbd,1c,infested,vegetative,AutV27,Bergamotene <-alpha->,15524936,200,3,33798068,1.378031667,0.344507917
+cbd,1c,infested,vegetative,AutV27, Farnesene<(E)-beta->,30624268,200,3,33798068,2.718285672,0.679571418
+cbd,1c,infested,vegetative,AutV27,Humulene<alpha->,16543609,200,3,33798068,1.468451599,0.3671129
+cbd,1c,infested,vegetative,AutV27,"(E,E)- alpha-farnesene-",18799488,200,3,33798068,1.668688991,0.417172248
+cbd,1c,infested,vegetative,AutV27,Caryophyllene oxide,4822306,200,3,33798068,0.428039792,0.107009948
+cbd,1c,infested,vegetative,AutV28, Pinene<alpha->,4826869,200,3,33341686,0.434309381,0.108577345
+cbd,1c,infested,vegetative,AutV28,Pinene<beta->,10334418,200,3,33341686,0.929864615,0.232466154
+cbd,1c,infested,vegetative,AutV28,beta-Myrcene,198995345,200,3,33341686,17.90509439,4.476273598
+cbd,1c,infested,vegetative,AutV28,Limonene,101592290,200,3,33341686,9.141015544,2.285253886
+cbd,1c,infested,vegetative,AutV28,Ocimene<(E)-beta->,4787822,200,3,33341686,0.430796031,0.107699008
+cbd,1c,infested,vegetative,AutV28,Naphtalenone-acetyl,4883043,200,3,33341686,0.439363774,0.109840944
+cbd,1c,infested,vegetative,AutV28,"Cyclopentanone, 2-cyclopentylidene",3757138,200,3,33341686,0.338057709,0.084514427
+cbd,1c,infested,vegetative,AutV28,Caryophyllene,64256671,200,3,33341686,5.781651624,1.445412906
+cbd,1c,infested,vegetative,AutV28,Bergamotene <-alpha->,14014860,200,3,33341686,1.261021413,0.315255353
+cbd,1c,infested,vegetative,AutV28, Farnesene<(E)-beta->,33527734,200,3,33341686,3.016740125,0.754185031
+cbd,1c,infested,vegetative,AutV28,Humulene<alpha->,16535440,200,3,33341686,1.487816783,0.371954196
+cbd,1c,infested,vegetative,AutV28,"(E,E)- alpha-farnesene-",9181700,200,3,33341686,0.826145984,0.206536496
+cbd,1c,infested,vegetative,AutV28,Caryophyllene oxide,4722696,200,3,33341686,0.424936159,0.10623404
+cbd,1c,infested,vegetative,AutV29, Pinene<alpha->,2666458,200,3,29303849,0.272980317,0.068245079
+cbd,1c,infested,vegetative,AutV29,Pinene<beta->,5579269,200,3,29303849,0.571181178,0.142795295
+cbd,1c,infested,vegetative,AutV29,beta-Myrcene,132047558,200,3,29303849,13.51845193,3.379612982
+cbd,1c,infested,vegetative,AutV29,Limonene,63630705,200,3,29303849,6.514233506,1.628558376
+cbd,1c,infested,vegetative,AutV29,Ocimene<(E)-beta->,7614838,200,3,29303849,0.779573837,0.194893459
+cbd,1c,infested,vegetative,AutV29,Naphtalenone-acetyl,4216707,200,3,29303849,0.431688035,0.107922009
+cbd,1c,infested,vegetative,AutV29,"Cyclopentanone, 2-cyclopentylidene",2408138,200,3,29303849,0.246534645,0.061633661
+cbd,1c,infested,vegetative,AutV29,Caryophyllene,42700894,200,3,29303849,4.371530921,1.09288273
+cbd,1c,infested,vegetative,AutV29,Bergamotene <-alpha->,8306763,200,3,29303849,0.850410095,0.212602524
+cbd,1c,infested,vegetative,AutV29, Farnesene<(E)-beta->,16664054,200,3,29303849,1.705993025,0.426498256
+cbd,1c,infested,vegetative,AutV29,Humulene<alpha->,10064808,200,3,29303849,1.030391059,0.257597765
+cbd,1c,infested,vegetative,AutV29,"(E,E)- alpha-farnesene-",8312843,200,3,29303849,0.851032538,0.212758135
+cbd,1c,infested,vegetative,AutV29,Caryophyllene oxide,2578917,200,3,29303849,0.264018252,0.066004563
+cbd,1c,infested,vegetative,AutV30, Pinene<alpha->,8040100,200,3,34550120,0.698124927,0.174531232
+cbd,1c,infested,vegetative,AutV30,Pinene<beta->,16773655,200,3,34550120,1.456462814,0.364115704
+cbd,1c,infested,vegetative,AutV30,beta-Myrcene,350379499,200,3,34550120,30.42358455,7.605896137
+cbd,1c,infested,vegetative,AutV30,Limonene,109302569,200,3,34550120,9.490783447,2.372695862
+cbd,1c,infested,vegetative,AutV30,Ocimene<(E)-beta->,154780687,200,3,34550120,13.43966565,3.359916413
+cbd,1c,infested,vegetative,AutV30,Naphtalenone-acetyl,4410846,200,3,34550120,0.382995428,0.095748857
+cbd,1c,infested,vegetative,AutV30,"Cyclopentanone, 2-cyclopentylidene",2521029,200,3,34550120,0.218901903,0.054725476
+cbd,1c,infested,vegetative,AutV30,Caryophyllene,43656094,200,3,34550120,3.79067517,0.947668792
+cbd,1c,infested,vegetative,AutV30,Bergamotene <-alpha->,4476465,200,3,34550120,0.388693151,0.097173288
+cbd,1c,infested,vegetative,AutV30, Farnesene<(E)-beta->,5983957,200,3,34550120,0.519589252,0.129897313
+cbd,1c,infested,vegetative,AutV30,Humulene<alpha->,10538645,200,3,34550120,0.915074535,0.228768634
+cbd,1c,infested,vegetative,AutV30,"(E,E)- alpha-farnesene-",11662359,200,3,34550120,1.012647047,0.253161762
+cbd,1c,infested,vegetative,AutV30,Caryophyllene oxide,3944990,200,3,34550120,0.342544975,0.085636244
+cbd,2c,infested,vegetative,AutV31, Pinene<alpha->,15690803,200,3,38301143,1.229007944,0.307251986
+cbd,2c,infested,vegetative,AutV31,Pinene<beta->,33339187,200,3,38301143,2.611346638,0.652836659
+cbd,2c,infested,vegetative,AutV31,beta-Myrcene,415337258,200,3,38301143,32.53197363,8.132993407
+cbd,2c,infested,vegetative,AutV31,Limonene,196051122,200,3,38301143,15.35602648,3.839006619
+cbd,2c,infested,vegetative,AutV31,Ocimene<(E)-beta->,2809928,200,3,38301143,0.220092231,0.055023058
+cbd,2c,infested,vegetative,AutV31,Naphtalenone-acetyl,5691658,200,3,38301143,0.445808471,0.111452118
+cbd,2c,infested,vegetative,AutV31,"Cyclopentanone, 2-cyclopentylidene",4343383,200,3,38301143,0.340202615,0.085050654
+cbd,2c,infested,vegetative,AutV31,Caryophyllene,135743902,200,3,38301143,10.63236431,2.658091078
+cbd,2c,infested,vegetative,AutV31,Bergamotene <-alpha->,36615174,200,3,38301143,2.867943706,0.716985927
+cbd,2c,infested,vegetative,AutV31, Farnesene<(E)-beta->,50873163,200,3,38301143,3.984724137,0.996181034
+cbd,2c,infested,vegetative,AutV31,Humulene<alpha->,40449519,200,3,38301143,3.168275083,0.792068771
+cbd,2c,infested,vegetative,AutV31,"(E,E)- alpha-farnesene-",25057193,200,3,38301143,1.962645841,0.49066146
+cbd,2c,infested,vegetative,AutV31,Caryophyllene oxide,6777836,200,3,38301143,0.530885149,0.132721287
+cbd,2c,infested,vegetative,AutV32, Pinene<alpha->,10138725,200,3,46060090,0.660358566,0.165089642
+cbd,2c,infested,vegetative,AutV32,Pinene<beta->,29407149,200,3,46060090,1.915355506,0.478838877
+cbd,2c,infested,vegetative,AutV32,beta-Myrcene,705443822,200,3,46060090,45.94718478,11.48679619
+cbd,2c,infested,vegetative,AutV32,Limonene,224619778,200,3,46060090,14.63000472,3.657501179
+cbd,2c,infested,vegetative,AutV32,Ocimene<(E)-beta->,279807296,200,3,46060090,18.22449518,4.556123794
+cbd,2c,infested,vegetative,AutV32,Naphtalenone-acetyl,7493117,200,3,46060090,0.488044009,0.122011002
+cbd,2c,infested,vegetative,AutV32,"Cyclopentanone, 2-cyclopentylidene",9521248,200,3,46060090,0.620140864,0.155035216
+cbd,2c,infested,vegetative,AutV32,Caryophyllene,236812978,200,3,46060090,15.42417598,3.856043996
+cbd,2c,infested,vegetative,AutV32,Bergamotene <-alpha->,62317800,200,3,46060090,4.058902186,1.014725547
+cbd,2c,infested,vegetative,AutV32, Farnesene<(E)-beta->,101326786,200,3,46060090,6.599647504,1.649911876
+cbd,2c,infested,vegetative,AutV32,Humulene<alpha->,82759043,200,3,46060090,5.390287535,1.347571884
+cbd,2c,infested,vegetative,AutV32,"(E,E)- alpha-farnesene-",54310464,200,3,46060090,3.537365906,0.884341477
+cbd,2c,infested,vegetative,AutV32,Caryophyllene oxide,55416718,200,3,46060090,3.609418783,0.902354696
+cbd,2c,infested,vegetative,AutV33, Pinene<alpha->,9125227,200,3,36472464,0.750584907,0.187646227
+cbd,2c,infested,vegetative,AutV33,Pinene<beta->,21981648,200,3,36472464,1.808074826,0.452018706
+cbd,2c,infested,vegetative,AutV33,beta-Myrcene,480327925,200,3,36472464,39.50881342,9.877203354
+cbd,2c,infested,vegetative,AutV33,Limonene,160092838,200,3,36472464,13.16824972,3.292062431
+cbd,2c,infested,vegetative,AutV33,Ocimene<(E)-beta->,151115533,200,3,36472464,12.42983197,3.107457992
+cbd,2c,infested,vegetative,AutV33,Naphtalenone-acetyl,6629686,200,3,36472464,0.545317092,0.136329273
+cbd,2c,infested,vegetative,AutV33,"Cyclopentanone, 2-cyclopentylidene",5174211,200,3,36472464,0.425598693,0.106399673
+cbd,2c,infested,vegetative,AutV33,Caryophyllene,95120530,200,3,36472464,7.824028286,1.956007072
+cbd,2c,infested,vegetative,AutV33,Bergamotene <-alpha->,30023409,200,3,36472464,2.4695405,0.617385125
+cbd,2c,infested,vegetative,AutV33, Farnesene<(E)-beta->,57314227,200,3,36472464,4.714314914,1.178578729
+cbd,2c,infested,vegetative,AutV33,Humulene<alpha->,27852625,200,3,36472464,2.290985194,0.572746298
+cbd,2c,infested,vegetative,AutV33,"(E,E)- alpha-farnesene-",21025925,200,3,36472464,1.729462945,0.432365736
+cbd,2c,infested,vegetative,AutV33,Caryophyllene oxide,23534083,200,3,36472464,1.935768557,0.483942139
+cbd,2c,infested,vegetative,AutV34, Pinene<alpha->,5742428,200,3,36180448,0.476148996,0.119037249
+cbd,2c,infested,vegetative,AutV34,Pinene<beta->,20509538,200,3,36180448,1.700603984,0.425150996
+cbd,2c,infested,vegetative,AutV34,beta-Myrcene,760764593,200,3,36180448,63.08086011,15.77021503
+cbd,2c,infested,vegetative,AutV34,Limonene,288221803,200,3,36180448,23.89869271,5.974673178
+cbd,2c,infested,vegetative,AutV34,Ocimene<(E)-beta->,12855052,200,3,36180448,1.065911511,0.266477878
+cbd,2c,infested,vegetative,AutV34,Naphtalenone-acetyl,7558697,200,3,36180448,0.626749868,0.156687467
+cbd,2c,infested,vegetative,AutV34,"Cyclopentanone, 2-cyclopentylidene",10349831,200,3,36180448,0.858184315,0.214546079
+cbd,2c,infested,vegetative,AutV34,Caryophyllene,211080793,200,3,36180448,17.50233659,4.375584148
+cbd,2c,infested,vegetative,AutV34,Bergamotene <-alpha->,85566407,200,3,36180448,7.09497077,1.773742692
+cbd,2c,infested,vegetative,AutV34, Farnesene<(E)-beta->,133675157,200,3,36180448,11.08403829,2.771009573
+cbd,2c,infested,vegetative,AutV34,Humulene<alpha->,69495789,200,3,36180448,5.76243188,1.44060797
+cbd,2c,infested,vegetative,AutV34,"(E,E)- alpha-farnesene-",29027038,200,3,36180448,2.406855603,0.601713901
+cbd,2c,infested,vegetative,AutV34,Caryophyllene oxide,33992646,200,3,36180448,2.818592462,0.704648115
+cbd,2c,infested,vegetative,AutV35, Pinene<alpha->,0,200,3,14482524,0,0
+cbd,2c,infested,vegetative,AutV35,Pinene<beta->,3775001,200,3,14482524,0.781977161,0.19549429
+cbd,2c,infested,vegetative,AutV35,beta-Myrcene,257349881,200,3,14482524,53.30905324,13.32726331
+cbd,2c,infested,vegetative,AutV35,Limonene,76207353,200,3,14482524,15.78606457,3.946516142
+cbd,2c,infested,vegetative,AutV35,Ocimene<(E)-beta->,117862295,200,3,14482524,24.41472805,6.103682014
+cbd,2c,infested,vegetative,AutV35,Naphtalenone-acetyl,2188963,200,3,14482524,0.453435396,0.113358849
+cbd,2c,infested,vegetative,AutV35,"Cyclopentanone, 2-cyclopentylidene",1718017,200,3,14482524,0.355880715,0.088970179
+cbd,2c,infested,vegetative,AutV35,Caryophyllene,64517574,200,3,14482524,13.36457112,3.34114278
+cbd,2c,infested,vegetative,AutV35,Bergamotene <-alpha->,8935677,200,3,14482524,1.85099165,0.462747913
+cbd,2c,infested,vegetative,AutV35, Farnesene<(E)-beta->,8862679,200,3,14482524,1.835870391,0.458967598
+cbd,2c,infested,vegetative,AutV35,Humulene<alpha->,17840093,200,3,14482524,3.695507703,0.923876926
+cbd,2c,infested,vegetative,AutV35,"(E,E)- alpha-farnesene-",11889886,200,3,14482524,2.462944857,0.615736214
+cbd,2c,infested,vegetative,AutV35,Caryophyllene oxide,9059475,200,3,14482524,1.876635937,0.469158984
+cbd,2c,infested,vegetative,AutV36, Pinene<alpha->,7667559,200,3,33821297,0.680124035,0.170031009
+cbd,2c,infested,vegetative,AutV36,Pinene<beta->,20855071,200,3,33821297,1.849876219,0.462469055
+cbd,2c,infested,vegetative,AutV36,beta-Myrcene,346547116,200,3,33821297,30.73925131,7.684812827
+cbd,2c,infested,vegetative,AutV36,Limonene,195968803,200,3,33821297,17.38272808,4.34568202
+cbd,2c,infested,vegetative,AutV36,Ocimene<(E)-beta->,25350956,200,3,33821297,2.248667992,0.562166998
+cbd,2c,infested,vegetative,AutV36,Naphtalenone-acetyl,5463809,200,3,33821297,0.48464809,0.121162023
+cbd,2c,infested,vegetative,AutV36,"Cyclopentanone, 2-cyclopentylidene",5381418,200,3,33821297,0.477339884,0.119334971
+cbd,2c,infested,vegetative,AutV36,Caryophyllene,193945702,200,3,33821297,17.20327597,4.300818993
+cbd,2c,infested,vegetative,AutV36,Bergamotene <-alpha->,53569817,200,3,33821297,4.751723478,1.187930869
+cbd,2c,infested,vegetative,AutV36, Farnesene<(E)-beta->,79411056,200,3,33821297,7.04388031,1.760970078
+cbd,2c,infested,vegetative,AutV36,Humulene<alpha->,62305524,200,3,33821297,5.52659385,1.381648463
+cbd,2c,infested,vegetative,AutV36,"(E,E)- alpha-farnesene-",24590186,200,3,33821297,2.181186546,0.545296637
+cbd,2c,infested,vegetative,AutV36,Caryophyllene oxide,32514678,200,3,33821297,2.884100926,0.721025232
+cbd,2c,infested,vegetative,AutV37, Pinene<alpha->,12401612,200,3,29113067,1.277942856,0.319485714
+cbd,2c,infested,vegetative,AutV37,Pinene<beta->,36321888,200,3,29113067,3.742843858,0.935710964
+cbd,2c,infested,vegetative,AutV37,beta-Myrcene,753374994,200,3,29113067,77.63266515,19.40816629
+cbd,2c,infested,vegetative,AutV37,Limonene,344034627,200,3,29113067,35.45156823,8.862892056
+cbd,2c,infested,vegetative,AutV37,Ocimene<(E)-beta->,4352924,200,3,29113067,0.448553634,0.112138409
+cbd,2c,infested,vegetative,AutV37,Naphtalenone-acetyl,2779307,200,3,29113067,0.286397891,0.071599473
+cbd,2c,infested,vegetative,AutV37,"Cyclopentanone, 2-cyclopentylidene",2129996,200,3,29113067,0.219488658,0.054872164
+cbd,2c,infested,vegetative,AutV37,Caryophyllene,224791349,200,3,29113067,23.16396438,5.790991095
+cbd,2c,infested,vegetative,AutV37,Bergamotene <-alpha->,8786800,200,3,29113067,0.905449089,0.226362272
+cbd,2c,infested,vegetative,AutV37, Farnesene<(E)-beta->,15485877,200,3,29113067,1.595765606,0.398941401
+cbd,2c,infested,vegetative,AutV37,Humulene<alpha->,70429774,200,3,29113067,7.257542532,1.814385633
+cbd,2c,infested,vegetative,AutV37,"(E,E)- alpha-farnesene-",21482030,200,3,29113067,2.213648256,0.553412064
+cbd,2c,infested,vegetative,AutV37,Caryophyllene oxide,16683285,200,3,29113067,1.719154323,0.429788581
+cbd,2c,infested,vegetative,AutV38, Pinene<alpha->,17632938,200,3,39410173,1.342262923,0.335565731
+cbd,2c,infested,vegetative,AutV38,Pinene<beta->,34362460,200,3,39410173,2.615755582,0.653938895
+cbd,2c,infested,vegetative,AutV38,beta-Myrcene,414922567,200,3,39410173,31.58493369,7.896233423
+cbd,2c,infested,vegetative,AutV38,Limonene,205984418,200,3,39410173,15.68004419,3.920011046
+cbd,2c,infested,vegetative,AutV38,Ocimene<(E)-beta->,798044,200,3,39410173,0.060749086,0.015187272
+cbd,2c,infested,vegetative,AutV38,Naphtalenone-acetyl,1628987,200,3,39410173,0.124002526,0.031000631
+cbd,2c,infested,vegetative,AutV38,"Cyclopentanone, 2-cyclopentylidene",995126,200,3,39410173,0.075751456,0.018937864
+cbd,2c,infested,vegetative,AutV38,Caryophyllene,39577706,200,3,39410173,3.012753027,0.753188257
+cbd,2c,infested,vegetative,AutV38,Bergamotene <-alpha->,6322228,200,3,39410173,0.481263657,0.120315914
+cbd,2c,infested,vegetative,AutV38, Farnesene<(E)-beta->,4104028,200,3,39410173,0.312408778,0.078102195
+cbd,2c,infested,vegetative,AutV38,Humulene<alpha->,10067861,200,3,39410173,0.766390521,0.19159763
+cbd,2c,infested,vegetative,AutV38,"(E,E)- alpha-farnesene-",6172889,200,3,39410173,0.469895603,0.117473901
+cbd,2c,infested,vegetative,AutV38,Caryophyllene oxide,1232760,200,3,39410173,0.093840745,0.023460186
+cbd,2c,infested,vegetative,AutV39, Pinene<alpha->,36554763,200,3,40655591,2.697397487,0.674349372
+cbd,2c,infested,vegetative,AutV39,Pinene<beta->,82684274,200,3,40655591,6.101321267,1.525330317
+cbd,2c,infested,vegetative,AutV39,beta-Myrcene,1023672328,200,3,40655591,75.53738387,18.88434597
+cbd,2c,infested,vegetative,AutV39,Limonene,468756421,200,3,40655591,34.58981233,8.647453083
+cbd,2c,infested,vegetative,AutV39,Ocimene<(E)-beta->,5646802,200,3,40655591,0.416680845,0.104170211
+cbd,2c,infested,vegetative,AutV39,Naphtalenone-acetyl,4101331,200,3,40655591,0.30263963,0.075659907
+cbd,2c,infested,vegetative,AutV39,"Cyclopentanone, 2-cyclopentylidene",4151531,200,3,40655591,0.306343917,0.076585979
+cbd,2c,infested,vegetative,AutV39,Caryophyllene,176601272,200,3,40655591,13.03151185,3.257877963
+cbd,2c,infested,vegetative,AutV39,Bergamotene <-alpha->,47299944,200,3,40655591,3.49029072,0.87257268
+cbd,2c,infested,vegetative,AutV39, Farnesene<(E)-beta->,73376375,200,3,40655591,5.414485919,1.35362148
+cbd,2c,infested,vegetative,AutV39,Humulene<alpha->,53755321,200,3,40655591,3.96663679,0.991659198
+cbd,2c,infested,vegetative,AutV39,"(E,E)- alpha-farnesene-",14993106,200,3,40655591,1.10635012,0.27658753
+cbd,2c,infested,vegetative,AutV39,Caryophyllene oxide,7374408,200,3,40655591,0.544161909,0.136040477
+cbd,2c,infested,vegetative,AutV40, Pinene<alpha->,13972336,200,3,46406948,0.903248539,0.225812135
+cbd,2c,infested,vegetative,AutV40,Pinene<beta->,46380184,200,3,46406948,2.998269828,0.749567457
+cbd,2c,infested,vegetative,AutV40,beta-Myrcene,1093148117,200,3,46406948,70.66709819,17.66677455
+cbd,2c,infested,vegetative,AutV40,Limonene,410425923,200,3,46406948,26.53218585,6.633046462
+cbd,2c,infested,vegetative,AutV40,Ocimene<(E)-beta->,2897707,200,3,46406948,0.187323696,0.046830924
+cbd,2c,infested,vegetative,AutV40,Naphtalenone-acetyl,2642328,200,3,46406948,0.170814594,0.042703649
+cbd,2c,infested,vegetative,AutV40,"Cyclopentanone, 2-cyclopentylidene",4629766,200,3,46406948,0.299293502,0.074823376
+cbd,2c,infested,vegetative,AutV40,Caryophyllene,229303919,200,3,46406948,14.82346473,3.705866183
+cbd,2c,infested,vegetative,AutV40,Bergamotene <-alpha->,62631215,200,3,46406948,4.048825728,1.012206432
+cbd,2c,infested,vegetative,AutV40, Farnesene<(E)-beta->,81873484,200,3,46406948,5.29275168,1.32318792
+cbd,2c,infested,vegetative,AutV40,Humulene<alpha->,79089519,200,3,46406948,5.112780892,1.278195223
+cbd,2c,infested,vegetative,AutV40,"(E,E)- alpha-farnesene-",31500389,200,3,46406948,2.036358155,0.509089539
+cbd,2c,infested,vegetative,AutV40,Caryophyllene oxide,17468851,200,3,46406948,1.129282473,0.282320618
+cbd,1c,aphidfree,flowering,AutF1, Pinene<alpha->,16437649,200,3,31764675,1.552446137,0.388111534
+cbd,1c,aphidfree,flowering,AutF1,Pinene<beta->,51631217,200,3,31764675,4.876286346,1.219071587
+cbd,1c,aphidfree,flowering,AutF1,beta-Myrcene,1033129331,200,3,31764675,97.57342057,24.39335514
+cbd,1c,aphidfree,flowering,AutF1,Limonene,451193673,200,3,31764675,42.61277721,10.6531943
+cbd,1c,aphidfree,flowering,AutF1,Ocimene<(E)-beta->,3745498,200,3,31764675,0.353741822,0.088435455
+cbd,1c,aphidfree,flowering,AutF1,Naphtalenone-acetyl,2689797,200,3,31764675,0.25403663,0.063509158
+cbd,1c,aphidfree,flowering,AutF1,"Cyclopentanone, 2-cyclopentylidene",3949748,200,3,31764675,0.373032118,0.09325803
+cbd,1c,aphidfree,flowering,AutF1,Caryophyllene,253552969,200,3,31764675,23.94669258,5.986673144
+cbd,1c,aphidfree,flowering,AutF1,Bergamotene <-alpha->,41110799,200,3,31764675,3.882690347,0.970672587
+cbd,1c,aphidfree,flowering,AutF1, Farnesene<(E)-beta->,72088782,200,3,31764675,6.808391586,1.702097896
+cbd,1c,aphidfree,flowering,AutF1,Humulene<alpha->,77846062,200,3,31764675,7.352135226,1.838033806
+cbd,1c,aphidfree,flowering,AutF1,"(E,E)- alpha-farnesene-",21635974,200,3,31764675,2.043399531,0.510849883
+cbd,1c,aphidfree,flowering,AutF1,Caryophyllene oxide,12405477,200,3,31764675,1.171629522,0.292907381
+cbd,1c,aphidfree,flowering,AutF2, Pinene<alpha->,10333138,200,3,41611596,0.744970561,0.18624264
+cbd,1c,aphidfree,flowering,AutF2,Pinene<beta->,35755483,200,3,41611596,2.577801846,0.644450462
+cbd,1c,aphidfree,flowering,AutF2,beta-Myrcene,1106722434,200,3,41611596,79.78947267,19.94736817
+cbd,1c,aphidfree,flowering,AutF2,Limonene,318206033,200,3,41611596,22.94115561,5.735288902
+cbd,1c,aphidfree,flowering,AutF2,Ocimene<(E)-beta->,524852093,200,3,41611596,37.83936283,9.459840708
+cbd,1c,aphidfree,flowering,AutF2,Naphtalenone-acetyl,3306197,200,3,41611596,0.238361225,0.059590306
+cbd,1c,aphidfree,flowering,AutF2,"Cyclopentanone, 2-cyclopentylidene",12043775,200,3,41611596,0.868299428,0.217074857
+cbd,1c,aphidfree,flowering,AutF2,Caryophyllene,174911620,200,3,41611596,12.61030363,3.152575907
+cbd,1c,aphidfree,flowering,AutF2,Bergamotene <-alpha->,87472104,200,3,41611596,6.306326535,1.576581634
+cbd,1c,aphidfree,flowering,AutF2, Farnesene<(E)-beta->,144824037,200,3,41611596,10.44113066,2.610282666
+cbd,1c,aphidfree,flowering,AutF2,Humulene<alpha->,57876406,200,3,41611596,4.172616162,1.043154041
+cbd,1c,aphidfree,flowering,AutF2,"(E,E)- alpha-farnesene-",56785017,200,3,41611596,4.093932158,1.023483039
+cbd,1c,aphidfree,flowering,AutF2,Caryophyllene oxide,15796587,200,3,41611596,1.13885949,0.284714873
+cbd,1c,aphidfree,flowering,AutF3, Pinene<alpha->,30719110,200,3,40969414,2.249417822,0.562354455
+cbd,1c,aphidfree,flowering,AutF3,Pinene<beta->,72667424,200,3,40969414,5.321098125,1.330274531
+cbd,1c,aphidfree,flowering,AutF3,beta-Myrcene,1003408940,200,3,40969414,73.47497868,18.36874467
+cbd,1c,aphidfree,flowering,AutF3,Limonene,349624347,200,3,40969414,25.60136791,6.400341978
+cbd,1c,aphidfree,flowering,AutF3,Ocimene<(E)-beta->,4407865,200,3,40969414,0.322767492,0.080691873
+cbd,1c,aphidfree,flowering,AutF3,Naphtalenone-acetyl,3647376,200,3,40969414,0.267080413,0.066770103
+cbd,1c,aphidfree,flowering,AutF3,"Cyclopentanone, 2-cyclopentylidene",3075169,200,3,40969414,0.22518035,0.056295088
+cbd,1c,aphidfree,flowering,AutF3,Caryophyllene,163765604,200,3,40969414,11.99179495,2.997948738
+cbd,1c,aphidfree,flowering,AutF3,Bergamotene <-alpha->,18163981,200,3,40969414,1.330064008,0.332516002
+cbd,1c,aphidfree,flowering,AutF3, Farnesene<(E)-beta->,18605213,200,3,40969414,1.362373379,0.340593345
+cbd,1c,aphidfree,flowering,AutF3,Humulene<alpha->,48381494,200,3,40969414,3.54275221,0.885688053
+cbd,1c,aphidfree,flowering,AutF3,"(E,E)- alpha-farnesene-",17870801,200,3,40969414,1.308595798,0.327148949
+cbd,1c,aphidfree,flowering,AutF3,Caryophyllene oxide,7867701,200,3,40969414,0.576115221,0.144028805
+cbd,1c,aphidfree,flowering,AutF4, Pinene<alpha->,16468080,200,3,38163232,1.294550734,0.323637684
+cbd,1c,aphidfree,flowering,AutF4,Pinene<beta->,46045067,200,3,38163232,3.61958864,0.90489716
+cbd,1c,aphidfree,flowering,AutF4,beta-Myrcene,974369293,200,3,38163232,76.59487223,19.14871806
+cbd,1c,aphidfree,flowering,AutF4,Limonene,407091919,200,3,38163232,32.00137129,8.000342823
+cbd,1c,aphidfree,flowering,AutF4,Ocimene<(E)-beta->,8470895,200,3,38163232,0.665894466,0.166473617
+cbd,1c,aphidfree,flowering,AutF4,Naphtalenone-acetyl,3192124,200,3,38163232,0.250931892,0.062732973
+cbd,1c,aphidfree,flowering,AutF4,"Cyclopentanone, 2-cyclopentylidene",8138890,200,3,38163232,0.639795655,0.159948914
+cbd,1c,aphidfree,flowering,AutF4,Caryophyllene,477747404,200,3,38163232,37.55557737,9.388894342
+cbd,1c,aphidfree,flowering,AutF4,Bergamotene <-alpha->,93718728,200,3,38163232,7.367200556,1.841800139
+cbd,1c,aphidfree,flowering,AutF4, Farnesene<(E)-beta->,123454840,200,3,38163232,9.704747229,2.426186807
+cbd,1c,aphidfree,flowering,AutF4,Humulene<alpha->,163689289,200,3,38163232,12.86756496,3.216891241
+cbd,1c,aphidfree,flowering,AutF4,"(E,E)- alpha-farnesene-",34077439,200,3,38163232,2.678817061,0.669704265
+cbd,1c,aphidfree,flowering,AutF4,Caryophyllene oxide,43758220,200,3,38163232,3.439820296,0.859955074
+cbd,1c,aphidfree,flowering,AutF5, Pinene<alpha->,14532048,200,3,37731182,1.155440717,0.288860179
+cbd,1c,aphidfree,flowering,AutF5,Pinene<beta->,41207689,200,3,37731182,3.276416493,0.819104123
+cbd,1c,aphidfree,flowering,AutF5,beta-Myrcene,806375337,200,3,37731182,64.11476881,16.0286922
+cbd,1c,aphidfree,flowering,AutF5,Limonene,376029067,200,3,37731182,29.89800852,7.474502131
+cbd,1c,aphidfree,flowering,AutF5,Ocimene<(E)-beta->,8998342,200,3,37731182,0.715456675,0.178864169
+cbd,1c,aphidfree,flowering,AutF5,Naphtalenone-acetyl,4479117,200,3,37731182,0.356133847,0.089033462
+cbd,1c,aphidfree,flowering,AutF5,"Cyclopentanone, 2-cyclopentylidene",5525267,200,3,37731182,0.439313059,0.109828265
+cbd,1c,aphidfree,flowering,AutF5,Caryophyllene,340871068,200,3,37731182,27.10260187,6.775650469
+cbd,1c,aphidfree,flowering,AutF5,Bergamotene <-alpha->,54541053,200,3,37731182,4.336550045,1.084137511
+cbd,1c,aphidfree,flowering,AutF5, Farnesene<(E)-beta->,91484343,200,3,37731182,7.273904883,1.818476221
+cbd,1c,aphidfree,flowering,AutF5,Humulene<alpha->,113394733,200,3,37731182,9.015996345,2.253999086
+cbd,1c,aphidfree,flowering,AutF5,"(E,E)- alpha-farnesene-",19191448,200,3,37731182,1.525908836,0.381477209
+cbd,1c,aphidfree,flowering,AutF5,Caryophyllene oxide,16295011,200,3,37731182,1.295613612,0.323903403
+cbd,1c,aphidfree,flowering,AutF6, Pinene<alpha->,4926880,200,3,34468385,0.428817306,0.107204327
+cbd,1c,aphidfree,flowering,AutF6,Pinene<beta->,16965611,200,3,34468385,1.476623665,0.369155916
+cbd,1c,aphidfree,flowering,AutF6,beta-Myrcene,681084529,200,3,34468385,59.27906361,14.8197659
+cbd,1c,aphidfree,flowering,AutF6,Limonene,187983641,200,3,34468385,16.36139677,4.090349192
+cbd,1c,aphidfree,flowering,AutF6,Ocimene<(E)-beta->,329056571,200,3,34468385,28.63985977,7.159964943
+cbd,1c,aphidfree,flowering,AutF6,Naphtalenone-acetyl,5278887,200,3,34468385,0.459454686,0.114863671
+cbd,1c,aphidfree,flowering,AutF6,"Cyclopentanone, 2-cyclopentylidene",7751556,200,3,34468385,0.674666597,0.168666649
+cbd,1c,aphidfree,flowering,AutF6,Caryophyllene,256308284,200,3,34468385,22.30811951,5.577029878
+cbd,1c,aphidfree,flowering,AutF6,Bergamotene <-alpha->,34544182,200,3,34468385,3.006597089,0.751649272
+cbd,1c,aphidfree,flowering,AutF6, Farnesene<(E)-beta->,36464455,200,3,34468385,3.173730507,0.793432627
+cbd,1c,aphidfree,flowering,AutF6,Humulene<alpha->,89381069,200,3,34468385,7.779395727,1.944848932
+cbd,1c,aphidfree,flowering,AutF6,"(E,E)- alpha-farnesene-",49058830,200,3,34468385,4.269898053,1.067474513
+cbd,1c,aphidfree,flowering,AutF6,Caryophyllene oxide,46179485,200,3,34468385,4.019290576,1.004822644
+cbd,1c,aphidfree,flowering,AutF7, Pinene<alpha->,47084638,200,3,35925572,3.931848712,0.982962178
+cbd,1c,aphidfree,flowering,AutF7,Pinene<beta->,95486446,200,3,35925572,7.973688992,1.993422248
+cbd,1c,aphidfree,flowering,AutF7,beta-Myrcene,907628542,200,3,35925572,75.79240843,18.94810211
+cbd,1c,aphidfree,flowering,AutF7,Limonene,550200423,200,3,35925572,45.94502403,11.48625601
+cbd,1c,aphidfree,flowering,AutF7,Ocimene<(E)-beta->,5652182,200,3,35925572,0.471990982,0.117997745
+cbd,1c,aphidfree,flowering,AutF7,Naphtalenone-acetyl,2319114,200,3,35925572,0.193659881,0.04841497
+cbd,1c,aphidfree,flowering,AutF7,"Cyclopentanone, 2-cyclopentylidene",1769887,200,3,35925572,0.147796144,0.036949036
+cbd,1c,aphidfree,flowering,AutF7,Caryophyllene,180844007,200,3,35925572,15.10155554,3.775388886
+cbd,1c,aphidfree,flowering,AutF7,Bergamotene <-alpha->,11233360,200,3,35925572,0.938052705,0.234513176
+cbd,1c,aphidfree,flowering,AutF7, Farnesene<(E)-beta->,24169848,200,3,35925572,2.018326778,0.504581695
+cbd,1c,aphidfree,flowering,AutF7,Humulene<alpha->,50030395,200,3,35925572,4.177837029,1.044459257
+cbd,1c,aphidfree,flowering,AutF7,"(E,E)- alpha-farnesene-",12874491,200,3,35925572,1.075096953,0.268774238
+cbd,1c,aphidfree,flowering,AutF7,Caryophyllene oxide,25811108,200,3,35925572,2.155381799,0.53884545
+cbd,1c,aphidfree,flowering,AutF8, Pinene<alpha->,19802590,200,3,42843838,1.386611769,0.346652942
+cbd,1c,aphidfree,flowering,AutF8,Pinene<beta->,61475787,200,3,42843838,4.304641452,1.076160363
+cbd,1c,aphidfree,flowering,AutF8,beta-Myrcene,1172124356,200,3,42843838,82.07418458,20.51854614
+cbd,1c,aphidfree,flowering,AutF8,Limonene,540222376,200,3,42843838,37.82730968,9.456827421
+cbd,1c,aphidfree,flowering,AutF8,Ocimene<(E)-beta->,5360621,200,3,42843838,0.375359999,0.09384
+cbd,1c,aphidfree,flowering,AutF8,Naphtalenone-acetyl,4736494,200,3,42843838,0.331657542,0.082914385
+cbd,1c,aphidfree,flowering,AutF8,"Cyclopentanone, 2-cyclopentylidene",4279746,200,3,42843838,0.299675253,0.074918813
+cbd,1c,aphidfree,flowering,AutF8,Caryophyllene,676271045,200,3,42843838,47.35367394,11.83841849
+cbd,1c,aphidfree,flowering,AutF8,Bergamotene <-alpha->,44044968,200,3,42843838,3.08410521,0.771026303
+cbd,1c,aphidfree,flowering,AutF8, Farnesene<(E)-beta->,74866835,200,3,42843838,5.242305906,1.310576477
+cbd,1c,aphidfree,flowering,AutF8,Humulene<alpha->,251745164,200,3,42843838,17.62763392,4.40690848
+cbd,1c,aphidfree,flowering,AutF8,"(E,E)- alpha-farnesene-",69382486,200,3,42843838,4.858282258,1.214570564
+cbd,1c,aphidfree,flowering,AutF8,Caryophyllene oxide,99264114,200,3,42843838,6.950645785,1.737661446
+cbd,1c,aphidfree,flowering,AutF9, Pinene<alpha->,21707509,200,3,51731683,1.258851892,0.314712973
+cbd,1c,aphidfree,flowering,AutF9,Pinene<beta->,54249083,200,3,51731683,3.145987905,0.786496976
+cbd,1c,aphidfree,flowering,AutF9,beta-Myrcene,869984890,200,3,51731683,50.45176415,12.61294104
+cbd,1c,aphidfree,flowering,AutF9,Limonene,500742413,200,3,51731683,29.03882402,7.259706006
+cbd,1c,aphidfree,flowering,AutF9,Ocimene<(E)-beta->,7886296,200,3,51731683,0.457338455,0.114334614
+cbd,1c,aphidfree,flowering,AutF9,Naphtalenone-acetyl,5363854,200,3,51731683,0.311058158,0.077764539
+cbd,1c,aphidfree,flowering,AutF9,"Cyclopentanone, 2-cyclopentylidene",9450312,200,3,51731683,0.548038153,0.137009538
+cbd,1c,aphidfree,flowering,AutF9,Caryophyllene,422638276,200,3,51731683,24.50944478,6.127361196
+cbd,1c,aphidfree,flowering,AutF9,Bergamotene <-alpha->,87506763,200,3,51731683,5.074652008,1.268663002
+cbd,1c,aphidfree,flowering,AutF9, Farnesene<(E)-beta->,134181184,200,3,51731683,7.781373593,1.945343398
+cbd,1c,aphidfree,flowering,AutF9,Humulene<alpha->,156403910,200,3,51731683,9.070103712,2.267525928
+cbd,1c,aphidfree,flowering,AutF9,"(E,E)- alpha-farnesene-",53749919,200,3,51731683,3.117040615,0.779260154
+cbd,1c,aphidfree,flowering,AutF9,Caryophyllene oxide,39637574,200,3,51731683,2.298643986,0.574660996
+cbd,1c,aphidfree,flowering,AutF10, Pinene<alpha->,12302079,200,3,42282299,0.872853129,0.218213282
+cbd,1c,aphidfree,flowering,AutF10,Pinene<beta->,37038358,200,3,42282299,2.627933595,0.656983399
+cbd,1c,aphidfree,flowering,AutF10,beta-Myrcene,1017280962,200,3,42282299,72.17778972,18.04444743
+cbd,1c,aphidfree,flowering,AutF10,Limonene,287433851,200,3,42282299,20.39391361,5.098478402
+cbd,1c,aphidfree,flowering,AutF10,Ocimene<(E)-beta->,314507430,200,3,42282299,22.31482943,5.578707357
+cbd,1c,aphidfree,flowering,AutF10,Naphtalenone-acetyl,10993835,200,3,42282299,0.780031024,0.195007756
+cbd,1c,aphidfree,flowering,AutF10,"Cyclopentanone, 2-cyclopentylidene",13517783,200,3,42282299,0.959109366,0.239777342
+cbd,1c,aphidfree,flowering,AutF10,Caryophyllene,250761537,200,3,42282299,17.79195145,4.447987862
+cbd,1c,aphidfree,flowering,AutF10,Bergamotene <-alpha->,39601305,200,3,42282299,2.809778981,0.702444745
+cbd,1c,aphidfree,flowering,AutF10, Farnesene<(E)-beta->,25423945,200,3,42282299,1.803871521,0.45096788
+cbd,1c,aphidfree,flowering,AutF10,Humulene<alpha->,88464779,200,3,42282299,6.276724381,1.569181095
+cbd,1c,aphidfree,flowering,AutF10,"(E,E)- alpha-farnesene-",54267678,200,3,42282299,3.850382733,0.962595683
+cbd,1c,aphidfree,flowering,AutF10,Caryophyllene oxide,69816160,200,3,42282299,4.953573598,1.2383934
+cbd,2c,aphidfree,flowering,AutF11, Pinene<alpha->,4388333,200,3,34268044,0.384177136,0.096044284
+cbd,2c,aphidfree,flowering,AutF11,Pinene<beta->,15911568,200,3,34268044,1.392980119,0.34824503
+cbd,2c,aphidfree,flowering,AutF11,beta-Myrcene,580014075,200,3,34268044,50.77740139,12.69435035
+cbd,2c,aphidfree,flowering,AutF11,Limonene,164500801,200,3,34268044,14.40124225,3.600310562
+cbd,2c,aphidfree,flowering,AutF11,Ocimene<(E)-beta->,137095332,200,3,34268044,12.00202719,3.000506799
+cbd,2c,aphidfree,flowering,AutF11,Naphtalenone-acetyl,7839685,200,3,34268044,0.686326159,0.17158154
+cbd,2c,aphidfree,flowering,AutF11,"Cyclopentanone, 2-cyclopentylidene",8304122,200,3,34268044,0.726985351,0.181746338
+cbd,2c,aphidfree,flowering,AutF11,Caryophyllene,214966002,200,3,34268044,18.81922429,4.704806072
+cbd,2c,aphidfree,flowering,AutF11,Bergamotene <-alpha->,57013565,200,3,34268044,4.991259349,1.247814837
+cbd,2c,aphidfree,flowering,AutF11, Farnesene<(E)-beta->,84607788,200,3,34268044,7.406998894,1.851749723
+cbd,2c,aphidfree,flowering,AutF11,Humulene<alpha->,75143709,200,3,34268044,6.578464969,1.644616242
+cbd,2c,aphidfree,flowering,AutF11,"(E,E)- alpha-farnesene-",41974231,200,3,34268044,3.67463906,0.918659765
+cbd,2c,aphidfree,flowering,AutF11,Caryophyllene oxide,101860626,200,3,34268044,8.917400655,2.229350164
+cbd,2c,aphidfree,flowering,AutF12, Pinene<alpha->,25877000,200,3,37866084,2.050145983,0.512536496
+cbd,2c,aphidfree,flowering,AutF12,Pinene<beta->,65569037,200,3,37866084,5.194809978,1.298702495
+cbd,2c,aphidfree,flowering,AutF12,beta-Myrcene,1187678306,200,3,37866084,94.09567987,23.52391997
+cbd,2c,aphidfree,flowering,AutF12,Limonene,589812749,200,3,37866084,46.72884175,11.68221044
+cbd,2c,aphidfree,flowering,AutF12,Ocimene<(E)-beta->,4562030,200,3,37866084,0.361433995,0.090358499
+cbd,2c,aphidfree,flowering,AutF12,Naphtalenone-acetyl,4224559,200,3,37866084,0.334697324,0.083674331
+cbd,2c,aphidfree,flowering,AutF12,"Cyclopentanone, 2-cyclopentylidene",3893829,200,3,37866084,0.30849472,0.07712368
+cbd,2c,aphidfree,flowering,AutF12,Caryophyllene,686397292,200,3,37866084,54.38090392,13.59522598
+cbd,2c,aphidfree,flowering,AutF12,Bergamotene <-alpha->,28395676,200,3,37866084,2.249692046,0.562423012
+cbd,2c,aphidfree,flowering,AutF12, Farnesene<(E)-beta->,57693769,200,3,37866084,4.570879497,1.142719874
+cbd,2c,aphidfree,flowering,AutF12,Humulene<alpha->,237764412,200,3,37866084,18.83725912,4.709314779
+cbd,2c,aphidfree,flowering,AutF12,"(E,E)- alpha-farnesene-",86121550,200,3,37866084,6.823115113,1.705778778
+cbd,2c,aphidfree,flowering,AutF12,Caryophyllene oxide,81964406,200,3,37866084,6.493758848,1.623439712
+cbd,2c,aphidfree,flowering,AutF13, Pinene<alpha->,16818830,200,3,31924246,1.580506866,0.395126717
+cbd,2c,aphidfree,flowering,AutF13,Pinene<beta->,45756563,200,3,31924246,4.299856886,1.074964222
+cbd,2c,aphidfree,flowering,AutF13,beta-Myrcene,912384302,200,3,31924246,85.73899932,21.43474983
+cbd,2c,aphidfree,flowering,AutF13,Limonene,433685875,200,3,31924246,40.75452949,10.18863237
+cbd,2c,aphidfree,flowering,AutF13,Ocimene<(E)-beta->,5404295,200,3,31924246,0.507854908,0.126963727
+cbd,2c,aphidfree,flowering,AutF13,Naphtalenone-acetyl,2958165,200,3,31924246,0.277986049,0.069496512
+cbd,2c,aphidfree,flowering,AutF13,"Cyclopentanone, 2-cyclopentylidene",9531724,200,3,31924246,0.895719573,0.223929893
+cbd,2c,aphidfree,flowering,AutF13,Caryophyllene,611561506,200,3,31924246,57.4699405,14.36748512
+cbd,2c,aphidfree,flowering,AutF13,Bergamotene <-alpha->,106772087,200,3,31924246,10.03363591,2.508408977
+cbd,2c,aphidfree,flowering,AutF13, Farnesene<(E)-beta->,168462798,200,3,31924246,15.83086391,3.957715979
+cbd,2c,aphidfree,flowering,AutF13,Humulene<alpha->,202260982,200,3,31924246,19.00696248,4.751740621
+cbd,2c,aphidfree,flowering,AutF13,"(E,E)- alpha-farnesene-",50454296,200,3,31924246,4.741314423,1.185328606
+cbd,2c,aphidfree,flowering,AutF13,Caryophyllene oxide,99422282,200,3,31924246,9.342956636,2.335739159
+cbd,2c,aphidfree,flowering,AutF14, Pinene<alpha->,9353147,200,3,37882200,0.74070252,0.18517563
+cbd,2c,aphidfree,flowering,AutF14,Pinene<beta->,29659820,200,3,37882200,2.34884616,0.58721154
+cbd,2c,aphidfree,flowering,AutF14,beta-Myrcene,767015233,200,3,37882200,60.7421348,15.1855337
+cbd,2c,aphidfree,flowering,AutF14,Limonene,257913396,200,3,37882200,20.42490109,5.106225272
+cbd,2c,aphidfree,flowering,AutF14,Ocimene<(E)-beta->,129346751,200,3,37882200,10.24333996,2.56083499
+cbd,2c,aphidfree,flowering,AutF14,Naphtalenone-acetyl,9180196,200,3,37882200,0.727006034,0.181751509
+cbd,2c,aphidfree,flowering,AutF14,"Cyclopentanone, 2-cyclopentylidene",15193969,200,3,37882200,1.203253956,0.300813489
+cbd,2c,aphidfree,flowering,AutF14,Caryophyllene,388244410,200,3,37882200,30.74618766,7.686546914
+cbd,2c,aphidfree,flowering,AutF14,Bergamotene <-alpha->,71174520,200,3,37882200,5.636514247,1.409128562
+cbd,2c,aphidfree,flowering,AutF14, Farnesene<(E)-beta->,44482629,200,3,37882200,3.522706891,0.880676723
+cbd,2c,aphidfree,flowering,AutF14,Humulene<alpha->,146572044,200,3,37882200,11.60746028,2.901865071
+cbd,2c,aphidfree,flowering,AutF14,"(E,E)- alpha-farnesene-",125422277,200,3,37882200,9.932549614,2.483137404
+cbd,2c,aphidfree,flowering,AutF14,Caryophyllene oxide,251234245,200,3,37882200,19.89595998,4.973989994
+cbd,2c,aphidfree,flowering,AutF15, Pinene<alpha->,6965594,200,3,38582468,0.541613408,0.135403352
+cbd,2c,aphidfree,flowering,AutF15,Pinene<beta->,28180802,200,3,38582468,2.191213014,0.547803254
+cbd,2c,aphidfree,flowering,AutF15,beta-Myrcene,840596994,200,3,38582468,65.36105938,16.34026485
+cbd,2c,aphidfree,flowering,AutF15,Limonene,234702401,200,3,38582468,18.24940807,4.562352018
+cbd,2c,aphidfree,flowering,AutF15,Ocimene<(E)-beta->,265650871,200,3,38582468,20.65582256,5.16395564
+cbd,2c,aphidfree,flowering,AutF15,Naphtalenone-acetyl,8351299,200,3,38582468,0.649359626,0.162339907
+cbd,2c,aphidfree,flowering,AutF15,"Cyclopentanone, 2-cyclopentylidene",16931441,200,3,38582468,1.31651306,0.329128265
+cbd,2c,aphidfree,flowering,AutF15,Caryophyllene,230664629,200,3,38582468,17.935449,4.483862249
+cbd,2c,aphidfree,flowering,AutF15,Bergamotene <-alpha->,82154978,200,3,38582468,6.388003328,1.597000832
+cbd,2c,aphidfree,flowering,AutF15, Farnesene<(E)-beta->,113389613,200,3,38582468,8.816668726,2.204167182
+cbd,2c,aphidfree,flowering,AutF15,Humulene<alpha->,77610293,200,3,38582468,6.034628967,1.508657242
+cbd,2c,aphidfree,flowering,AutF15,"(E,E)- alpha-farnesene-",44567961,200,3,38582468,3.465405142,0.866351286
+cbd,2c,aphidfree,flowering,AutF15,Caryophyllene oxide,102210282,200,3,38582468,7.947413991,1.986853498
+cbd,2c,aphidfree,flowering,AutF16, Pinene<alpha->,22313191,200,3,30692856,2.180949632,0.545237408
+cbd,2c,aphidfree,flowering,AutF16,Pinene<beta->,58856442,200,3,30692856,5.752782537,1.438195634
+cbd,2c,aphidfree,flowering,AutF16,beta-Myrcene,1172765708,200,3,30692856,114.6291868,28.6572967
+cbd,2c,aphidfree,flowering,AutF16,Limonene,519422267,200,3,30692856,50.76969054,12.69242264
+cbd,2c,aphidfree,flowering,AutF16,Ocimene<(E)-beta->,7811559,200,3,30692856,0.763522202,0.190880551
+cbd,2c,aphidfree,flowering,AutF16,Naphtalenone-acetyl,2340014,200,3,30692856,0.228719087,0.057179772
+cbd,2c,aphidfree,flowering,AutF16,"Cyclopentanone, 2-cyclopentylidene",2401825,200,3,30692856,0.234760656,0.058690164
+cbd,2c,aphidfree,flowering,AutF16,Caryophyllene,224777180,200,3,30692856,21.97030931,5.492577328
+cbd,2c,aphidfree,flowering,AutF16,Bergamotene <-alpha->,37668830,200,3,30692856,3.681849939,0.920462485
+cbd,2c,aphidfree,flowering,AutF16, Farnesene<(E)-beta->,41286758,200,3,30692856,4.035475682,1.008868921
+cbd,2c,aphidfree,flowering,AutF16,Humulene<alpha->,82772363,200,3,30692856,8.09038719,2.022596797
+cbd,2c,aphidfree,flowering,AutF16,"(E,E)- alpha-farnesene-",45459450,200,3,30692856,4.443325509,1.110831377
+cbd,2c,aphidfree,flowering,AutF16,Caryophyllene oxide,17137729,200,3,30692856,1.675086444,0.418771611
+cbd,2c,aphidfree,flowering,AutF17, Pinene<alpha->,15391638,200,3,42897873,1.07639169,0.269097922
+cbd,2c,aphidfree,flowering,AutF17,Pinene<beta->,44148556,200,3,42897873,3.087464686,0.771866172
+cbd,2c,aphidfree,flowering,AutF17,beta-Myrcene,1034652617,200,3,42897873,72.35691735,18.08922934
+cbd,2c,aphidfree,flowering,AutF17,Limonene,399455129,200,3,42897873,27.93531015,6.983827537
+cbd,2c,aphidfree,flowering,AutF17,Ocimene<(E)-beta->,4177486,200,3,42897873,0.292146373,0.073036593
+cbd,2c,aphidfree,flowering,AutF17,Naphtalenone-acetyl,4403892,200,3,42897873,0.307979745,0.076994936
+cbd,2c,aphidfree,flowering,AutF17,"Cyclopentanone, 2-cyclopentylidene",13445071,200,3,42897873,0.940261374,0.235065343
+cbd,2c,aphidfree,flowering,AutF17,Caryophyllene,756616775,200,3,42897873,52.91288743,13.22822186
+cbd,2c,aphidfree,flowering,AutF17,Bergamotene <-alpha->,149205697,200,3,42897873,10.43448217,2.608620543
+cbd,2c,aphidfree,flowering,AutF17, Farnesene<(E)-beta->,212316594,200,3,42897873,14.84805044,3.71201261
+cbd,2c,aphidfree,flowering,AutF17,Humulene<alpha->,267936998,200,3,42897873,18.73778203,4.684445509
+cbd,2c,aphidfree,flowering,AutF17,"(E,E)- alpha-farnesene-",74618389,200,3,42897873,5.218327888,1.304581972
+cbd,2c,aphidfree,flowering,AutF17,Caryophyllene oxide,82502286,200,3,42897873,5.769676692,1.442419173
+cbd,2c,aphidfree,flowering,AutF18, Pinene<alpha->,6674119,200,3,33679254,0.594501202,0.148625301
+cbd,2c,aphidfree,flowering,AutF18,Pinene<beta->,20725442,200,3,33679254,1.846131331,0.461532833
+cbd,2c,aphidfree,flowering,AutF18,beta-Myrcene,678725440,200,3,33679254,60.45788069,15.11447017
+cbd,2c,aphidfree,flowering,AutF18,Limonene,202841571,200,3,33679254,18.0682361,4.517059025
+cbd,2c,aphidfree,flowering,AutF18,Ocimene<(E)-beta->,238880210,200,3,33679254,21.27839975,5.319599938
+cbd,2c,aphidfree,flowering,AutF18,Naphtalenone-acetyl,2486306,200,3,33679254,0.221469217,0.055367304
+cbd,2c,aphidfree,flowering,AutF18,"Cyclopentanone, 2-cyclopentylidene",6922279,200,3,33679254,0.616606205,0.154151551
+cbd,2c,aphidfree,flowering,AutF18,Caryophyllene,119560422,200,3,33679254,10.64991719,2.662479297
+cbd,2c,aphidfree,flowering,AutF18,Bergamotene <-alpha->,47796224,200,3,33679254,4.257477675,1.064369419
+cbd,2c,aphidfree,flowering,AutF18, Farnesene<(E)-beta->,56533382,200,3,33679254,5.035745329,1.258936332
+cbd,2c,aphidfree,flowering,AutF18,Humulene<alpha->,35312041,200,3,33679254,3.145441493,0.786360373
+cbd,2c,aphidfree,flowering,AutF18,"(E,E)- alpha-farnesene-",26196341,200,3,33679254,2.333454981,0.583363745
+cbd,2c,aphidfree,flowering,AutF18,Caryophyllene oxide,29728027,200,3,33679254,2.648042056,0.662010514
+cbd,2c,aphidfree,flowering,AutF19, Pinene<alpha->,10603490,200,3,28630261,1.111078589,0.277769647
+cbd,2c,aphidfree,flowering,AutF19,Pinene<beta->,37657458,200,3,28630261,3.945907933,0.986476983
+cbd,2c,aphidfree,flowering,AutF19,beta-Myrcene,1041669874,200,3,28630261,109.150581,27.28764525
+cbd,2c,aphidfree,flowering,AutF19,Limonene,337292772,200,3,28630261,35.34296512,8.835741281
+cbd,2c,aphidfree,flowering,AutF19,Ocimene<(E)-beta->,2696180,200,3,28630261,0.282517159,0.07062929
+cbd,2c,aphidfree,flowering,AutF19,Naphtalenone-acetyl,1630164,200,3,28630261,0.170815488,0.042703872
+cbd,2c,aphidfree,flowering,AutF19,"Cyclopentanone, 2-cyclopentylidene",2172410,200,3,28630261,0.22763432,0.05690858
+cbd,2c,aphidfree,flowering,AutF19,Caryophyllene,126585073,200,3,28630261,13.26412005,3.316030013
+cbd,2c,aphidfree,flowering,AutF19,Bergamotene <-alpha->,34369900,200,3,28630261,3.601423682,0.900355921
+cbd,2c,aphidfree,flowering,AutF19, Farnesene<(E)-beta->,40586149,200,3,28630261,4.252788579,1.063197145
+cbd,2c,aphidfree,flowering,AutF19,Humulene<alpha->,32803606,200,3,28630261,3.437300764,0.859325191
+cbd,2c,aphidfree,flowering,AutF19,"(E,E)- alpha-farnesene-",7108826,200,3,28630261,0.744892895,0.186223224
+cbd,2c,aphidfree,flowering,AutF19,Caryophyllene oxide,7779315,200,3,28630261,0.815149572,0.203787393
+cbd,2c,aphidfree,flowering,AutF20, Pinene<alpha->,7217670,200,3,32745301,0.661255488,0.165313872
+cbd,2c,aphidfree,flowering,AutF20,Pinene<beta->,28285265,200,3,32745301,2.591388456,0.647847114
+cbd,2c,aphidfree,flowering,AutF20,beta-Myrcene,823092965,200,3,32745301,75.40864856,18.85216214
+cbd,2c,aphidfree,flowering,AutF20,Limonene,249761284,200,3,32745301,22.8821794,5.72054485
+cbd,2c,aphidfree,flowering,AutF20,Ocimene<(E)-beta->,254171805,200,3,32745301,23.28625457,5.821563642
+cbd,2c,aphidfree,flowering,AutF20,Naphtalenone-acetyl,2709773,200,3,32745301,0.248259101,0.062064775
+cbd,2c,aphidfree,flowering,AutF20,"Cyclopentanone, 2-cyclopentylidene",8005380,200,3,32745301,0.733422484,0.183355621
+cbd,2c,aphidfree,flowering,AutF20,Caryophyllene,254155392,200,3,32745301,23.28475087,5.821187718
+cbd,2c,aphidfree,flowering,AutF20,Bergamotene <-alpha->,82304257,200,3,32745301,7.540403156,1.885100789
+cbd,2c,aphidfree,flowering,AutF20, Farnesene<(E)-beta->,138243793,200,3,32745301,12.6653708,3.166342699
+cbd,2c,aphidfree,flowering,AutF20,Humulene<alpha->,90147089,200,3,32745301,8.25893361,2.064733403
+cbd,2c,aphidfree,flowering,AutF20,"(E,E)- alpha-farnesene-",60608380,200,3,32745301,5.55270938,1.388177345
+cbd,2c,aphidfree,flowering,AutF20,Caryophyllene oxide,71262862,200,3,32745301,6.528832519,1.63220813
+cbd,1c,infested,flowering,AutF21, Pinene<alpha->,14245575,200,3,31462755,1.358327489,0.339581872
+cbd,1c,infested,flowering,AutF21,Pinene<beta->,47306095,200,3,31462755,4.510675718,1.12766893
+cbd,1c,infested,flowering,AutF21,beta-Myrcene,1094002256,200,3,31462755,104.31403,26.07850749
+cbd,1c,infested,flowering,AutF21,Limonene,422768992,200,3,31462755,40.31137693,10.07784423
+cbd,1c,infested,flowering,AutF21,Ocimene<(E)-beta->,4908585,200,3,31462755,0.468037685,0.117009421
+cbd,1c,infested,flowering,AutF21,Naphtalenone-acetyl,2312111,200,3,31462755,0.220461717,0.055115429
+cbd,1c,infested,flowering,AutF21,"Cyclopentanone, 2-cyclopentylidene",6699627,200,3,31462755,0.638815037,0.159703759
+cbd,1c,infested,flowering,AutF21,Caryophyllene,211544671,200,3,31462755,20.17096128,5.042740321
+cbd,1c,infested,flowering,AutF21,Bergamotene <-alpha->,86539189,200,3,31462755,8.25158404,2.06289601
+cbd,1c,infested,flowering,AutF21, Farnesene<(E)-beta->,101571025,200,3,31462755,9.684882173,2.421220543
+cbd,1c,infested,flowering,AutF21,Humulene<alpha->,70012051,200,3,31462755,6.67570761,1.668926903
+cbd,1c,infested,flowering,AutF21,"(E,E)- alpha-farnesene-",34513321,200,3,31462755,3.290874019,0.822718505
+cbd,1c,infested,flowering,AutF21,Caryophyllene oxide,3191205,200,3,31462755,0.304284065,0.076071016
+cbd,1c,infested,flowering,AutF22, Pinene<alpha->,16427900,200,3,33625920,1.465646144,0.366411536
+cbd,1c,infested,flowering,AutF22,Pinene<beta->,47855801,200,3,33625920,4.269545725,1.067386431
+cbd,1c,infested,flowering,AutF22,beta-Myrcene,1092206389,200,3,33625920,97.44325708,24.36081427
+cbd,1c,infested,flowering,AutF22,Limonene,432980929,200,3,33625920,38.62921184,9.65730296
+cbd,1c,infested,flowering,AutF22,Ocimene<(E)-beta->,3046389,200,3,33625920,0.271789352,0.067947338
+cbd,1c,infested,flowering,AutF22,Naphtalenone-acetyl,3380566,200,3,33625920,0.301603584,0.075400896
+cbd,1c,infested,flowering,AutF22,"Cyclopentanone, 2-cyclopentylidene",6613322,200,3,33625920,0.59002002,0.147505005
+cbd,1c,infested,flowering,AutF22,Caryophyllene,235168205,200,3,33625920,20.98097584,5.245243959
+cbd,1c,infested,flowering,AutF22,Bergamotene <-alpha->,94811207,200,3,33625920,8.458761009,2.114690252
+cbd,1c,infested,flowering,AutF22, Farnesene<(E)-beta->,109300501,200,3,33625920,9.751450756,2.437862689
+cbd,1c,infested,flowering,AutF22,Humulene<alpha->,76069100,200,3,33625920,6.786648514,1.696662129
+cbd,1c,infested,flowering,AutF22,"(E,E)- alpha-farnesene-",20821573,200,3,33625920,1.857635984,0.464408996
+cbd,1c,infested,flowering,AutF22,Caryophyllene oxide,12504889,200,3,33625920,1.115647304,0.278911826
+cbd,1c,infested,flowering,AutF23, Pinene<alpha->,17329279,200,3,36854284,1.410632126,0.352658032
+cbd,1c,infested,flowering,AutF23,Pinene<beta->,55156784,200,3,36854284,4.489853934,1.122463483
+cbd,1c,infested,flowering,AutF23,beta-Myrcene,1167460437,200,3,36854284,95.03322086,23.75830521
+cbd,1c,infested,flowering,AutF23,Limonene,489352062,200,3,36854284,39.83407156,9.958517889
+cbd,1c,infested,flowering,AutF23,Ocimene<(E)-beta->,7700557,200,3,36854284,0.626838145,0.156709536
+cbd,1c,infested,flowering,AutF23,Naphtalenone-acetyl,4350596,200,3,36854284,0.354145749,0.088536437
+cbd,1c,infested,flowering,AutF23,"Cyclopentanone, 2-cyclopentylidene",8502910,200,3,36854284,0.692151013,0.173037753
+cbd,1c,infested,flowering,AutF23,Caryophyllene,280188121,200,3,36854284,22.80777895,5.701944739
+cbd,1c,infested,flowering,AutF23,Bergamotene <-alpha->,125184324,200,3,36854284,10.19021213,2.547553033
+cbd,1c,infested,flowering,AutF23, Farnesene<(E)-beta->,128332507,200,3,36854284,10.44647946,2.611619866
+cbd,1c,infested,flowering,AutF23,Humulene<alpha->,93778789,200,3,36854284,7.633749363,1.908437341
+cbd,1c,infested,flowering,AutF23,"(E,E)- alpha-farnesene-",63257606,200,3,36854284,5.149274315,1.287318579
+cbd,1c,infested,flowering,AutF23,Caryophyllene oxide,14865671,200,3,36854284,1.210090338,0.302522585
+cbd,1c,infested,flowering,AutF24, Pinene<alpha->,9350418,200,3,39849342,0.703932677,0.175983169
+cbd,1c,infested,flowering,AutF24,Pinene<beta->,33693709,200,3,39849342,2.536582085,0.634145521
+cbd,1c,infested,flowering,AutF24,beta-Myrcene,1012404098,200,3,39849342,76.21737629,19.05434407
+cbd,1c,infested,flowering,AutF24,Limonene,266790390,200,3,39849342,20.08492813,5.021232032
+cbd,1c,infested,flowering,AutF24,Ocimene<(E)-beta->,220312319,200,3,39849342,16.58589386,4.146473466
+cbd,1c,infested,flowering,AutF24,Naphtalenone-acetyl,9265745,200,3,39849342,0.697558193,0.174389548
+cbd,1c,infested,flowering,AutF24,"Cyclopentanone, 2-cyclopentylidene",16560006,200,3,39849342,1.246696068,0.311674017
+cbd,1c,infested,flowering,AutF24,Caryophyllene,622042028,200,3,39849342,46.8295332,11.7073833
+cbd,1c,infested,flowering,AutF24,Bergamotene <-alpha->,85919589,200,3,39849342,6.468331823,1.617082956
+cbd,1c,infested,flowering,AutF24, Farnesene<(E)-beta->,126143320,200,3,39849342,9.496517157,2.374129289
+cbd,1c,infested,flowering,AutF24,Humulene<alpha->,236594560,200,3,39849342,17.8116788,4.452919699
+cbd,1c,infested,flowering,AutF24,"(E,E)- alpha-farnesene-",120416308,200,3,39849342,9.065367353,2.266341838
+cbd,1c,infested,flowering,AutF24,Caryophyllene oxide,375372455,200,3,39849342,28.25937164,7.064842909
+cbd,1c,infested,flowering,AutF25, Pinene<alpha->,16106633,200,3,34748130,1.390575522,0.34764388
+cbd,1c,infested,flowering,AutF25,Pinene<beta->,42745327,200,3,34748130,3.690442651,0.922610663
+cbd,1c,infested,flowering,AutF25,beta-Myrcene,1016666709,200,3,34748130,87.77451123,21.94362781
+cbd,1c,infested,flowering,AutF25,Limonene,381920149,200,3,34748130,32.97329805,8.243324511
+cbd,1c,infested,flowering,AutF25,Ocimene<(E)-beta->,13331404,200,3,34748130,1.150974513,0.287743628
+cbd,1c,infested,flowering,AutF25,Naphtalenone-acetyl,4233819,200,3,34748130,0.365529224,0.091382306
+cbd,1c,infested,flowering,AutF25,"Cyclopentanone, 2-cyclopentylidene",8840926,200,3,34748130,0.763286485,0.190821621
+cbd,1c,infested,flowering,AutF25,Caryophyllene,347533678,200,3,34748130,30.00452209,7.501130521
+cbd,1c,infested,flowering,AutF25,Bergamotene <-alpha->,107723583,200,3,34748130,9.30037815,2.325094537
+cbd,1c,infested,flowering,AutF25, Farnesene<(E)-beta->,136479635,200,3,34748130,11.78304861,2.945762153
+cbd,1c,infested,flowering,AutF25,Humulene<alpha->,126334905,200,3,34748130,10.90719745,2.726799363
+cbd,1c,infested,flowering,AutF25,"(E,E)- alpha-farnesene-",33547388,200,3,34748130,2.896333242,0.72408331
+cbd,1c,infested,flowering,AutF25,Caryophyllene oxide,18394268,200,3,34748130,1.588079819,0.397019955
+cbd,1c,infested,flowering,AutF26, Pinene<alpha->,20300179,200,3,38232874,1.592884098,0.398221024
+cbd,1c,infested,flowering,AutF26,Pinene<beta->,61499139,200,3,38232874,4.8256225,1.206405625
+cbd,1c,infested,flowering,AutF26,beta-Myrcene,1308146162,200,3,38232874,102.6456574,25.66141435
+cbd,1c,infested,flowering,AutF26,Limonene,523242462,200,3,38232874,41.05700728,10.26425182
+cbd,1c,infested,flowering,AutF26,Ocimene<(E)-beta->,3804278,200,3,38232874,0.298508399,0.0746271
+cbd,1c,infested,flowering,AutF26,Naphtalenone-acetyl,4354589,200,3,38232874,0.34168938,0.085422345
+cbd,1c,infested,flowering,AutF26,"Cyclopentanone, 2-cyclopentylidene",13111421,200,3,38232874,1.028807382,0.257201845
+cbd,1c,infested,flowering,AutF26,Caryophyllene,598893206,200,3,38232874,46.99305676,11.74826419
+cbd,1c,infested,flowering,AutF26,Bergamotene <-alpha->,175167784,200,3,38232874,13.7448038,3.436200951
+cbd,1c,infested,flowering,AutF26, Farnesene<(E)-beta->,199445843,200,3,38232874,15.64981824,3.912454561
+cbd,1c,infested,flowering,AutF26,Humulene<alpha->,198365802,200,3,38232874,15.5650712,3.8912678
+cbd,1c,infested,flowering,AutF26,"(E,E)- alpha-farnesene-",111279746,200,3,38232874,8.731732749,2.182933187
+cbd,1c,infested,flowering,AutF26,Caryophyllene oxide,59165321,200,3,38232874,4.642495958,1.160623989
+cbd,1c,infested,flowering,AutF28, Pinene<alpha->,8887925,200,3,47675348,0.559278036,0.139819509
+cbd,1c,infested,flowering,AutF28,Pinene<beta->,32281422,200,3,47675348,2.031327931,0.507831983
+cbd,1c,infested,flowering,AutF28,beta-Myrcene,948955339,200,3,47675348,59.71358651,14.92839663
+cbd,1c,infested,flowering,AutF28,Limonene,274105577,200,3,47675348,17.2482586,4.312064649
+cbd,1c,infested,flowering,AutF28,Ocimene<(E)-beta->,402475872,200,3,47675348,25.32603676,6.33150919
+cbd,1c,infested,flowering,AutF28,Naphtalenone-acetyl,12742631,200,3,47675348,0.801837734,0.200459433
+cbd,1c,infested,flowering,AutF28,"Cyclopentanone, 2-cyclopentylidene",16989765,200,3,47675348,1.0690912,0.2672728
+cbd,1c,infested,flowering,AutF28,Caryophyllene,335026303,200,3,47675348,21.08173199,5.270432997
+cbd,1c,infested,flowering,AutF28,Bergamotene <-alpha->,50181455,200,3,47675348,3.157698293,0.789424573
+cbd,1c,infested,flowering,AutF28, Farnesene<(E)-beta->,49882579,200,3,47675348,3.138891341,0.784722835
+cbd,1c,infested,flowering,AutF28,Humulene<alpha->,116254621,200,3,47675348,7.315392076,1.828848019
+cbd,1c,infested,flowering,AutF28,"(E,E)- alpha-farnesene-",83288332,200,3,47675348,5.240968477,1.310242119
+cbd,1c,infested,flowering,AutF28,Caryophyllene oxide,139945723,200,3,47675348,8.806168945,2.201542236
+cbd,1c,infested,flowering,AutF29, Pinene<alpha->,14788087,200,3,35900905,1.235742135,0.308935534
+cbd,1c,infested,flowering,AutF29,Pinene<beta->,47532067,200,3,35900905,3.971938897,0.992984724
+cbd,1c,infested,flowering,AutF29,beta-Myrcene,1201233428,200,3,35900905,100.3790931,25.09477327
+cbd,1c,infested,flowering,AutF29,Limonene,435118228,200,3,35900905,36.35993811,9.089984528
+cbd,1c,infested,flowering,AutF29,Ocimene<(E)-beta->,6639992,200,3,35900905,0.554859996,0.138714999
+cbd,1c,infested,flowering,AutF29,Naphtalenone-acetyl,5046458,200,3,35900905,0.421698952,0.105424738
+cbd,1c,infested,flowering,AutF29,"Cyclopentanone, 2-cyclopentylidene",10469476,200,3,35900905,0.874864519,0.21871613
+cbd,1c,infested,flowering,AutF29,Caryophyllene,381570293,200,3,35900905,31.88529311,7.971323279
+cbd,1c,infested,flowering,AutF29,Bergamotene <-alpha->,114454015,200,3,35900905,9.564161266,2.391040316
+cbd,1c,infested,flowering,AutF29, Farnesene<(E)-beta->,152061612,200,3,35900905,12.70677817,3.176694543
+cbd,1c,infested,flowering,AutF29,Humulene<alpha->,141612703,200,3,35900905,11.8336323,2.958408075
+cbd,1c,infested,flowering,AutF29,"(E,E)- alpha-farnesene-",41822933,200,3,35900905,3.494864517,0.873716129
+cbd,1c,infested,flowering,AutF29,Caryophyllene oxide,34397197,200,3,35900905,2.874345117,0.718586279
+cbd,1c,infested,flowering,AutF30, Pinene<alpha->,9142885,200,3,34825003,0.787613859,0.196903465
+cbd,1c,infested,flowering,AutF30,Pinene<beta->,31185709,200,3,34825003,2.686493006,0.671623252
+cbd,1c,infested,flowering,AutF30,beta-Myrcene,980727270,200,3,34825003,84.48475396,21.12118849
+cbd,1c,infested,flowering,AutF30,Limonene,301163551,200,3,34825003,25.94373511,6.485933777
+cbd,1c,infested,flowering,AutF30,Ocimene<(E)-beta->,9282425,200,3,34825003,0.799634533,0.199908633
+cbd,1c,infested,flowering,AutF30,Naphtalenone-acetyl,5809196,200,3,34825003,0.500433209,0.125108302
+cbd,1c,infested,flowering,AutF30,"Cyclopentanone, 2-cyclopentylidene",7831797,200,3,34825003,0.674670179,0.168667545
+cbd,1c,infested,flowering,AutF30,Caryophyllene,351107759,200,3,34825003,30.24617907,7.561544769
+cbd,1c,infested,flowering,AutF30,Bergamotene <-alpha->,109984274,200,3,34825003,9.474595652,2.368648913
+cbd,1c,infested,flowering,AutF30, Farnesene<(E)-beta->,110229537,200,3,34825003,9.495723834,2.373930958
+cbd,1c,infested,flowering,AutF30,Humulene<alpha->,122364911,200,3,34825003,10.54112567,2.635281417
+cbd,1c,infested,flowering,AutF30,"(E,E)- alpha-farnesene-",55585447,200,3,34825003,4.788408518,1.197102129
+cbd,1c,infested,flowering,AutF30,Caryophyllene oxide,28206613,200,3,34825003,2.429858771,0.607464693
+cbd,2c,infested,flowering,AutF31, Pinene<alpha->,5205370,200,3,45009177,0.346953911,0.086738478
+cbd,2c,infested,flowering,AutF31,Pinene<beta->,21166434,200,3,45009177,1.410807889,0.352701972
+cbd,2c,infested,flowering,AutF31,beta-Myrcene,641387914,200,3,45009177,42.75047602,10.687619
+cbd,2c,infested,flowering,AutF31,Limonene,199393650,200,3,45009177,13.29019969,3.322549921
+cbd,2c,infested,flowering,AutF31,Ocimene<(E)-beta->,178171149,200,3,45009177,11.87565476,2.96891369
+cbd,2c,infested,flowering,AutF31,Naphtalenone-acetyl,7065273,200,3,45009177,0.470922163,0.117730541
+cbd,2c,infested,flowering,AutF31,"Cyclopentanone, 2-cyclopentylidene",12279452,200,3,45009177,0.818463221,0.204615805
+cbd,2c,infested,flowering,AutF31,Caryophyllene,423905255,200,3,45009177,28.25458828,7.06364707
+cbd,2c,infested,flowering,AutF31,Bergamotene <-alpha->,89917931,200,3,45009177,5.993306498,1.498326625
+cbd,2c,infested,flowering,AutF31, Farnesene<(E)-beta->,60688833,200,3,45009177,4.04509727,1.011274317
+cbd,2c,infested,flowering,AutF31,Humulene<alpha->,160276146,200,3,45009177,10.6828978,2.67072445
+cbd,2c,infested,flowering,AutF31,"(E,E)- alpha-farnesene-",148298185,200,3,45009177,9.884529882,2.47113247
+cbd,2c,infested,flowering,AutF31,Caryophyllene oxide,293242525,200,3,45009177,19.54551568,4.886378921
+cbd,2c,infested,flowering,AutF32, Pinene<alpha->,18454718,200,3,39729110,1.39354126,0.348385315
+cbd,2c,infested,flowering,AutF32,Pinene<beta->,47601609,200,3,39729110,3.594463279,0.89861582
+cbd,2c,infested,flowering,AutF32,beta-Myrcene,855887495,200,3,39729110,64.62924755,16.15731189
+cbd,2c,infested,flowering,AutF32,Limonene,438968439,200,3,39729110,33.14711346,8.286778366
+cbd,2c,infested,flowering,AutF32,Ocimene<(E)-beta->,8446620,200,3,39729110,0.637815949,0.159453987
+cbd,2c,infested,flowering,AutF32,Naphtalenone-acetyl,6501416,200,3,39729110,0.490930907,0.122732727
+cbd,2c,infested,flowering,AutF32,"Cyclopentanone, 2-cyclopentylidene",11801183,200,3,39729110,0.891123637,0.222780909
+cbd,2c,infested,flowering,AutF32,Caryophyllene,601034261,200,3,39729110,45.38492765,11.34623191
+cbd,2c,infested,flowering,AutF32,Bergamotene <-alpha->,149454693,200,3,39729110,11.28553041,2.821382602
+cbd,2c,infested,flowering,AutF32, Farnesene<(E)-beta->,184948060,200,3,39729110,13.9656836,3.4914209
+cbd,2c,infested,flowering,AutF32,Humulene<alpha->,215765252,200,3,39729110,16.29273236,4.073183089
+cbd,2c,infested,flowering,AutF32,"(E,E)- alpha-farnesene-",100045929,200,3,39729110,7.554606358,1.888651589
+cbd,2c,infested,flowering,AutF32,Caryophyllene oxide,65187276,200,3,39729110,4.922381297,1.230595324
+cbd,2c,infested,flowering,AutF33, Pinene<alpha->,2546495,200,3,24811879,0.30789627,0.076974068
+cbd,2c,infested,flowering,AutF33,Pinene<beta->,9752631,200,3,24811879,1.179188928,0.294797232
+cbd,2c,infested,flowering,AutF33,beta-Myrcene,369797234,200,3,24811879,44.71211963,11.17802991
+cbd,2c,infested,flowering,AutF33,Limonene,120302016,200,3,24811879,14.54569595,3.636423989
+cbd,2c,infested,flowering,AutF33,Ocimene<(E)-beta->,106892814,200,3,24811879,12.92439166,3.231097915
+cbd,2c,infested,flowering,AutF33,Naphtalenone-acetyl,2353641,200,3,24811879,0.284578326,0.071144582
+cbd,2c,infested,flowering,AutF33,"Cyclopentanone, 2-cyclopentylidene",4861672,200,3,24811879,0.587823921,0.14695598
+cbd,2c,infested,flowering,AutF33,Caryophyllene,176072772,200,3,24811879,21.28892842,5.322232105
+cbd,2c,infested,flowering,AutF33,Bergamotene <-alpha->,77272659,200,3,24811879,9.34302384,2.33575596
+cbd,2c,infested,flowering,AutF33, Farnesene<(E)-beta->,91232813,200,3,24811879,11.03094365,2.757735911
+cbd,2c,infested,flowering,AutF33,Humulene<alpha->,60401655,200,3,24811879,7.303153663,1.825788416
+cbd,2c,infested,flowering,AutF33,"(E,E)- alpha-farnesene-",44371375,200,3,24811879,5.36493528,1.34123382
+cbd,2c,infested,flowering,AutF33,Caryophyllene oxide,55484822,200,3,24811879,6.708660235,1.677165059
+cbd,2c,infested,flowering,AutF34, Pinene<alpha->,12258552,200,3,42270861,0.870000164,0.217500041
+cbd,2c,infested,flowering,AutF34,Pinene<beta->,39837080,200,3,42270861,2.827272432,0.706818108
+cbd,2c,infested,flowering,AutF34,beta-Myrcene,1014393169,200,3,42270861,71.99237099,17.99809275
+cbd,2c,infested,flowering,AutF34,Limonene,375597129,200,3,42270861,26.65645696,6.664114241
+cbd,2c,infested,flowering,AutF34,Ocimene<(E)-beta->,10952894,200,3,42270861,0.777336473,0.194334118
+cbd,2c,infested,flowering,AutF34,Naphtalenone-acetyl,5451126,200,3,42270861,0.386871183,0.096717796
+cbd,2c,infested,flowering,AutF34,"Cyclopentanone, 2-cyclopentylidene",6828497,200,3,42270861,0.484624408,0.121156102
+cbd,2c,infested,flowering,AutF34,Caryophyllene,935915954,200,3,42270861,66.42277436,16.60569359
+cbd,2c,infested,flowering,AutF34,Bergamotene <-alpha->,0,200,3,42270861,0,0
+cbd,2c,infested,flowering,AutF34, Farnesene<(E)-beta->,102495387,200,3,42270861,7.274187318,1.818546829
+cbd,2c,infested,flowering,AutF34,Humulene<alpha->,330835153,200,3,42270861,23.47966035,5.869915088
+cbd,2c,infested,flowering,AutF34,"(E,E)- alpha-farnesene-",144757588,200,3,42270861,10.27357271,2.568393178
+cbd,2c,infested,flowering,AutF34,Caryophyllene oxide,144767281,200,3,42270861,10.27426063,2.568565158
+cbd,2c,infested,flowering,AutF35, Pinene<alpha->,12733062,200,3,34392990,1.110667784,0.277666946
+cbd,2c,infested,flowering,AutF35,Pinene<beta->,35877523,200,3,34392990,3.129491475,0.782372869
+cbd,2c,infested,flowering,AutF35,beta-Myrcene,721659172,200,3,34392990,62.94822044,15.73705511
+cbd,2c,infested,flowering,AutF35,Limonene,343951532,200,3,34392990,30.0018869,7.500471724
+cbd,2c,infested,flowering,AutF35,Ocimene<(E)-beta->,10554001,200,3,34392990,0.920594662,0.230148665
+cbd,2c,infested,flowering,AutF35,Naphtalenone-acetyl,4982203,200,3,34392990,0.434583007,0.108645752
+cbd,2c,infested,flowering,AutF35,"Cyclopentanone, 2-cyclopentylidene",10971662,200,3,34392990,0.95702601,0.239256503
+cbd,2c,infested,flowering,AutF35,Caryophyllene,453299903,200,3,34392990,39.54002571,9.885006429
+cbd,2c,infested,flowering,AutF35,Bergamotene <-alpha->,126019313,200,3,34392990,10.99229637,2.748074092
+cbd,2c,infested,flowering,AutF35, Farnesene<(E)-beta->,167219868,200,3,34392990,14.58610037,3.646525091
+cbd,2c,infested,flowering,AutF35,Humulene<alpha->,168677863,200,3,34392990,14.71327701,3.678319252
+cbd,2c,infested,flowering,AutF35,"(E,E)- alpha-farnesene-",68550836,200,3,34392990,5.979489076,1.494872269
+cbd,2c,infested,flowering,AutF35,Caryophyllene oxide,34330642,200,3,34392990,2.994561566,0.748640392
+cbd,2c,infested,flowering,AutF36, Pinene<alpha->,18201659,200,3,37315182,1.463344786,0.365836196
+cbd,2c,infested,flowering,AutF36,Pinene<beta->,48241964,200,3,37315182,3.878472092,0.969618023
+cbd,2c,infested,flowering,AutF36,beta-Myrcene,875871619,200,3,37315182,70.4167772,17.6041943
+cbd,2c,infested,flowering,AutF36,Limonene,488312749,200,3,37315182,39.25850468,9.814626169
+cbd,2c,infested,flowering,AutF36,Ocimene<(E)-beta->,6702704,200,3,37315182,0.538872141,0.134718035
+cbd,2c,infested,flowering,AutF36,Naphtalenone-acetyl,3636745,200,3,37315182,0.292380592,0.073095148
+cbd,2c,infested,flowering,AutF36,"Cyclopentanone, 2-cyclopentylidene",8091455,200,3,37315182,0.650522487,0.162630622
+cbd,2c,infested,flowering,AutF36,Caryophyllene,289998172,200,3,37315182,23.31476009,5.828690022
+cbd,2c,infested,flowering,AutF36,Bergamotene <-alpha->,129869242,200,3,37315182,10.44099761,2.610249402
+cbd,2c,infested,flowering,AutF36, Farnesene<(E)-beta->,165634739,200,3,37315182,13.31640877,3.329102194
+cbd,2c,infested,flowering,AutF36,Humulene<alpha->,102430973,200,3,37315182,8.235064189,2.058766047
+cbd,2c,infested,flowering,AutF36,"(E,E)- alpha-farnesene-",64789802,200,3,37315182,5.208855902,1.302213976
+cbd,2c,infested,flowering,AutF36,Caryophyllene oxide,17873679,200,3,37315182,1.43697643,0.359244107
+cbd,2c,infested,flowering,AutF37, Pinene<alpha->,5943598,200,3,39658451,0.449608937,0.112402234
+cbd,2c,infested,flowering,AutF37,Pinene<beta->,22026920,200,3,39658451,1.666246622,0.416561655
+cbd,2c,infested,flowering,AutF37,beta-Myrcene,732344392,200,3,39658451,55.39886507,13.84971627
+cbd,2c,infested,flowering,AutF37,Limonene,205236789,200,3,39658451,15.52532566,3.881331415
+cbd,2c,infested,flowering,AutF37,Ocimene<(E)-beta->,193610537,200,3,39658451,14.64584714,3.661461784
+cbd,2c,infested,flowering,AutF37,Naphtalenone-acetyl,6149797,200,3,39658451,0.46520705,0.116301763
+cbd,2c,infested,flowering,AutF37,"Cyclopentanone, 2-cyclopentylidene",11584448,200,3,39658451,0.876316223,0.219079056
+cbd,2c,infested,flowering,AutF37,Caryophyllene,367376599,200,3,39658451,27.79054071,6.947635177
+cbd,2c,infested,flowering,AutF37,Bergamotene <-alpha->,106381788,200,3,39658451,8.047348193,2.011837048
+cbd,2c,infested,flowering,AutF37, Farnesene<(E)-beta->,124714406,200,3,39658451,9.434135942,2.358533986
+cbd,2c,infested,flowering,AutF37,Humulene<alpha->,132863939,200,3,39658451,10.05061486,2.512653715
+cbd,2c,infested,flowering,AutF37,"(E,E)- alpha-farnesene-",26058307,200,3,39658451,1.971204599,0.49280115
+cbd,2c,infested,flowering,AutF37,Caryophyllene oxide,191631507,200,3,39658451,14.49614159,3.624035398
+cbd,2c,infested,flowering,AutF38, Pinene<alpha->,23055201,200,3,34875551,1.983211763,0.495802941
+cbd,2c,infested,flowering,AutF38,Pinene<beta->,68906369,200,3,34875551,5.927335944,1.481833986
+cbd,2c,infested,flowering,AutF38,beta-Myrcene,914243965,200,3,34875551,78.64339964,19.66084991
+cbd,2c,infested,flowering,AutF38,Limonene,591712089,200,3,34875551,50.89916047,12.72479012
+cbd,2c,infested,flowering,AutF38,Ocimene<(E)-beta->,4171007,200,3,34875551,0.358790632,0.089697658
+cbd,2c,infested,flowering,AutF38,Naphtalenone-acetyl,2588669,200,3,34875551,0.222677686,0.055669422
+cbd,2c,infested,flowering,AutF38,"Cyclopentanone, 2-cyclopentylidene",1772936,200,3,34875551,0.152508214,0.038127054
+cbd,2c,infested,flowering,AutF38,Caryophyllene,251170218,200,3,34875551,21.6056989,5.401424726
+cbd,2c,infested,flowering,AutF38,Bergamotene <-alpha->,20801609,200,3,34875551,1.78935745,0.447339362
+cbd,2c,infested,flowering,AutF38, Farnesene<(E)-beta->,23571343,200,3,34875551,2.027610374,0.506902593
+cbd,2c,infested,flowering,AutF38,Humulene<alpha->,84227714,200,3,34875551,7.245280282,1.811320071
+cbd,2c,infested,flowering,AutF38,"(E,E)- alpha-farnesene-",40583390,200,3,34875551,3.490989146,0.872747286
+cbd,2c,infested,flowering,AutF38,Caryophyllene oxide,19022796,200,3,34875551,1.636343695,0.409085924
+cbd,2c,infested,flowering,AutF39, Pinene<alpha->,7986366,200,3,45694163,0.524336073,0.131084018
+cbd,2c,infested,flowering,AutF39,Pinene<beta->,29294531,200,3,45694163,1.923300204,0.480825051
+cbd,2c,infested,flowering,AutF39,beta-Myrcene,984740761,200,3,45694163,64.65207127,16.16301782
+cbd,2c,infested,flowering,AutF39,Limonene,267018782,200,3,45694163,17.53082436,4.382706091
+cbd,2c,infested,flowering,AutF39,Ocimene<(E)-beta->,280206311,200,3,45694163,18.39663707,4.599159268
+cbd,2c,infested,flowering,AutF39,Naphtalenone-acetyl,5253316,200,3,45694163,0.344900682,0.086225171
+cbd,2c,infested,flowering,AutF39,"Cyclopentanone, 2-cyclopentylidene",8541717,200,3,45694163,0.560797032,0.140199258
+cbd,2c,infested,flowering,AutF39,Caryophyllene,133040942,200,3,45694163,8.734656678,2.18366417
+cbd,2c,infested,flowering,AutF39,Bergamotene <-alpha->,47074572,200,3,45694163,3.090629234,0.772657309
+cbd,2c,infested,flowering,AutF39, Farnesene<(E)-beta->,60145862,200,3,45694163,3.948810398,0.9872026
+cbd,2c,infested,flowering,AutF39,Humulene<alpha->,41643678,200,3,45694163,2.734069864,0.683517466
+cbd,2c,infested,flowering,AutF39,"(E,E)- alpha-farnesene-",15049094,200,3,45694163,0.98803171,0.247007927
+cbd,2c,infested,flowering,AutF39,Caryophyllene oxide,53994238,200,3,45694163,3.544932293,0.886233073
+cbd,2c,infested,flowering,AutF40, Pinene<alpha->,21271066,200,3,37108646,1.719631538,0.429907885
+cbd,2c,infested,flowering,AutF40,Pinene<beta->,54083143,200,3,37108646,4.372281031,1.093070258
+cbd,2c,infested,flowering,AutF40,beta-Myrcene,1019506053,200,3,37108646,82.42063478,20.60515869
+cbd,2c,infested,flowering,AutF40,Limonene,507964681,200,3,37108646,41.06574093,10.26643523
+cbd,2c,infested,flowering,AutF40,Ocimene<(E)-beta->,3782394,200,3,37108646,0.305782701,0.076445675
+cbd,2c,infested,flowering,AutF40,Naphtalenone-acetyl,2643183,200,3,37108646,0.213684676,0.053421169
+cbd,2c,infested,flowering,AutF40,"Cyclopentanone, 2-cyclopentylidene",1581285,200,3,37108646,0.12783692,0.03195923
+cbd,2c,infested,flowering,AutF40,Caryophyllene,197834106,200,3,37108646,15.99363981,3.998409953
+cbd,2c,infested,flowering,AutF40,Bergamotene <-alpha->,79667584,200,3,37108646,6.440621735,1.610155434
+cbd,2c,infested,flowering,AutF40, Farnesene<(E)-beta->,107026371,200,3,37108646,8.652407124,2.163101781
+cbd,2c,infested,flowering,AutF40,Humulene<alpha->,68240526,200,3,37108646,5.516816162,1.37920404
+cbd,2c,infested,flowering,AutF40,"(E,E)- alpha-farnesene-",49049455,200,3,37108646,3.965339102,0.991334775
+cbd,2c,infested,flowering,AutF40,Caryophyllene oxide,20961158,200,3,37108646,1.694577431,0.423644358
+cbd,1c,aphidfree,postflowering,AutP1, Pinene<alpha->,14160800,200,3,37984718,1.118407671,0.279601918
+cbd,1c,aphidfree,postflowering,AutP1,Pinene<beta->,41105638,200,3,37984718,3.246487548,0.811621887
+cbd,1c,aphidfree,postflowering,AutP1,beta-Myrcene,1065133214,200,3,37984718,84.12329511,21.03082378
+cbd,1c,aphidfree,postflowering,AutP1,Limonene,380235871,200,3,37984718,30.03069848,7.507674619
+cbd,1c,aphidfree,postflowering,AutP1,Ocimene<(E)-beta->,3868900,200,3,37984718,0.305562358,0.076390589
+cbd,1c,aphidfree,postflowering,AutP1,Naphtalenone-acetyl,2273909,200,3,37984718,0.179591356,0.044897839
+cbd,1c,aphidfree,postflowering,AutP1,"Cyclopentanone, 2-cyclopentylidene",7793038,200,3,37984718,0.615487365,0.153871841
+cbd,1c,aphidfree,postflowering,AutP1,Caryophyllene,271743615,200,3,37984718,21.46207443,5.365518608
+cbd,1c,aphidfree,postflowering,AutP1,Bergamotene <-alpha->,112334929,200,3,37984718,8.872115017,2.218028754
+cbd,1c,aphidfree,postflowering,AutP1, Farnesene<(E)-beta->,149884919,200,3,37984718,11.83778058,2.959445144
+cbd,1c,aphidfree,postflowering,AutP1,Humulene<alpha->,93556556,200,3,37984718,7.389015446,1.847253861
+cbd,1c,aphidfree,postflowering,AutP1,"(E,E)- alpha-farnesene-",30596420,200,3,37984718,2.416478648,0.604119662
+cbd,1c,aphidfree,postflowering,AutP1,Caryophyllene oxide,9948708,200,3,37984718,0.785740307,0.196435077
+cbd,1c,aphidfree,postflowering,AutP2, Pinene<alpha->,17638291,200,3,33826562,1.56429947,0.391074867
+cbd,1c,aphidfree,postflowering,AutP2,Pinene<beta->,31672783,200,3,33826562,2.808986293,0.702246573
+cbd,1c,aphidfree,postflowering,AutP2,beta-Myrcene,630026885,200,3,33826562,55.87563569,13.96890892
+cbd,1c,aphidfree,postflowering,AutP2,Limonene,259803938,200,3,33826562,23.04141385,5.760353461
+cbd,1c,aphidfree,postflowering,AutP2,Ocimene<(E)-beta->,1198041,200,3,33826562,0.106251501,0.026562875
+cbd,1c,aphidfree,postflowering,AutP2,Naphtalenone-acetyl,2310275,200,3,33826562,0.204892977,0.051223244
+cbd,1c,aphidfree,postflowering,AutP2,"Cyclopentanone, 2-cyclopentylidene",2101546,200,3,33826562,0.186381282,0.046595321
+cbd,1c,aphidfree,postflowering,AutP2,Caryophyllene,72294519,200,3,33826562,6.41163465,1.602908662
+cbd,1c,aphidfree,postflowering,AutP2,Bergamotene <-alpha->,21698353,200,3,33826562,1.924377032,0.481094258
+cbd,1c,aphidfree,postflowering,AutP2, Farnesene<(E)-beta->,29139491,200,3,33826562,2.584314451,0.646078613
+cbd,1c,aphidfree,postflowering,AutP2,Humulene<alpha->,19893290,200,3,33826562,1.764290146,0.441072536
+cbd,1c,aphidfree,postflowering,AutP2,"(E,E)- alpha-farnesene-",22517931,200,3,33826562,1.997063521,0.49926588
+cbd,1c,aphidfree,postflowering,AutP2,Caryophyllene oxide,6093251,200,3,33826562,0.54039642,0.135099105
+cbd,1c,aphidfree,postflowering,AutP3, Pinene<alpha->,14820994,200,3,39839696,1.116047221,0.279011805
+cbd,1c,aphidfree,postflowering,AutP3,Pinene<beta->,36815550,200,3,39839696,2.772276425,0.693069106
+cbd,1c,aphidfree,postflowering,AutP3,beta-Myrcene,832671774,200,3,39839696,62.70166625,15.67541656
+cbd,1c,aphidfree,postflowering,AutP3,Limonene,319341171,200,3,39839696,24.04695842,6.011739604
+cbd,1c,aphidfree,postflowering,AutP3,Ocimene<(E)-beta->,1667196,200,3,39839696,0.125542825,0.031385706
+cbd,1c,aphidfree,postflowering,AutP3,Naphtalenone-acetyl,2801335,200,3,39839696,0.21094551,0.052736378
+cbd,1c,aphidfree,postflowering,AutP3,"Cyclopentanone, 2-cyclopentylidene",4763764,200,3,39839696,0.358719906,0.089679976
+cbd,1c,aphidfree,postflowering,AutP3,Caryophyllene,196196191,200,3,39839696,14.7739223,3.693480574
+cbd,1c,aphidfree,postflowering,AutP3,Bergamotene <-alpha->,61852169,200,3,39839696,4.657578386,1.164394597
+cbd,1c,aphidfree,postflowering,AutP3, Farnesene<(E)-beta->,87258203,200,3,39839696,6.570697954,1.642674489
+cbd,1c,aphidfree,postflowering,AutP3,Humulene<alpha->,62449311,200,3,39839696,4.702544241,1.17563606
+cbd,1c,aphidfree,postflowering,AutP3,"(E,E)- alpha-farnesene-",13887639,200,3,39839696,1.045763929,0.261440982
+cbd,1c,aphidfree,postflowering,AutP3,Caryophyllene oxide,16050851,200,3,39839696,1.208657641,0.30216441
+cbd,1c,aphidfree,postflowering,AutP4, Pinene<alpha->,7024467,200,3,43822143,0.480884766,0.120221192
+cbd,1c,aphidfree,postflowering,AutP4,Pinene<beta->,21225665,200,3,43822143,1.453078071,0.363269518
+cbd,1c,aphidfree,postflowering,AutP4,beta-Myrcene,769431876,200,3,43822143,52.6741841,13.16854602
+cbd,1c,aphidfree,postflowering,AutP4,Limonene,219158182,200,3,43822143,15.00324952,3.75081238
+cbd,1c,aphidfree,postflowering,AutP4,Ocimene<(E)-beta->,346571027,200,3,43822143,23.72574707,5.931436768
+cbd,1c,aphidfree,postflowering,AutP4,Naphtalenone-acetyl,4777465,200,3,43822143,0.327058286,0.081764572
+cbd,1c,aphidfree,postflowering,AutP4,"Cyclopentanone, 2-cyclopentylidene",10966399,200,3,43822143,0.750743682,0.187685921
+cbd,1c,aphidfree,postflowering,AutP4,Caryophyllene,338925329,200,3,43822143,23.20233374,5.800583434
+cbd,1c,aphidfree,postflowering,AutP4,Bergamotene <-alpha->,111790667,200,3,43822143,7.653026028,1.913256507
+cbd,1c,aphidfree,postflowering,AutP4, Farnesene<(E)-beta->,148865894,200,3,43822143,10.191142,2.5477855
+cbd,1c,aphidfree,postflowering,AutP4,Humulene<alpha->,130392992,200,3,43822143,8.926514068,2.231628517
+cbd,1c,aphidfree,postflowering,AutP4,"(E,E)- alpha-farnesene-",103419810,200,3,43822143,7.079969366,1.769992342
+cbd,1c,aphidfree,postflowering,AutP4,Caryophyllene oxide,127113358,200,3,43822143,8.701995108,2.175498777
+cbd,1c,aphidfree,postflowering,AutP5, Pinene<alpha->,39980866,200,3,33325357,3.599139178,0.899784795
+cbd,1c,aphidfree,postflowering,AutP5,Pinene<beta->,26507013,200,3,33325357,2.386202164,0.596550541
+cbd,1c,aphidfree,postflowering,AutP5,beta-Myrcene,623979094,200,3,33325357,56.17155975,14.04288994
+cbd,1c,aphidfree,postflowering,AutP5,Limonene,281987138,200,3,33325357,25.38491678,6.346229194
+cbd,1c,aphidfree,postflowering,AutP5,Ocimene<(E)-beta->,1249492,200,3,33325357,0.112481196,0.028120299
+cbd,1c,aphidfree,postflowering,AutP5,Naphtalenone-acetyl,3202407,200,3,33325357,0.288285614,0.072071403
+cbd,1c,aphidfree,postflowering,AutP5,"Cyclopentanone, 2-cyclopentylidene",1967319,200,3,33325357,0.177101089,0.044275272
+cbd,1c,aphidfree,postflowering,AutP5,Caryophyllene,127523394,200,3,33325357,11.47985247,2.869963118
+cbd,1c,aphidfree,postflowering,AutP5,Bergamotene <-alpha->,8941426,200,3,33325357,0.80492095,0.201230237
+cbd,1c,aphidfree,postflowering,AutP5, Farnesene<(E)-beta->,10724383,200,3,33325357,0.965425487,0.241356372
+cbd,1c,aphidfree,postflowering,AutP5,Humulene<alpha->,37176875,200,3,33325357,3.346719587,0.836679897
+cbd,1c,aphidfree,postflowering,AutP5,"(E,E)- alpha-farnesene-",33612989,200,3,33325357,3.025893076,0.756473269
+cbd,1c,aphidfree,postflowering,AutP5,Caryophyllene oxide,9227620,200,3,33325357,0.830684575,0.207671144
+cbd,1c,aphidfree,postflowering,AutP6, Pinene<alpha->,9324893,200,3,45561153,0.614002877,0.153500719
+cbd,1c,aphidfree,postflowering,AutP6,Pinene<beta->,26396356,200,3,45561153,1.738083055,0.434520764
+cbd,1c,aphidfree,postflowering,AutP6,beta-Myrcene,838994029,200,3,45561153,55.24403842,13.81100961
+cbd,1c,aphidfree,postflowering,AutP6,Limonene,216475051,200,3,45561153,14.2539227,3.563480675
+cbd,1c,aphidfree,postflowering,AutP6,Ocimene<(E)-beta->,384931830,200,3,45561153,25.346055,6.336513751
+cbd,1c,aphidfree,postflowering,AutP6,Naphtalenone-acetyl,6093497,200,3,45561153,0.401229771,0.100307443
+cbd,1c,aphidfree,postflowering,AutP6,"Cyclopentanone, 2-cyclopentylidene",9339998,200,3,45561153,0.614997474,0.153749368
+cbd,1c,aphidfree,postflowering,AutP6,Caryophyllene,352276898,200,3,45561153,23.19587246,5.798968114
+cbd,1c,aphidfree,postflowering,AutP6,Bergamotene <-alpha->,34521521,200,3,45561153,2.27308916,0.56827229
+cbd,1c,aphidfree,postflowering,AutP6, Farnesene<(E)-beta->,37217698,200,3,45561153,2.450620466,0.612655117
+cbd,1c,aphidfree,postflowering,AutP6,Humulene<alpha->,133785042,200,3,45561153,8.809152086,2.202288022
+cbd,1c,aphidfree,postflowering,AutP6,"(E,E)- alpha-farnesene-",124576202,200,3,45561153,8.202790785,2.050697696
+cbd,1c,aphidfree,postflowering,AutP6,Caryophyllene oxide,108889530,200,3,45561153,7.169892957,1.792473239
+cbd,1c,aphidfree,postflowering,AutP7, Pinene<alpha->,18299264,200,3,39473245,1.390759539,0.347689885
+cbd,1c,aphidfree,postflowering,AutP7,Pinene<beta->,47576242,200,3,39473245,3.615834624,0.903958656
+cbd,1c,aphidfree,postflowering,AutP7,beta-Myrcene,979003653,200,3,39473245,74.40510551,18.60127638
+cbd,1c,aphidfree,postflowering,AutP7,Limonene,360779845,200,3,39473245,27.41957331,6.854893327
+cbd,1c,aphidfree,postflowering,AutP7,Ocimene<(E)-beta->,4135936,200,3,39473245,0.314334633,0.078583658
+cbd,1c,aphidfree,postflowering,AutP7,Naphtalenone-acetyl,3959004,200,3,39473245,0.300887652,0.075221913
+cbd,1c,aphidfree,postflowering,AutP7,"Cyclopentanone, 2-cyclopentylidene",13483931,200,3,39473245,1.024790158,0.25619754
+cbd,1c,aphidfree,postflowering,AutP7,Caryophyllene,385434538,200,3,39473245,29.29335083,7.323337706
+cbd,1c,aphidfree,postflowering,AutP7,Bergamotene <-alpha->,182198035,200,3,39473245,13.84720473,3.461801183
+cbd,1c,aphidfree,postflowering,AutP7, Farnesene<(E)-beta->,182851802,200,3,39473245,13.89689158,3.474222895
+cbd,1c,aphidfree,postflowering,AutP7,Humulene<alpha->,153056723,200,3,39473245,11.63244038,2.908110095
+cbd,1c,aphidfree,postflowering,AutP7,"(E,E)- alpha-farnesene-",138209428,200,3,39473245,10.5040334,2.626008351
+cbd,1c,aphidfree,postflowering,AutP7,Caryophyllene oxide,32189087,200,3,39473245,2.446397832,0.611599458
+cbd,1c,aphidfree,postflowering,AutP8, Pinene<alpha->,20809701,200,3,38367892,1.627118399,0.4067796
+cbd,1c,aphidfree,postflowering,AutP8,Pinene<beta->,28204567,200,3,38367892,2.205325771,0.551331443
+cbd,1c,aphidfree,postflowering,AutP8,beta-Myrcene,926390414,200,3,38367892,72.43481716,18.10870429
+cbd,1c,aphidfree,postflowering,AutP8,Limonene,388916674,200,3,38367892,30.40954197,7.602385492
+cbd,1c,aphidfree,postflowering,AutP8,Ocimene<(E)-beta->,2687052,200,3,38367892,0.210101613,0.052525403
+cbd,1c,aphidfree,postflowering,AutP8,Naphtalenone-acetyl,5356397,200,3,38367892,0.418818709,0.104704677
+cbd,1c,aphidfree,postflowering,AutP8,"Cyclopentanone, 2-cyclopentylidene",3424720,200,3,38367892,0.267780153,0.066945038
+cbd,1c,aphidfree,postflowering,AutP8,Caryophyllene,139474115,200,3,38367892,10.90553385,2.726383463
+cbd,1c,aphidfree,postflowering,AutP8,Bergamotene <-alpha->,10112254,200,3,38367892,0.790680968,0.197670242
+cbd,1c,aphidfree,postflowering,AutP8, Farnesene<(E)-beta->,10143670,200,3,38367892,0.793137397,0.198284349
+cbd,1c,aphidfree,postflowering,AutP8,Humulene<alpha->,39778950,200,3,38367892,3.110331159,0.77758279
+cbd,1c,aphidfree,postflowering,AutP8,"(E,E)- alpha-farnesene-",32381494,200,3,38367892,2.531921274,0.632980319
+cbd,1c,aphidfree,postflowering,AutP8,Caryophyllene oxide,9877821,200,3,38367892,0.772350563,0.193087641
+cbd,1c,aphidfree,postflowering,AutP9, Pinene<alpha->,17845173,200,3,32102291,1.667654156,0.416913539
+cbd,1c,aphidfree,postflowering,AutP9,Pinene<beta->,42356333,200,3,32102291,3.958253291,0.989563323
+cbd,1c,aphidfree,postflowering,AutP9,beta-Myrcene,974018707,200,3,32102291,91.0232893,22.75582233
+cbd,1c,aphidfree,postflowering,AutP9,Limonene,362108647,200,3,32102291,33.83951448,8.459878619
+cbd,1c,aphidfree,postflowering,AutP9,Ocimene<(E)-beta->,3441672,200,3,32102291,0.321628634,0.080407158
+cbd,1c,aphidfree,postflowering,AutP9,Naphtalenone-acetyl,3141850,200,3,32102291,0.293609886,0.073402471
+cbd,1c,aphidfree,postflowering,AutP9,"Cyclopentanone, 2-cyclopentylidene",2948326,200,3,32102291,0.275524822,0.068881205
+cbd,1c,aphidfree,postflowering,AutP9,Caryophyllene,258357353,200,3,32102291,24.14382385,6.035955962
+cbd,1c,aphidfree,postflowering,AutP9,Bergamotene <-alpha->,23389344,200,3,32102291,2.185764,0.546441
+cbd,1c,aphidfree,postflowering,AutP9, Farnesene<(E)-beta->,18769138,200,3,32102291,1.753999863,0.438499966
+cbd,1c,aphidfree,postflowering,AutP9,Humulene<alpha->,81969308,200,3,32102291,7.660136281,1.91503407
+cbd,1c,aphidfree,postflowering,AutP9,"(E,E)- alpha-farnesene-",48163248,200,3,32102291,4.500916897,1.125229224
+cbd,1c,aphidfree,postflowering,AutP9,Caryophyllene oxide,19400069,200,3,32102291,1.812961168,0.453240292
+cbd,1c,aphidfree,postflowering,AutP10, Pinene<alpha->,18402304,200,3,38266481,1.442696338,0.360674084
+cbd,1c,aphidfree,postflowering,AutP10,Pinene<beta->,46648924,200,3,38266481,3.657163354,0.914290839
+cbd,1c,aphidfree,postflowering,AutP10,beta-Myrcene,951935464,200,3,38266481,74.62944899,18.65736225
+cbd,1c,aphidfree,postflowering,AutP10,Limonene,365547640,200,3,38266481,28.65805507,7.164513769
+cbd,1c,aphidfree,postflowering,AutP10,Ocimene<(E)-beta->,2232354,200,3,38266481,0.17501118,0.043752795
+cbd,1c,aphidfree,postflowering,AutP10,Naphtalenone-acetyl,3777125,200,3,38266481,0.296117508,0.074029377
+cbd,1c,aphidfree,postflowering,AutP10,"Cyclopentanone, 2-cyclopentylidene",2941286,200,3,38266481,0.230589742,0.057647436
+cbd,1c,aphidfree,postflowering,AutP10,Caryophyllene,204346305,200,3,38266481,16.02025843,4.005064609
+cbd,1c,aphidfree,postflowering,AutP10,Bergamotene <-alpha->,14675795,200,3,38266481,1.150547002,0.287636751
+cbd,1c,aphidfree,postflowering,AutP10, Farnesene<(E)-beta->,20764167,200,3,38266481,1.627860712,0.406965178
+cbd,1c,aphidfree,postflowering,AutP10,Humulene<alpha->,62536522,200,3,38266481,4.902712795,1.225678199
+cbd,1c,aphidfree,postflowering,AutP10,"(E,E)- alpha-farnesene-",55135072,200,3,38266481,4.32245693,1.080614233
+cbd,1c,aphidfree,postflowering,AutP10,Caryophyllene oxide,25037847,200,3,38266481,1.962906937,0.490726734
+cbd,2c,aphidfree,postflowering,AutP11, Pinene<alpha->,15503959,200,3,32452375,1.433234917,0.358308729
+cbd,2c,aphidfree,postflowering,AutP11,Pinene<beta->,38533300,200,3,32452375,3.562139905,0.890534976
+cbd,2c,aphidfree,postflowering,AutP11,beta-Myrcene,813022260,200,3,32452375,75.1583445,18.78958612
+cbd,2c,aphidfree,postflowering,AutP11,Limonene,324409776,200,3,32452375,29.98946388,7.497365971
+cbd,2c,aphidfree,postflowering,AutP11,Ocimene<(E)-beta->,2684363,200,3,32452375,0.24815099,0.062037748
+cbd,2c,aphidfree,postflowering,AutP11,Naphtalenone-acetyl,3944944,200,3,32452375,0.364683078,0.091170769
+cbd,2c,aphidfree,postflowering,AutP11,"Cyclopentanone, 2-cyclopentylidene",5479458,200,3,32452375,0.506538397,0.126634599
+cbd,2c,aphidfree,postflowering,AutP11,Caryophyllene,490380869,200,3,32452375,45.33235571,11.33308893
+cbd,2c,aphidfree,postflowering,AutP11,Bergamotene <-alpha->,53785439,200,3,32452375,4.972095787,1.243023947
+cbd,2c,aphidfree,postflowering,AutP11, Farnesene<(E)-beta->,72422768,200,3,32452375,6.694989319,1.67374733
+cbd,2c,aphidfree,postflowering,AutP11,Humulene<alpha->,173082133,200,3,32452375,16.00025881,4.000064703
+cbd,2c,aphidfree,postflowering,AutP11,"(E,E)- alpha-farnesene-",106817222,200,3,32452375,9.874521233,2.468630308
+cbd,2c,aphidfree,postflowering,AutP11,Caryophyllene oxide,119877152,200,3,32452375,11.08182239,2.770455598
+cbd,2c,aphidfree,postflowering,AutP12, Pinene<alpha->,9680219,200,3,39617416,0.73302754,0.183256885
+cbd,2c,aphidfree,postflowering,AutP12,Pinene<beta->,28090990,200,3,39617416,2.127169778,0.531792445
+cbd,2c,aphidfree,postflowering,AutP12,beta-Myrcene,825215889,200,3,39617416,62.48887275,15.62221819
+cbd,2c,aphidfree,postflowering,AutP12,Limonene,238252339,200,3,39617416,18.04148501,4.510371253
+cbd,2c,aphidfree,postflowering,AutP12,Ocimene<(E)-beta->,303681491,200,3,39617416,22.99605994,5.749014985
+cbd,2c,aphidfree,postflowering,AutP12,Naphtalenone-acetyl,4148591,200,3,39617416,0.314149035,0.078537259
+cbd,2c,aphidfree,postflowering,AutP12,"Cyclopentanone, 2-cyclopentylidene",12014928,200,3,39617416,0.90982168,0.22745542
+cbd,2c,aphidfree,postflowering,AutP12,Caryophyllene,286432280,200,3,39617416,21.68987599,5.422468997
+cbd,2c,aphidfree,postflowering,AutP12,Bergamotene <-alpha->,121445909,200,3,39617416,9.196403092,2.299100773
+cbd,2c,aphidfree,postflowering,AutP12, Farnesene<(E)-beta->,133168414,200,3,39617416,10.08408125,2.521020313
+cbd,2c,aphidfree,postflowering,AutP12,Humulene<alpha->,108148967,200,3,39617416,8.189501834,2.047375459
+cbd,2c,aphidfree,postflowering,AutP12,"(E,E)- alpha-farnesene-",131039551,200,3,39617416,9.922874652,2.480718663
+cbd,2c,aphidfree,postflowering,AutP12,Caryophyllene oxide,88407308,200,3,39617416,6.694579071,1.673644768
+cbd,2c,aphidfree,postflowering,AutP13, Pinene<alpha->,14597711,200,3,38685138,1.132040242,0.283010061
+cbd,2c,aphidfree,postflowering,AutP13,Pinene<beta->,36806390,200,3,38685138,2.854304669,0.713576167
+cbd,2c,aphidfree,postflowering,AutP13,beta-Myrcene,704416147,200,3,38685138,54.62688128,13.65672032
+cbd,2c,aphidfree,postflowering,AutP13,Limonene,260159930,200,3,38685138,20.17518433,5.043796083
+cbd,2c,aphidfree,postflowering,AutP13,Ocimene<(E)-beta->,2370149,200,3,38685138,0.183803067,0.045950767
+cbd,2c,aphidfree,postflowering,AutP13,Naphtalenone-acetyl,3123808,200,3,38685138,0.24224869,0.060562172
+cbd,2c,aphidfree,postflowering,AutP13,"Cyclopentanone, 2-cyclopentylidene",3102550,200,3,38685138,0.24060015,0.060150037
+cbd,2c,aphidfree,postflowering,AutP13,Caryophyllene,212538549,200,3,38685138,16.48218618,4.120546546
+cbd,2c,aphidfree,postflowering,AutP13,Bergamotene <-alpha->,20873645,200,3,38685138,1.618733659,0.404683415
+cbd,2c,aphidfree,postflowering,AutP13, Farnesene<(E)-beta->,15641510,200,3,38685138,1.212985979,0.303246495
+cbd,2c,aphidfree,postflowering,AutP13,Humulene<alpha->,64035436,200,3,38685138,4.965894344,1.241473586
+cbd,2c,aphidfree,postflowering,AutP13,"(E,E)- alpha-farnesene-",21391328,200,3,38685138,1.658879542,0.414719885
+cbd,2c,aphidfree,postflowering,AutP13,Caryophyllene oxide,10037972,200,3,38685138,0.778436308,0.194609077
+cbd,2c,aphidfree,postflowering,AutP14, Pinene<alpha->,9791386,200,3,34711926,0.846226683,0.211556671
+cbd,2c,aphidfree,postflowering,AutP14,Pinene<beta->,27730261,200,3,34711926,2.396605219,0.599151305
+cbd,2c,aphidfree,postflowering,AutP14,beta-Myrcene,744434773,200,3,34711926,64.33824268,16.08456067
+cbd,2c,aphidfree,postflowering,AutP14,Limonene,278915315,200,3,34711926,24.10543123,6.026357807
+cbd,2c,aphidfree,postflowering,AutP14,Ocimene<(E)-beta->,4312502,200,3,34711926,0.372710693,0.093177673
+cbd,2c,aphidfree,postflowering,AutP14,Naphtalenone-acetyl,5464300,200,3,34711926,0.472255559,0.11806389
+cbd,2c,aphidfree,postflowering,AutP14,"Cyclopentanone, 2-cyclopentylidene",5795400,200,3,34711926,0.500871084,0.125217771
+cbd,2c,aphidfree,postflowering,AutP14,Caryophyllene,354930371,200,3,34711926,30.67508017,7.668770043
+cbd,2c,aphidfree,postflowering,AutP14,Bergamotene <-alpha->,59085351,200,3,34711926,5.10648856,1.27662214
+cbd,2c,aphidfree,postflowering,AutP14, Farnesene<(E)-beta->,44849150,200,3,34711926,3.876115949,0.969028987
+cbd,2c,aphidfree,postflowering,AutP14,Humulene<alpha->,127260529,200,3,34711926,10.99857113,2.749642781
+cbd,2c,aphidfree,postflowering,AutP14,"(E,E)- alpha-farnesene-",72532062,200,3,34711926,6.268629001,1.56715725
+cbd,2c,aphidfree,postflowering,AutP14,Caryophyllene oxide,65029341,200,3,34711926,5.620201628,1.405050407
+cbd,2c,aphidfree,postflowering,AutP15, Pinene<alpha->,13402650,200,3,32825245,1.224909365,0.306227341
+cbd,2c,aphidfree,postflowering,AutP15,Pinene<beta->,32411604,200,3,32825245,2.962196078,0.74054902
+cbd,2c,aphidfree,postflowering,AutP15,beta-Myrcene,748412572,200,3,32825245,68.39972454,17.09993114
+cbd,2c,aphidfree,postflowering,AutP15,Limonene,319677878,200,3,32825245,29.21634352,7.30408588
+cbd,2c,aphidfree,postflowering,AutP15,Ocimene<(E)-beta->,12445398,200,3,32825245,1.137423163,0.284355791
+cbd,2c,aphidfree,postflowering,AutP15,Naphtalenone-acetyl,2667330,200,3,32825245,0.243775484,0.060943871
+cbd,2c,aphidfree,postflowering,AutP15,"Cyclopentanone, 2-cyclopentylidene",3500739,200,3,32825245,0.319943294,0.079985823
+cbd,2c,aphidfree,postflowering,AutP15,Caryophyllene,479518892,200,3,32825245,43.82470492,10.95617623
+cbd,2c,aphidfree,postflowering,AutP15,Bergamotene <-alpha->,29241670,200,3,32825245,2.67248607,0.668121517
+cbd,2c,aphidfree,postflowering,AutP15, Farnesene<(E)-beta->,36523987,200,3,32825245,3.338039396,0.834509849
+cbd,2c,aphidfree,postflowering,AutP15,Humulene<alpha->,170711708,200,3,32825245,15.60186753,3.900466882
+cbd,2c,aphidfree,postflowering,AutP15,"(E,E)- alpha-farnesene-",41385430,200,3,32825245,3.782341609,0.945585402
+cbd,2c,aphidfree,postflowering,AutP15,Caryophyllene oxide,37402991,200,3,32825245,3.418374273,0.854593568
+cbd,2c,aphidfree,postflowering,AutP16, Pinene<alpha->,17363454,200,3,31288371,1.664847365,0.416211841
+cbd,2c,aphidfree,postflowering,AutP16,Pinene<beta->,37365506,200,3,31288371,3.582689492,0.895672373
+cbd,2c,aphidfree,postflowering,AutP16,beta-Myrcene,1078899802,200,3,31288371,103.4473609,25.86184022
+cbd,2c,aphidfree,postflowering,AutP16,Limonene,453028657,200,3,31288371,43.43741549,10.85935387
+cbd,2c,aphidfree,postflowering,AutP16,Ocimene<(E)-beta->,2324533,200,3,31288371,0.222881498,0.055720375
+cbd,2c,aphidfree,postflowering,AutP16,Naphtalenone-acetyl,1059663,200,3,31288371,0.101602893,0.025400723
+cbd,2c,aphidfree,postflowering,AutP16,"Cyclopentanone, 2-cyclopentylidene",813831,200,3,31288371,0.078031963,0.019507991
+cbd,2c,aphidfree,postflowering,AutP16,Caryophyllene,136057330,200,3,31288371,13.04548549,3.261371373
+cbd,2c,aphidfree,postflowering,AutP16,Bergamotene <-alpha->,8320720,200,3,31288371,0.797809512,0.199452378
+cbd,2c,aphidfree,postflowering,AutP16, Farnesene<(E)-beta->,12074677,200,3,31288371,1.157747426,0.289436857
+cbd,2c,aphidfree,postflowering,AutP16,Humulene<alpha->,36684907,200,3,31288371,3.517432116,0.879358029
+cbd,2c,aphidfree,postflowering,AutP16,"(E,E)- alpha-farnesene-",35985677,200,3,31288371,3.450388357,0.862597089
+cbd,2c,aphidfree,postflowering,AutP16,Caryophyllene oxide,10884541,200,3,31288371,1.043634486,0.260908622
+cbd,2c,aphidfree,postflowering,AutP17, Pinene<alpha->,14772022,200,3,29974521,1.478457854,0.369614464
+cbd,2c,aphidfree,postflowering,AutP17,Pinene<beta->,35181103,200,3,29974521,3.521100771,0.880275193
+cbd,2c,aphidfree,postflowering,AutP17,beta-Myrcene,870737087,200,3,29974521,87.14772326,21.78693082
+cbd,2c,aphidfree,postflowering,AutP17,Limonene,356784943,200,3,29974521,35.7088218,8.927205451
+cbd,2c,aphidfree,postflowering,AutP17,Ocimene<(E)-beta->,5541507,200,3,29974521,0.55462174,0.138655435
+cbd,2c,aphidfree,postflowering,AutP17,Naphtalenone-acetyl,2305684,200,3,29974521,0.230764388,0.057691097
+cbd,2c,aphidfree,postflowering,AutP17,"Cyclopentanone, 2-cyclopentylidene",4464861,200,3,29974521,0.446865623,0.111716406
+cbd,2c,aphidfree,postflowering,AutP17,Caryophyllene,191088371,200,3,29974521,19.12508003,4.781270008
+cbd,2c,aphidfree,postflowering,AutP17,Bergamotene <-alpha->,48710049,200,3,29974521,4.875145361,1.21878634
+cbd,2c,aphidfree,postflowering,AutP17, Farnesene<(E)-beta->,47992908,200,3,29974521,4.803370302,1.200842576
+cbd,2c,aphidfree,postflowering,AutP17,Humulene<alpha->,58390941,200,3,29974521,5.844057458,1.461014364
+cbd,2c,aphidfree,postflowering,AutP17,"(E,E)- alpha-farnesene-",18295110,200,3,29974521,1.831066124,0.457766531
+cbd,2c,aphidfree,postflowering,AutP17,Caryophyllene oxide,2561030,200,3,29974521,0.256320693,0.064080173
+cbd,2c,aphidfree,postflowering,AutP18, Pinene<alpha->,13030661,200,3,35381941,1.104856938,0.276214235
+cbd,2c,aphidfree,postflowering,AutP18,Pinene<beta->,35563001,200,3,35381941,3.015351899,0.753837975
+cbd,2c,aphidfree,postflowering,AutP18,beta-Myrcene,838804752,200,3,35381941,71.12143045,17.78035761
+cbd,2c,aphidfree,postflowering,AutP18,Limonene,390467981,200,3,35381941,33.10739631,8.276849078
+cbd,2c,aphidfree,postflowering,AutP18,Ocimene<(E)-beta->,2721093,200,3,35381941,0.230718801,0.0576797
+cbd,2c,aphidfree,postflowering,AutP18,Naphtalenone-acetyl,2604774,200,3,35381941,0.220856227,0.055214057
+cbd,2c,aphidfree,postflowering,AutP18,"Cyclopentanone, 2-cyclopentylidene",2550569,200,3,35381941,0.216260239,0.05406506
+cbd,2c,aphidfree,postflowering,AutP18,Caryophyllene,154291836,200,3,35381941,13.08225312,3.27056328
+cbd,2c,aphidfree,postflowering,AutP18,Bergamotene <-alpha->,45632456,200,3,35381941,3.869131091,0.967282773
+cbd,2c,aphidfree,postflowering,AutP18, Farnesene<(E)-beta->,27852819,200,3,35381941,2.361613146,0.590403287
+cbd,2c,aphidfree,postflowering,AutP18,Humulene<alpha->,45716987,200,3,35381941,3.876298392,0.969074598
+cbd,2c,aphidfree,postflowering,AutP18,"(E,E)- alpha-farnesene-",65308126,200,3,35381941,5.537411811,1.384352953
+cbd,2c,aphidfree,postflowering,AutP18,Caryophyllene oxide,19699259,200,3,35381941,1.670280808,0.417570202
+cbd,2c,aphidfree,postflowering,AutP19, Pinene<alpha->,16110233,200,3,37026897,1.305286236,0.326321559
+cbd,2c,aphidfree,postflowering,AutP19,Pinene<beta->,24850249,200,3,37026897,2.013421406,0.503355351
+cbd,2c,aphidfree,postflowering,AutP19,beta-Myrcene,491070791,200,3,37026897,39.78762717,9.946906792
+cbd,2c,aphidfree,postflowering,AutP19,Limonene,177485990,200,3,37026897,14.38030224,3.595075561
+cbd,2c,aphidfree,postflowering,AutP19,Ocimene<(E)-beta->,672180,200,3,37026897,0.054461491,0.013615373
+cbd,2c,aphidfree,postflowering,AutP19,Naphtalenone-acetyl,2630884,200,3,37026897,0.213159963,0.053289991
+cbd,2c,aphidfree,postflowering,AutP19,"Cyclopentanone, 2-cyclopentylidene",1514198,200,3,37026897,0.122683626,0.030670907
+cbd,2c,aphidfree,postflowering,AutP19,Caryophyllene,65563495,200,3,37026897,5.312097446,1.328024362
+cbd,2c,aphidfree,postflowering,AutP19,Bergamotene <-alpha->,1973358,200,3,37026897,0.159885772,0.039971443
+cbd,2c,aphidfree,postflowering,AutP19, Farnesene<(E)-beta->,1814698,200,3,37026897,0.147030792,0.036757698
+cbd,2c,aphidfree,postflowering,AutP19,Humulene<alpha->,15817941,200,3,37026897,1.2816041,0.320401025
+cbd,2c,aphidfree,postflowering,AutP19,"(E,E)- alpha-farnesene-",7554264,200,3,37026897,0.612062955,0.153015739
+cbd,2c,aphidfree,postflowering,AutP19,Caryophyllene oxide,6067494,200,3,37026897,0.491601605,0.122900401
+cbd,2c,aphidfree,postflowering,AutP20, Pinene<alpha->,6502531,200,3,39503376,0.493820908,0.123455227
+cbd,2c,aphidfree,postflowering,AutP20,Pinene<beta->,21905266,200,3,39503376,1.663548908,0.415887227
+cbd,2c,aphidfree,postflowering,AutP20,beta-Myrcene,750133449,200,3,39503376,56.96729178,14.24182295
+cbd,2c,aphidfree,postflowering,AutP20,Limonene,206005805,200,3,39503376,15.64467338,3.911168345
+cbd,2c,aphidfree,postflowering,AutP20,Ocimene<(E)-beta->,211949523,200,3,39503376,16.09605642,4.024014106
+cbd,2c,aphidfree,postflowering,AutP20,Naphtalenone-acetyl,3410239,200,3,39503376,0.258983359,0.06474584
+cbd,2c,aphidfree,postflowering,AutP20,"Cyclopentanone, 2-cyclopentylidene",8029189,200,3,39503376,0.609759708,0.152439927
+cbd,2c,aphidfree,postflowering,AutP20,Caryophyllene,133206787,200,3,39503376,10.11610656,2.529026639
+cbd,2c,aphidfree,postflowering,AutP20,Bergamotene <-alpha->,56230295,200,3,39503376,4.270290342,1.067572585
+cbd,2c,aphidfree,postflowering,AutP20, Farnesene<(E)-beta->,65093660,200,3,39503376,4.943399774,1.235849944
+cbd,2c,aphidfree,postflowering,AutP20,Humulene<alpha->,42578102,200,3,39503376,3.233503537,0.808375884
+cbd,2c,aphidfree,postflowering,AutP20,"(E,E)- alpha-farnesene-",44993894,200,3,39503376,3.41696573,0.854241432
+cbd,2c,aphidfree,postflowering,AutP20,Caryophyllene oxide,59810272,200,3,39503376,4.542164093,1.135541023
+cbd,1c,infested,postflowering,AutP21, Pinene<alpha->,11628142,200,3,29952287,1.164666524,0.291166631
+cbd,1c,infested,postflowering,AutP21,Pinene<beta->,33764888,200,3,29952287,3.381867435,0.845466859
+cbd,1c,infested,postflowering,AutP21,beta-Myrcene,829332353,200,3,29952287,83.06534519,20.7663363
+cbd,1c,infested,postflowering,AutP21,Limonene,341614970,200,3,29952287,34.21591513,8.553978783
+cbd,1c,infested,postflowering,AutP21,Ocimene<(E)-beta->,6225922,200,3,29952287,0.623583969,0.155895992
+cbd,1c,infested,postflowering,AutP21,Naphtalenone-acetyl,3494599,200,3,29952287,0.350016578,0.087504145
+cbd,1c,infested,postflowering,AutP21,"Cyclopentanone, 2-cyclopentylidene",13278191,200,3,29952287,1.329934272,0.332483568
+cbd,1c,infested,postflowering,AutP21,Caryophyllene,381334085,200,3,29952287,38.19415376,9.548538439
+cbd,1c,infested,postflowering,AutP21,Bergamotene <-alpha->,195220089,200,3,29952287,19.55310681,4.888276703
+cbd,1c,infested,postflowering,AutP21, Farnesene<(E)-beta->,218093273,200,3,29952287,21.84406884,5.461017209
+cbd,1c,infested,postflowering,AutP21,Humulene<alpha->,145875924,200,3,29952287,14.61082995,3.652707488
+cbd,1c,infested,postflowering,AutP21,"(E,E)- alpha-farnesene-",80548428,200,3,29952287,8.067673897,2.016918474
+cbd,1c,infested,postflowering,AutP21,Caryophyllene oxide,44310994,200,3,29952287,4.438157994,1.109539499
+cbd,1c,infested,postflowering,AutP22, Pinene<alpha->,6621864,200,3,33379310,0.595146874,0.148786718
+cbd,1c,infested,postflowering,AutP22,Pinene<beta->,25117917,200,3,33379310,2.257498762,0.56437469
+cbd,1c,infested,postflowering,AutP22,beta-Myrcene,746633170,200,3,33379310,67.10442816,16.77610704
+cbd,1c,infested,postflowering,AutP22,Limonene,218200203,200,3,33379310,19.61096886,4.902742215
+cbd,1c,infested,postflowering,AutP22,Ocimene<(E)-beta->,289517106,200,3,33379310,26.02064926,6.505162315
+cbd,1c,infested,postflowering,AutP22,Naphtalenone-acetyl,8143961,200,3,33379310,0.731946916,0.182986729
+cbd,1c,infested,postflowering,AutP22,"Cyclopentanone, 2-cyclopentylidene",12153623,200,3,33379310,1.092319434,0.273079858
+cbd,1c,infested,postflowering,AutP22,Caryophyllene,161338899,200,3,33379310,14.50050037,3.625125092
+cbd,1c,infested,postflowering,AutP22,Bergamotene <-alpha->,114124736,200,3,33379310,10.25707865,2.564269663
+cbd,1c,infested,postflowering,AutP22, Farnesene<(E)-beta->,132858919,200,3,33379310,11.94083272,2.98520818
+cbd,1c,infested,postflowering,AutP22,Humulene<alpha->,57506897,200,3,33379310,5.168491829,1.292122957
+cbd,1c,infested,postflowering,AutP22,"(E,E)- alpha-farnesene-",59944303,200,3,33379310,5.387556214,1.346889053
+cbd,1c,infested,postflowering,AutP22,Caryophyllene oxide,52602517,200,3,33379310,4.727705606,1.181926401
+cbd,1c,infested,postflowering,AutP23, Pinene<alpha->,18362310,200,3,36426428,1.512279217,0.378069804
+cbd,1c,infested,postflowering,AutP23,Pinene<beta->,56386803,200,3,36426428,4.643892314,1.160973078
+cbd,1c,infested,postflowering,AutP23,beta-Myrcene,1236106256,200,3,36426428,101.8029758,25.45074395
+cbd,1c,infested,postflowering,AutP23,Limonene,432480658,200,3,36426428,35.61814993,8.904537483
+cbd,1c,infested,postflowering,AutP23,Ocimene<(E)-beta->,4925219,200,3,36426428,0.405630138,0.101407534
+cbd,1c,infested,postflowering,AutP23,Naphtalenone-acetyl,3510218,200,3,36426428,0.289093787,0.072273447
+cbd,1c,infested,postflowering,AutP23,"Cyclopentanone, 2-cyclopentylidene",3697188,200,3,36426428,0.304492222,0.076123055
+cbd,1c,infested,postflowering,AutP23,Caryophyllene,315274628,200,3,36426428,25.96532067,6.491330168
+cbd,1c,infested,postflowering,AutP23,Bergamotene <-alpha->,59280300,200,3,36426428,4.882194323,1.220548581
+cbd,1c,infested,postflowering,AutP23, Farnesene<(E)-beta->,40991888,200,3,36426428,3.376001182,0.844000296
+cbd,1c,infested,postflowering,AutP23,Humulene<alpha->,101387715,200,3,36426428,8.350067841,2.08751696
+cbd,1c,infested,postflowering,AutP23,"(E,E)- alpha-farnesene-",34454094,200,3,36426428,2.837562936,0.709390734
+cbd,1c,infested,postflowering,AutP23,Caryophyllene oxide,18457266,200,3,36426428,1.520099583,0.380024896
+cbd,1c,infested,postflowering,AutP24, Pinene<alpha->,8022082,200,3,32171198,0.74806807,0.187017018
+cbd,1c,infested,postflowering,AutP24,Pinene<beta->,26496050,200,3,32171198,2.470786136,0.617696534
+cbd,1c,infested,postflowering,AutP24,beta-Myrcene,874397388,200,3,32171198,81.53852909,20.38463227
+cbd,1c,infested,postflowering,AutP24,Limonene,227526818,200,3,32171198,21.21712887,5.304282219
+cbd,1c,infested,postflowering,AutP24,Ocimene<(E)-beta->,322609661,200,3,32171198,30.08370975,7.520927438
+cbd,1c,infested,postflowering,AutP24,Naphtalenone-acetyl,3851059,200,3,32171198,0.359115536,0.089778884
+cbd,1c,infested,postflowering,AutP24,"Cyclopentanone, 2-cyclopentylidene",8096114,200,3,32171198,0.754971636,0.188742909
+cbd,1c,infested,postflowering,AutP24,Caryophyllene,109930678,200,3,32171198,10.25115801,2.562789502
+cbd,1c,infested,postflowering,AutP24,Bergamotene <-alpha->,56223971,200,3,32171198,5.242947838,1.31073696
+cbd,1c,infested,postflowering,AutP24, Farnesene<(E)-beta->,55832515,200,3,32171198,5.206444131,1.301611033
+cbd,1c,infested,postflowering,AutP24,Humulene<alpha->,32557770,200,3,32171198,3.036048269,0.759012067
+cbd,1c,infested,postflowering,AutP24,"(E,E)- alpha-farnesene-",25039773,200,3,32171198,2.334986686,0.583746671
+cbd,1c,infested,postflowering,AutP24,Caryophyllene oxide,26590547,200,3,32171198,2.479598086,0.619899522
+cbd,1c,infested,postflowering,AutP25, Pinene<alpha->,6970213,200,3,38501435,0.543113237,0.135778309
+cbd,1c,infested,postflowering,AutP25,Pinene<beta->,20417035,200,3,38501435,1.590878496,0.397719624
+cbd,1c,infested,postflowering,AutP25,beta-Myrcene,570770407,200,3,38501435,44.47395846,11.11848962
+cbd,1c,infested,postflowering,AutP25,Limonene,166670459,200,3,38501435,12.98682444,3.24670611
+cbd,1c,infested,postflowering,AutP25,Ocimene<(E)-beta->,246015847,200,3,38501435,19.16935151,4.792337876
+cbd,1c,infested,postflowering,AutP25,Naphtalenone-acetyl,4546101,200,3,38501435,0.354228433,0.088557108
+cbd,1c,infested,postflowering,AutP25,"Cyclopentanone, 2-cyclopentylidene",11157455,200,3,38501435,0.869379674,0.217344918
+cbd,1c,infested,postflowering,AutP25,Caryophyllene,389863140,200,3,38501435,30.37781371,7.594453428
+cbd,1c,infested,postflowering,AutP25,Bergamotene <-alpha->,86359060,200,3,38501435,6.729026593,1.682256648
+cbd,1c,infested,postflowering,AutP25, Farnesene<(E)-beta->,75131772,200,3,38501435,5.85420559,1.463551397
+cbd,1c,infested,postflowering,AutP25,Humulene<alpha->,145942219,200,3,38501435,11.37169711,2.842924277
+cbd,1c,infested,postflowering,AutP25,"(E,E)- alpha-farnesene-",102933107,200,3,38501435,8.02046264,2.00511566
+cbd,1c,infested,postflowering,AutP25,Caryophyllene oxide,172936242,200,3,38501435,13.47504907,3.368762268
+cbd,1c,infested,postflowering,AutP26, Pinene<alpha->,11047205,200,3,33019168,1.003708361,0.25092709
+cbd,1c,infested,postflowering,AutP26,Pinene<beta->,28147128,200,3,33019168,2.557344389,0.639336097
+cbd,1c,infested,postflowering,AutP26,beta-Myrcene,726289037,200,3,33019168,65.98794709,16.49698677
+cbd,1c,infested,postflowering,AutP26,Limonene,214924255,200,3,33019168,19.52722628,4.881806569
+cbd,1c,infested,postflowering,AutP26,Ocimene<(E)-beta->,226666537,200,3,33019168,20.59408677,5.148521694
+cbd,1c,infested,postflowering,AutP26,Naphtalenone-acetyl,4470848,200,3,33019168,0.406204784,0.101551196
+cbd,1c,infested,postflowering,AutP26,"Cyclopentanone, 2-cyclopentylidene",13549342,200,3,33019168,1.231043314,0.307760828
+cbd,1c,infested,postflowering,AutP26,Caryophyllene,210009104,200,3,33019168,19.08065376,4.77016344
+cbd,1c,infested,postflowering,AutP26,Bergamotene <-alpha->,121467424,200,3,33019168,11.0360828,2.7590207
+cbd,1c,infested,postflowering,AutP26, Farnesene<(E)-beta->,105340551,200,3,33019168,9.570854511,2.392713628
+cbd,1c,infested,postflowering,AutP26,Humulene<alpha->,76925156,200,3,33019168,6.989136371,1.747284093
+cbd,1c,infested,postflowering,AutP26,"(E,E)- alpha-farnesene-",76411422,200,3,33019168,6.942460391,1.735615098
+cbd,1c,infested,postflowering,AutP26,Caryophyllene oxide,111730520,200,3,33019168,10.15142356,2.53785589
+cbd,1c,infested,postflowering,AutP27, Pinene<alpha->,19089162,200,3,33830624,1.692770609,0.423192652
+cbd,1c,infested,postflowering,AutP27,Pinene<beta->,40553736,200,3,33830624,3.596185752,0.899046438
+cbd,1c,infested,postflowering,AutP27,beta-Myrcene,681648127,200,3,33830624,60.44654633,15.11163658
+cbd,1c,infested,postflowering,AutP27,Limonene,318708861,200,3,33830624,28.26216221,7.065540551
+cbd,1c,infested,postflowering,AutP27,Ocimene<(E)-beta->,3512521,200,3,33830624,0.311480007,0.077870002
+cbd,1c,infested,postflowering,AutP27,Naphtalenone-acetyl,4878026,200,3,33830624,0.432568965,0.108142241
+cbd,1c,infested,postflowering,AutP27,"Cyclopentanone, 2-cyclopentylidene",14173414,200,3,33830624,1.256856569,0.314214142
+cbd,1c,infested,postflowering,AutP27,Caryophyllene,488545346,200,3,33830624,43.322761,10.83069025
+cbd,1c,infested,postflowering,AutP27,Bergamotene <-alpha->,157088147,200,3,33830624,13.93011376,3.482528441
+cbd,1c,infested,postflowering,AutP27, Farnesene<(E)-beta->,192834387,200,3,33830624,17.09998494,4.274996236
+cbd,1c,infested,postflowering,AutP27,Humulene<alpha->,192551567,200,3,33830624,17.0749053,4.268726325
+cbd,1c,infested,postflowering,AutP27,"(E,E)- alpha-farnesene-",160152979,200,3,33830624,14.20189403,3.550473507
+cbd,1c,infested,postflowering,AutP27,Caryophyllene oxide,60954912,200,3,33830624,5.405301895,1.351325474
+cbd,1c,infested,postflowering,AutP28, Pinene<alpha->,9264853,200,3,43362209,0.640985772,0.160246443
+cbd,1c,infested,postflowering,AutP28,Pinene<beta->,29010825,200,3,43362209,2.007104274,0.501776068
+cbd,1c,infested,postflowering,AutP28,beta-Myrcene,835163571,200,3,43362209,57.78051374,14.44512844
+cbd,1c,infested,postflowering,AutP28,Limonene,241170457,200,3,43362209,16.68529781,4.171324453
+cbd,1c,infested,postflowering,AutP28,Ocimene<(E)-beta->,254290742,200,3,43362209,17.59302036,4.398255091
+cbd,1c,infested,postflowering,AutP28,Naphtalenone-acetyl,6971386,200,3,43362209,0.482313021,0.120578255
+cbd,1c,infested,postflowering,AutP28,"Cyclopentanone, 2-cyclopentylidene",17247398,200,3,43362209,1.193255491,0.298313873
+cbd,1c,infested,postflowering,AutP28,Caryophyllene,341269216,200,3,43362209,23.61059714,5.902649286
+cbd,1c,infested,postflowering,AutP28,Bergamotene <-alpha->,128970460,200,3,43362209,8.922778358,2.230694589
+cbd,1c,infested,postflowering,AutP28, Farnesene<(E)-beta->,137992497,200,3,43362209,9.546964985,2.386741246
+cbd,1c,infested,postflowering,AutP28,Humulene<alpha->,135510324,200,3,43362209,9.375236672,2.343809168
+cbd,1c,infested,postflowering,AutP28,"(E,E)- alpha-farnesene-",28338305,200,3,43362209,1.960576201,0.49014405
+cbd,1c,infested,postflowering,AutP28,Caryophyllene oxide,205102651,200,3,43362209,14.18995866,3.547489664
+cbd,1c,infested,postflowering,AutP29, Pinene<alpha->,16967269,200,3,40558404,1.255024902,0.313756225
+cbd,1c,infested,postflowering,AutP29,Pinene<beta->,48652108,200,3,40558404,3.598670303,0.899667576
+cbd,1c,infested,postflowering,AutP29,beta-Myrcene,1036649269,200,3,40558404,76.67825901,19.16956475
+cbd,1c,infested,postflowering,AutP29,Limonene,386786662,200,3,40558404,28.60960668,7.15240167
+cbd,1c,infested,postflowering,AutP29,Ocimene<(E)-beta->,5904174,200,3,40558404,0.436716445,0.109179111
+cbd,1c,infested,postflowering,AutP29,Naphtalenone-acetyl,4535672,200,3,40558404,0.3354919,0.083872975
+cbd,1c,infested,postflowering,AutP29,"Cyclopentanone, 2-cyclopentylidene",11489125,200,3,40558404,0.849820792,0.212455198
+cbd,1c,infested,postflowering,AutP29,Caryophyllene,419837933,200,3,40558404,31.05432351,7.763580878
+cbd,1c,infested,postflowering,AutP29,Bergamotene <-alpha->,150372884,200,3,40558404,11.1226924,2.7806731
+cbd,1c,infested,postflowering,AutP29, Farnesene<(E)-beta->,151518061,200,3,40558404,11.20739818,2.801849544
+cbd,1c,infested,postflowering,AutP29,Humulene<alpha->,150749590,200,3,40558404,11.15055637,2.787639092
+cbd,1c,infested,postflowering,AutP29,"(E,E)- alpha-farnesene-",79802477,200,3,40558404,5.902782343,1.475695586
+cbd,1c,infested,postflowering,AutP29,Caryophyllene oxide,32844448,200,3,40558404,2.429418672,0.607354668
+cbd,2c,infested,postflowering,AutP31, Pinene<alpha->,8894894,200,3,46057647,0.579375711,0.144843928
+cbd,2c,infested,postflowering,AutP31,Pinene<beta->,26238669,200,3,46057647,1.709075737,0.427268934
+cbd,2c,infested,postflowering,AutP31,beta-Myrcene,706236800,200,3,46057647,46.00127314,11.50031829
+cbd,2c,infested,postflowering,AutP31,Limonene,207297315,200,3,46057647,13.50246887,3.375617218
+cbd,2c,infested,postflowering,AutP31,Ocimene<(E)-beta->,182997268,200,3,46057647,11.91966676,2.97991669
+cbd,2c,infested,postflowering,AutP31,Naphtalenone-acetyl,11686443,200,3,46057647,0.761205387,0.190301347
+cbd,2c,infested,postflowering,AutP31,"Cyclopentanone, 2-cyclopentylidene",16733118,200,3,46057647,1.089924416,0.272481104
+cbd,2c,infested,postflowering,AutP31,Caryophyllene,374457767,200,3,46057647,24.39059253,6.097648133
+cbd,2c,infested,postflowering,AutP31,Bergamotene <-alpha->,54320802,200,3,46057647,3.538226909,0.884556727
+cbd,2c,infested,postflowering,AutP31, Farnesene<(E)-beta->,56949818,200,3,46057647,3.709469874,0.927367468
+cbd,2c,infested,postflowering,AutP31,Humulene<alpha->,137418892,200,3,46057647,8.950884443,2.237721111
+cbd,2c,infested,postflowering,AutP31,"(E,E)- alpha-farnesene-",86961503,200,3,46057647,5.664303889,1.416075972
+cbd,2c,infested,postflowering,AutP31,Caryophyllene oxide,249832299,200,3,46057647,16.27301753,4.068254382
+cbd,2c,infested,postflowering,AutP32, Pinene<alpha->,10865203,200,3,33851294,0.962905849,0.240726462
+cbd,2c,infested,postflowering,AutP32,Pinene<beta->,26350494,200,3,33851294,2.335257317,0.583814329
+cbd,2c,infested,postflowering,AutP32,beta-Myrcene,668556259,200,3,33851294,59.24939759,14.8123494
+cbd,2c,infested,postflowering,AutP32,Limonene,208789135,200,3,33851294,18.5034996,4.6258749
+cbd,2c,infested,postflowering,AutP32,Ocimene<(E)-beta->,143372309,200,3,33851294,12.70607047,3.176517617
+cbd,2c,infested,postflowering,AutP32,Naphtalenone-acetyl,5366377,200,3,33851294,0.475583917,0.118895979
+cbd,2c,infested,postflowering,AutP32,"Cyclopentanone, 2-cyclopentylidene",10181774,200,3,33851294,0.902338386,0.225584597
+cbd,2c,infested,postflowering,AutP32,Caryophyllene,163170455,200,3,33851294,14.46063967,3.615159918
+cbd,2c,infested,postflowering,AutP32,Bergamotene <-alpha->,86695522,200,3,33851294,7.683208979,1.920802245
+cbd,2c,infested,postflowering,AutP32, Farnesene<(E)-beta->,77369727,200,3,33851294,6.856729938,1.714182484
+cbd,2c,infested,postflowering,AutP32,Humulene<alpha->,57035355,200,3,33851294,5.054638827,1.263659707
+cbd,2c,infested,postflowering,AutP32,"(E,E)- alpha-farnesene-",33119660,200,3,33851294,2.93516047,0.733790117
+cbd,2c,infested,postflowering,AutP32,Caryophyllene oxide,100417967,200,3,33851294,8.899331913,2.224832978
+cbd,2c,infested,postflowering,AutP33, Pinene<alpha->,18235030,200,3,35810012,1.52764791,0.381911978
+cbd,2c,infested,postflowering,AutP33,Pinene<beta->,29676556,200,3,35810012,2.486166941,0.621541735
+cbd,2c,infested,postflowering,AutP33,beta-Myrcene,761669498,200,3,35810012,63.80920772,15.95230193
+cbd,2c,infested,postflowering,AutP33,Limonene,342467338,200,3,35810012,28.6903566,7.172589149
+cbd,2c,infested,postflowering,AutP33,Ocimene<(E)-beta->,7377273,200,3,35810012,0.618034392,0.154508598
+cbd,2c,infested,postflowering,AutP33,Naphtalenone-acetyl,3748757,200,3,35810012,0.314053818,0.078513455
+cbd,2c,infested,postflowering,AutP33,"Cyclopentanone, 2-cyclopentylidene",4908716,200,3,35810012,0.41122991,0.102807477
+cbd,2c,infested,postflowering,AutP33,Caryophyllene,452885766,200,3,35810012,37.94071049,9.485177623
+cbd,2c,infested,postflowering,AutP33,Bergamotene <-alpha->,51861050,200,3,35810012,4.34468299,1.086170747
+cbd,2c,infested,postflowering,AutP33, Farnesene<(E)-beta->,52719031,200,3,35810012,4.416560737,1.104140184
+cbd,2c,infested,postflowering,AutP33,Humulene<alpha->,167958419,200,3,35810012,14.07079274,3.517698186
+cbd,2c,infested,postflowering,AutP33,"(E,E)- alpha-farnesene-",133167958,200,3,35810012,11.15620609,2.789051523
+cbd,2c,infested,postflowering,AutP33,Caryophyllene oxide,110511773,200,3,35810012,9.258173915,2.314543479
+cbd,2c,infested,postflowering,AutP34, Pinene<alpha->,21368138,200,3,34504413,1.857861312,0.464465328
+cbd,2c,infested,postflowering,AutP34,Pinene<beta->,46775273,200,3,34504413,4.066894835,1.016723709
+cbd,2c,infested,postflowering,AutP34,beta-Myrcene,666681268,200,3,34504413,57.96486971,14.49121743
+cbd,2c,infested,postflowering,AutP34,Limonene,386373852,200,3,34504413,33.59342922,8.398357306
+cbd,2c,infested,postflowering,AutP34,Ocimene<(E)-beta->,5095047,200,3,34504413,0.442990901,0.110747725
+cbd,2c,infested,postflowering,AutP34,Naphtalenone-acetyl,5529385,200,3,34504413,0.480754592,0.120188648
+cbd,2c,infested,postflowering,AutP34,"Cyclopentanone, 2-cyclopentylidene",16345174,200,3,34504413,1.421137696,0.355284424
+cbd,2c,infested,postflowering,AutP34,Caryophyllene,633672276,200,3,34504413,55.09488969,13.77372242
+cbd,2c,infested,postflowering,AutP34,Bergamotene <-alpha->,170758908,200,3,34504413,14.84670161,3.711675402
+cbd,2c,infested,postflowering,AutP34, Farnesene<(E)-beta->,183137425,200,3,34504413,15.92295672,3.980739181
+cbd,2c,infested,postflowering,AutP34,Humulene<alpha->,224052905,200,3,34504413,19.48036951,4.870092378
+cbd,2c,infested,postflowering,AutP34,"(E,E)- alpha-farnesene-",113298620,200,3,34504413,9.850793868,2.462698467
+cbd,2c,infested,postflowering,AutP34,Caryophyllene oxide,192013026,200,3,34504413,16.69464941,4.173662352
+cbd,2c,infested,postflowering,AutP35, Pinene<alpha->,19668439,200,3,34299638,1.720289788,0.430072447
+cbd,2c,infested,postflowering,AutP35,Pinene<beta->,43710688,200,3,34299638,3.823132594,0.955783148
+cbd,2c,infested,postflowering,AutP35,beta-Myrcene,712434622,200,3,34299638,62.31272371,15.57818093
+cbd,2c,infested,postflowering,AutP35,Limonene,465528488,200,3,34299638,40.7172071,10.17930178
+cbd,2c,infested,postflowering,AutP35,Ocimene<(E)-beta->,10300559,200,3,34299638,0.900933036,0.225233259
+cbd,2c,infested,postflowering,AutP35,Naphtalenone-acetyl,5280677,200,3,34299638,0.461871668,0.115467917
+cbd,2c,infested,postflowering,AutP35,"Cyclopentanone, 2-cyclopentylidene",9048821,200,3,34299638,0.791450423,0.197862606
+cbd,2c,infested,postflowering,AutP35,Caryophyllene,609090946,200,3,34299638,53.27382283,13.31845571
+cbd,2c,infested,postflowering,AutP35,Bergamotene <-alpha->,93160350,200,3,34299638,8.148221564,2.037055391
+cbd,2c,infested,postflowering,AutP35, Farnesene<(E)-beta->,97539572,200,3,34299638,8.531247939,2.132811985
+cbd,2c,infested,postflowering,AutP35,Humulene<alpha->,214706994,200,3,34299638,18.77923557,4.694808893
+cbd,2c,infested,postflowering,AutP35,"(E,E)- alpha-farnesene-",149076206,200,3,34299638,13.03887283,3.259718208
+cbd,2c,infested,postflowering,AutP35,Caryophyllene oxide,103904457,200,3,34299638,9.087949296,2.271987324
+cbd,2c,infested,postflowering,AutP36, Pinene<alpha->,36431739,200,3,31127789,3.511178292,0.877794573
+cbd,2c,infested,postflowering,AutP36,Pinene<beta->,45124782,200,3,31127789,4.348986881,1.08724672
+cbd,2c,infested,postflowering,AutP36,beta-Myrcene,767108153,200,3,31127789,73.93151049,18.48287762
+cbd,2c,infested,postflowering,AutP36,Limonene,506243279,200,3,31127789,48.790161,12.19754025
+cbd,2c,infested,postflowering,AutP36,Ocimene<(E)-beta->,5257243,200,3,31127789,0.506676815,0.126669204
+cbd,2c,infested,postflowering,AutP36,Naphtalenone-acetyl,4534085,200,3,31127789,0.436981085,0.109245271
+cbd,2c,infested,postflowering,AutP36,"Cyclopentanone, 2-cyclopentylidene",5951128,200,3,31127789,0.573551305,0.143387826
+cbd,2c,infested,postflowering,AutP36,Caryophyllene,787971818,200,3,31127789,75.94228597,18.98557149
+cbd,2c,infested,postflowering,AutP36,Bergamotene <-alpha->,69799286,200,3,31127789,6.727039238,1.68175981
+cbd,2c,infested,postflowering,AutP36, Farnesene<(E)-beta->,112645184,200,3,31127789,10.85639433,2.714098582
+cbd,2c,infested,postflowering,AutP36,Humulene<alpha->,278061277,200,3,31127789,26.79868561,6.699671401
+cbd,2c,infested,postflowering,AutP36,"(E,E)- alpha-farnesene-",156643551,200,3,31127789,15.09682082,3.774205205
+cbd,2c,infested,postflowering,AutP36,Caryophyllene oxide,123079560,200,3,31127789,11.86202721,2.965506802
+cbd,2c,infested,postflowering,AutP37, Pinene<alpha->,10578987,200,3,35332903,0.898226817,0.224556704
+cbd,2c,infested,postflowering,AutP37,Pinene<beta->,29463083,200,3,35332903,2.501612987,0.625403247
+cbd,2c,infested,postflowering,AutP37,beta-Myrcene,742333745,200,3,35332903,63.02910449,15.75727612
+cbd,2c,infested,postflowering,AutP37,Limonene,226194499,200,3,35332903,19.20542722,4.801356805
+cbd,2c,infested,postflowering,AutP37,Ocimene<(E)-beta->,110824847,200,3,35332903,9.409771425,2.352442856
+cbd,2c,infested,postflowering,AutP37,Naphtalenone-acetyl,6182573,200,3,35332903,0.524941837,0.131235459
+cbd,2c,infested,postflowering,AutP37,"Cyclopentanone, 2-cyclopentylidene",12495471,200,3,35332903,1.060949139,0.265237285
+cbd,2c,infested,postflowering,AutP37,Caryophyllene,325678647,200,3,35332903,27.65229738,6.913074345
+cbd,2c,infested,postflowering,AutP37,Bergamotene <-alpha->,40399633,200,3,35332903,3.430199296,0.857549824
+cbd,2c,infested,postflowering,AutP37, Farnesene<(E)-beta->,27444922,200,3,35332903,2.330257607,0.582564402
+cbd,2c,infested,postflowering,AutP37,Humulene<alpha->,118285122,200,3,35332903,10.04319871,2.510799679
+cbd,2c,infested,postflowering,AutP37,"(E,E)- alpha-farnesene-",40430917,200,3,35332903,3.432855517,0.858213879
+cbd,2c,infested,postflowering,AutP37,Caryophyllene oxide,248581310,200,3,35332903,21.10621734,5.276554335
+cbd,2c,infested,postflowering,AutP38, Pinene<alpha->,10291529,200,3,50020098,0.617243633,0.154310908
+cbd,2c,infested,postflowering,AutP38,Pinene<beta->,27075303,200,3,50020098,1.623865451,0.405966363
+cbd,2c,infested,postflowering,AutP38,beta-Myrcene,886211316,200,3,50020098,53.15131426,13.28782856
+cbd,2c,infested,postflowering,AutP38,Limonene,256252937,200,3,50020098,15.3689985,3.842249624
+cbd,2c,infested,postflowering,AutP38,Ocimene<(E)-beta->,179879558,200,3,50020098,10.78843696,2.69710924
+cbd,2c,infested,postflowering,AutP38,Naphtalenone-acetyl,7020518,200,3,50020098,0.42106183,0.105265457
+cbd,2c,infested,postflowering,AutP38,"Cyclopentanone, 2-cyclopentylidene",6820630,200,3,50020098,0.409073369,0.102268342
+cbd,2c,infested,postflowering,AutP38,Caryophyllene,88846348,200,3,50020098,5.32863898,1.332159745
+cbd,2c,infested,postflowering,AutP38,Bergamotene <-alpha->,24278632,200,3,50020098,1.456132613,0.364033153
+cbd,2c,infested,postflowering,AutP38, Farnesene<(E)-beta->,26113234,200,3,50020098,1.566164505,0.391541126
+cbd,2c,infested,postflowering,AutP38,Humulene<alpha->,32724499,200,3,50020098,1.962681021,0.490670255
+cbd,2c,infested,postflowering,AutP38,"(E,E)- alpha-farnesene-",68604244,200,3,50020098,4.114600735,1.028650184
+cbd,2c,infested,postflowering,AutP38,Caryophyllene oxide,82287616,200,3,50020098,4.935273178,1.233818294
+cbd,2c,infested,postflowering,AutP39, Pinene<alpha->,10567165,200,3,40743865,0.778067937,0.194516984
+cbd,2c,infested,postflowering,AutP39,Pinene<beta->,26025809,200,3,40743865,1.916298981,0.479074745
+cbd,2c,infested,postflowering,AutP39,beta-Myrcene,733125955,200,3,40743865,53.98058984,13.49514746
+cbd,2c,infested,postflowering,AutP39,Limonene,213287714,200,3,40743865,15.70452734,3.926131836
+cbd,2c,infested,postflowering,AutP39,Ocimene<(E)-beta->,162348560,200,3,40743865,11.9538409,2.988460226
+cbd,2c,infested,postflowering,AutP39,Naphtalenone-acetyl,6110492,200,3,40743865,0.449919908,0.112479977
+cbd,2c,infested,postflowering,AutP39,"Cyclopentanone, 2-cyclopentylidene",12478251,200,3,40743865,0.91878257,0.229695643
+cbd,2c,infested,postflowering,AutP39,Caryophyllene,166011817,200,3,40743865,12.22356914,3.055892286
+cbd,2c,infested,postflowering,AutP39,Bergamotene <-alpha->,91538598,200,3,40743865,6.740052619,1.685013155
+cbd,2c,infested,postflowering,AutP39, Farnesene<(E)-beta->,93851486,200,3,40743865,6.910352221,1.727588055
+cbd,2c,infested,postflowering,AutP39,Humulene<alpha->,59403446,200,3,40743865,4.373918331,1.093479583
+cbd,2c,infested,postflowering,AutP39,"(E,E)- alpha-farnesene-",56463206,200,3,40743865,4.157426351,1.039356588
+cbd,2c,infested,postflowering,AutP39,Caryophyllene oxide,109359492,200,3,40743865,8.052217825,2.013054456
+cbd,2c,infested,postflowering,AutP40, Pinene<alpha->,9346142,200,3,39094267,0.717200453,0.179300113
+cbd,2c,infested,postflowering,AutP40,Pinene<beta->,28404169,200,3,39094267,2.179667597,0.544916899
+cbd,2c,infested,postflowering,AutP40,beta-Myrcene,799030133,200,3,39094267,61.31565017,15.32891254
+cbd,2c,infested,postflowering,AutP40,Limonene,230800422,200,3,39094267,17.71106914,4.427767286
+cbd,2c,infested,postflowering,AutP40,Ocimene<(E)-beta->,168303164,200,3,39094267,12.91517992,3.228794979
+cbd,2c,infested,postflowering,AutP40,Naphtalenone-acetyl,4017404,200,3,39094267,0.308285918,0.07707148
+cbd,2c,infested,postflowering,AutP40,"Cyclopentanone, 2-cyclopentylidene",9230218,200,3,39094267,0.708304724,0.177076181
+cbd,2c,infested,postflowering,AutP40,Caryophyllene,103114995,200,3,39094267,7.912796651,1.978199163
+cbd,2c,infested,postflowering,AutP40,Bergamotene <-alpha->,29546163,200,3,39094267,2.267301469,0.566825367
+cbd,2c,infested,postflowering,AutP40, Farnesene<(E)-beta->,29454666,200,3,39094267,2.260280209,0.565070052
+cbd,2c,infested,postflowering,AutP40,Humulene<alpha->,32024384,200,3,39094267,2.457474187,0.614368547
+cbd,2c,infested,postflowering,AutP40,"(E,E)- alpha-farnesene-",61440966,200,3,39094267,4.714831922,1.17870798
+cbd,2c,infested,postflowering,AutP40,Caryophyllene oxide,82334666,200,3,39094267,6.318164195,1.579541049
